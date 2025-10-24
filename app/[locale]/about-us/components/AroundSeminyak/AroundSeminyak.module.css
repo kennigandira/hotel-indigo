@@ -1,0 +1,175 @@
+.aroundSeminyakSection {
+  padding-top: 5rem;
+  background-color: var(--color-grey);
+}
+
+.heroContent {
+  text-align: center;
+}
+
+.heroSubtitle {
+  text-transform: uppercase;
+  color: #a26928;
+  font-size: 1.2rem;
+  margin-bottom: 0;
+  font-weight: 300;
+}
+
+.heroTitle {
+  text-transform: uppercase;
+  color: #002d52;
+  font-size: 2.2rem;
+  margin: 20px 0;
+}
+
+.heroDescription {
+  color: #333333;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.guideLinkContainer {
+  margin-top: 25px;
+}
+
+.guideLink {
+  color: #a26928;
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.9rem;
+  gap: 5px;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.guideLink:hover {
+  color: #002d52;
+}
+
+.guideLink:hover svg {
+  fill: #002d52;
+}
+
+.guideLinkIcon {
+  fill: #a26928;
+  width: 20px;
+  height: 20px;
+  transition: fill 0.3s;
+}
+
+/* Carousel Section */
+.carouselSection {
+  padding: 3rem 0;
+  background-color: var(--color-grey);
+}
+
+.sectionContainer {
+  padding: 3rem 0 5rem;
+  position: relative;
+}
+
+/* Swiper Carousel */
+.swiper {
+  overflow: visible;
+}
+
+.swiperSlide {
+  height: auto;
+}
+
+.slideCard {
+  background-color: white;
+  height: 510px;
+  display: flex;
+  flex-direction: column;
+}
+
+.slideImage {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+}
+
+.slideContent {
+  background-color: white;
+  padding: 30px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.slideTitle {
+  color: #002d52;
+  font-size: 1.8rem;
+  margin: 0 0 20px;
+  text-transform: uppercase;
+  font-weight: 300;
+}
+
+.customBullet {
+  width: var(--swiper-pagination-bullet-width);
+  height: var(--swiper-pagination-bullet-height);
+  background-color: var(--swiper-pagination-bullet-inactive-color);
+  border: 2px solid var(--swiper-pagination-color);
+  border-radius: 50%;
+  opacity: 1;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  padding: 0;
+  margin: 0 6px !important;
+}
+
+.paginationWrapper {
+  position: absolute;
+  bottom: -20px;
+}
+.slideDescription {
+  color: #333333;
+  font-size: 0.9rem;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.paginationBullet {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--color-secondary) !important;
+  opacity: 1 !important;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  padding: 0;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .heroSection {
+    padding: 3rem 1rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1rem;
+  }
+
+  .heroTitle {
+    font-size: 1.6rem;
+  }
+
+  .heroDescription {
+    font-size: 0.85rem;
+  }
+
+  .sectionContainer {
+    padding: 2rem 1rem;
+  }
+
+  .slideCard {
+    height: auto;
+  }
+
+  .slideTitle {
+    font-size: 1.4rem;
+  }
+}

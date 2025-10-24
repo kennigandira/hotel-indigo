@@ -1,0 +1,157 @@
+/* Section Gallery - Main container */
+.section {
+  display: none;
+  align-items: center;
+  gap: 0;
+  margin-top: 2.5rem;
+}
+
+/* Image container - for left and right images */
+.imageContainer {
+  width: 50%;
+  height: 40vh;
+  overflow: hidden;
+  display: none;
+}
+
+.imageContainer:first-child {
+  width: 50%;
+}
+
+.imageContainer:last-child {
+  width: 50%;
+}
+
+/* Image styling */
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Center content area */
+.content {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Title styling */
+.title {
+  font-family: 'Beausite Fit', sans-serif;
+  color: var(--color-primary);
+  font-weight: 300;
+  font-size: 1rem;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  display: none;
+}
+
+/* Button container */
+.buttonContainer {
+  margin-top: 0.9375rem;
+  display: flex;
+  justify-content: center;
+}
+
+/* Button styling */
+.button {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-size: 0.7rem;
+  padding: 0.625rem 1.5625rem;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 1.25rem;
+  font-weight: 500;
+  transition:
+    background-color 300ms ease-in-out,
+    box-shadow 300ms ease-in-out,
+    transform 300ms ease-in-out;
+}
+
+.button:hover {
+  background-color: var(--color-secondary);
+  box-shadow: 0px 0px 52px 18px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+/* Responsive breakpoints */
+
+/* Small devices (sm) and up */
+@media (min-width: 640px) {
+  .section {
+    display: flex;
+  }
+
+  .imageContainer {
+    display: block;
+    width: 25%;
+    height: 73vh;
+  }
+
+  .imageContainer:first-child {
+    width: 25%;
+  }
+
+  .imageContainer:last-child {
+    width: 50%;
+  }
+
+  .content {
+    width: 25%;
+  }
+
+  .title {
+    display: block;
+    font-size: 1rem;
+    padding: 0 4.375rem;
+  }
+}
+
+/* Medium devices (md) */
+@media (min-width: 768px) {
+  .imageContainer {
+    height: 50vh;
+  }
+
+  .imageContainer:last-child {
+    height: 50vh;
+  }
+
+  .title {
+    font-size: 2.5rem;
+  }
+}
+
+/* Large devices (lg) */
+@media (min-width: 1024px) {
+  .section {
+    margin-top: 8rem;
+  }
+
+  .imageContainer {
+    height: 73vh;
+  }
+
+  .imageContainer:last-child {
+    height: 73vh;
+  }
+
+  .title {
+    font-size: 1.7rem;
+  }
+}
+
+/* Extra large devices (xl) */
+@media (min-width: 1280px) {
+  .title {
+    font-size: 2.2rem;
+  }
+}

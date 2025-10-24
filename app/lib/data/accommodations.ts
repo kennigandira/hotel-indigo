@@ -1,0 +1,166 @@
+import { Accommodation } from '@/app/lib/types'
+
+export const accommodations: Accommodation[] = [
+  // Standard Rooms
+  {
+    id: 'room-1',
+    slug: 'standard-room',
+    name: 'Standard Room',
+    type: 'room',
+    bedConfiguration: '2 SINGLE OR 1 KING BED',
+    sizeInSqm: 50,
+    sizeInSqft: 538,
+    viewType: 'SURROUNDING NEIGHBORHOOD VIEW',
+    description: 'Comfortable room with private balcony and spa-inspired bathroom.',
+    longDescription: 'Our Standard Room features striking geometric patterns carved into wood, creating distinctive traditional accents throughout. Each room includes a private balcony with daybed and spa-inspired bathroom with premium amenities.',
+    maxOccupancy: 2,
+    features: [
+      { id: 'f1', name: 'Private Balcony', icon: 'balcony' },
+      { id: 'f2', name: 'Daybed', icon: 'chair' },
+      { id: 'f3', name: 'Air Conditioning', icon: 'ac' },
+      { id: 'f4', name: 'Minibar', icon: 'minibar' },
+    ],
+    bathAmenities: [
+      { id: 'b1', name: 'Shower', icon: 'shower' },
+      { id: 'b2', name: 'Spa Amenities', icon: 'spa' },
+      { id: 'b3', name: 'Premium Toiletries', icon: 'toiletries' },
+    ],
+    techAmenities: [
+      { id: 't1', name: 'Espresso Machine', icon: 'coffee' },
+      { id: 't2', name: 'IPTV', icon: 'tv' },
+      { id: 't3', name: 'High-Speed WiFi', icon: 'wifi' },
+    ],
+    images: [
+      '/images/rooms/standard-room-1.jpg',
+      '/images/rooms/standard-room-2.jpg',
+      '/images/rooms/standard-room-3.jpg',
+    ],
+    galleryImages: [
+      '/images/rooms/standard-room-gallery-1.jpg',
+      '/images/rooms/standard-room-gallery-2.jpg',
+    ],
+    videoUrl: 'https://www.youtube.com/embed/standard-room-tour',
+    pricing: {
+      basePrice: 150,
+      currency: 'USD',
+      lastUpdated: '2025-10-23',
+    },
+  },
+  {
+    id: 'room-2',
+    slug: 'standard-room-garden-view',
+    name: 'Standard Room Garden View',
+    type: 'room',
+    bedConfiguration: '2 SINGLE OR 1 KING BED',
+    sizeInSqm: 50,
+    sizeInSqft: 538,
+    viewType: 'GARDEN VIEW',
+    description: 'Charming room overlooking lush gardens with private balcony.',
+    longDescription: 'Enjoy tranquil garden views from your private balcony in our Standard Room Garden View. This room combines comfort with natural beauty.',
+    maxOccupancy: 2,
+    features: [
+      { id: 'f1', name: 'Private Balcony', icon: 'balcony' },
+      { id: 'f2', name: 'Garden View', icon: 'garden' },
+      { id: 'f3', name: 'Daybed', icon: 'chair' },
+    ],
+    bathAmenities: [
+      { id: 'b1', name: 'Shower', icon: 'shower' },
+      { id: 'b2', name: 'Spa Amenities', icon: 'spa' },
+    ],
+    techAmenities: [
+      { id: 't1', name: 'Espresso Machine', icon: 'coffee' },
+      { id: 't2', name: 'IPTV', icon: 'tv' },
+    ],
+    images: [
+      '/images/rooms/standard-garden-1.jpg',
+      '/images/rooms/standard-garden-2.jpg',
+    ],
+    galleryImages: [],
+    pricing: {
+      basePrice: 170,
+      currency: 'USD',
+      lastUpdated: '2025-10-23',
+    },
+  },
+  // Suites
+  {
+    id: 'suite-1',
+    slug: 'one-king-bed-suite-garden-view',
+    name: 'One King Bed Suite Garden View',
+    type: 'suite',
+    bedConfiguration: '1 KING BED',
+    sizeInSqm: 69,
+    sizeInSqft: 742,
+    viewType: 'GARDEN VIEW',
+    description: 'Luxurious suite with living space and garden views.',
+    longDescription: 'Our One King Bed Suite Garden View features extra living space, spa-inspired bathroom with bathtub, and extra large private balcony with daybed. Inspired by Bali traditional cloth, PERADA.',
+    maxOccupancy: 2,
+    hasLivingArea: true,
+    features: [
+      { id: 'f1', name: 'Separate Living Area', icon: 'sofa' },
+      { id: 'f2', name: 'Private Balcony', icon: 'balcony' },
+      { id: 'f3', name: 'Garden View', icon: 'garden' },
+    ],
+    bathAmenities: [
+      { id: 'b1', name: 'Bathtub', icon: 'bathtub' },
+      { id: 'b2', name: 'Shower', icon: 'shower' },
+      { id: 'b3', name: 'Premium Toiletries', icon: 'toiletries' },
+    ],
+    techAmenities: [
+      { id: 't1', name: 'Nespresso Machine with Milk Warmer', icon: 'coffee' },
+      { id: 't2', name: 'Manual Juicer', icon: 'juicer' },
+      { id: 't3', name: 'IPTV', icon: 'tv' },
+    ],
+    images: [
+      '/images/suites/suite-garden-1.jpg',
+      '/images/suites/suite-garden-2.jpg',
+    ],
+    galleryImages: [],
+    pricing: {
+      basePrice: 250,
+      currency: 'USD',
+      lastUpdated: '2025-10-23',
+    },
+  },
+  // Villas
+  {
+    id: 'villa-1',
+    slug: 'one-bedroom-villa',
+    name: 'One Bedroom Villa',
+    type: 'villa',
+    bedConfiguration: '1 KING BED',
+    sizeInSqm: 300,
+    sizeInSqft: 3230,
+    viewType: 'GARDEN VIEW WITH POOL',
+    description: 'Luxury villa with private pool and personalized butler service.',
+    longDescription: 'Delight in the genuine comfort of our luxury Seminyak villas with a private pool, personalized service, verdant gardens, and artful modern design infused with a Balinese touch.',
+    maxOccupancy: 2,
+    hasPrivatePool: true,
+    hasPrivateKitchen: true,
+    butlerService: true,
+    features: [
+      { id: 'f1', name: 'Private Pool', icon: 'pool' },
+      { id: 'f2', name: 'Private Kitchen', icon: 'kitchen' },
+      { id: 'f3', name: '24-hour Butler Service', icon: 'concierge' },
+      { id: 'f4', name: 'Dining Pavilion', icon: 'dining' },
+    ],
+    bathAmenities: [
+      { id: 'b1', name: 'Outdoor Shower', icon: 'shower' },
+      { id: 'b2', name: 'Soaking Tub', icon: 'bathtub' },
+    ],
+    techAmenities: [
+      { id: 't1', name: 'Smart Home System', icon: 'smart' },
+      { id: 't2', name: 'WiFi', icon: 'wifi' },
+    ],
+    images: [
+      '/images/villas/villa-1.jpg',
+      '/images/villas/villa-2.jpg',
+    ],
+    galleryImages: [],
+    pricing: {
+      basePrice: 500,
+      currency: 'USD',
+      lastUpdated: '2025-10-23',
+    },
+  },
+]

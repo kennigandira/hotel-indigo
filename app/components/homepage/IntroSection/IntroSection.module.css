@@ -1,0 +1,13 @@
+/* IntroSection Block */
+
+/* Modifier: introImage */
+.introImage {
+  /* Base image styles - responsive sizing handled via Tailwind classes */
+  /* Animation styles can be added here if needed */
+}
+
+/* Modifier: introBox */
+.introBox {
+  /* Decorative box element */
+  /* Provides visual accent to the hero section */
+}

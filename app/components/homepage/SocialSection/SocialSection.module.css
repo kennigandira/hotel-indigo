@@ -1,0 +1,112 @@
+/* Section container - centered flex layout */
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 0 1rem;
+}
+
+/* Heading styling */
+.heading {
+  font-family: 'Beausite Fit', sans-serif;
+  color: var(--color-primary, #002d52);
+  font-weight: 300;
+  font-size: 1.4rem;
+  text-align: center;
+  text-transform: uppercase;
+  margin: 0;
+  padding-bottom: 0;
+  word-break: break-word;
+}
+
+/* Button wrapper - controls spacing */
+.buttonWrapper {
+  margin-top: 5px;
+  margin-bottom: 20px;
+  display: block;
+}
+
+/* CTA Button styling */
+.button {
+  background-color: var(--color-primary, #002d52);
+  color: var(--color-white, #ffffff);
+  font-size: 0.9rem;
+  padding: 10px 25px;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  transition:
+    background-color 300ms ease-in-out,
+    box-shadow 300ms ease-in-out,
+    transform 300ms ease-in-out;
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.button:hover {
+  background-color: var(--color-secondary, #a26928);
+  box-shadow: 0px 0px 52px 18px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+/* Instagram feed wrapper */
+.iframeWrapper {
+  width: 100%;
+  max-width: 100%;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  margin-bottom: 30px;
+}
+
+/* Iframe styling */
+.iframe {
+  width: 100%;
+  border: 0;
+  overflow: hidden;
+  display: block;
+  height: 282px;
+}
+
+/* Responsive breakpoints */
+
+/* Mobile - base styles already applied */
+@media (min-width: 640px) {
+  /* Small (sm) - adjust heading and button */
+  .heading {
+    font-size: 3rem;
+  }
+
+  .buttonWrapper {
+    margin-top: 20px;
+  }
+}
+
+/* Tablet (md) */
+@media (min-width: 768px) {
+  .section {
+    padding: 0 1.5rem;
+  }
+
+  .heading {
+    font-size: 1.7rem;
+  }
+}
+
+/* Large (lg) */
+@media (min-width: 1024px) {
+  .heading {
+    font-size: 1.7rem;
+  }
+}
+
+/* Extra large (xl) */
+@media (min-width: 1280px) {
+  .heading {
+    font-size: 2.2rem;
+  }
+}

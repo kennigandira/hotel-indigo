@@ -1,0 +1,225 @@
+/* Section container - flex layout */
+.section {
+  display: flex;
+  gap: 15px;
+}
+
+/* Mobile and tablet content sidebar (left 30% on desktop) */
+.contentSidebar {
+  display: block;
+  width: 100%;
+  gap: 20px;
+}
+
+/* Individual content items - wedding and events */
+.contentItem {
+  margin-top: 50px;
+}
+
+.contentItem:first-child {
+  margin-top: 0;
+}
+
+/* Mobile/tablet images */
+.imageMobileTablet {
+  display: block;
+}
+
+.imageImg {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Image rounding for mobile/tablet */
+.imageMobileTablet {
+  overflow: hidden;
+  border-radius: 0 0 100px 0;
+  aspect-ratio: 16 / 9;
+}
+
+/* Text content wrapper */
+.textContent {
+  font-weight: 300;
+  margin-top: 20px;
+}
+
+/* Title styling */
+.title {
+  color: var(--color-primary, #1a1a1a);
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  padding-bottom: 1.25rem;
+  text-align: center;
+  margin: 0;
+}
+
+/* Description text */
+.description {
+  color: var(--color-body, #666);
+  font-size: 0.9rem;
+  text-align: center;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Button container */
+.buttonContainer {
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Button styling */
+.button {
+  background-color: var(--color-primary, #2563eb);
+  color: white;
+  font-size: 0.6rem;
+  padding: 10px 25px;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  transition:
+    background-color 300ms ease-in-out,
+    box-shadow 300ms ease-in-out,
+    transform 300ms ease-in-out;
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.button:hover {
+  background-color: var(--color-secondary, #1e40af);
+  box-shadow: 0px 0px 52px 18px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+/* Desktop image gallery (hidden on mobile/tablet) */
+.imageGallery {
+  display: none;
+  width: 70%;
+  gap: 30px;
+}
+
+.imageWrapper {
+  height: 500px;
+  overflow: hidden;
+}
+
+.imageWrapperRounded {
+  border-radius: 0 0 150px 0;
+}
+
+/* Responsive breakpoints */
+
+/* Tablet (md) */
+@media (min-width: 768px) {
+  .contentSidebar {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    margin-top: 50px;
+  }
+
+  .contentSidebar {
+    flex-direction: column;
+    margin-top: 50px;
+  }
+
+  .contentItem {
+    margin-top: 0;
+  }
+
+  .contentItem:first-child {
+    margin-top: 0;
+  }
+
+  .textContent {
+    margin-top: 20px;
+  }
+
+  .title {
+    font-size: 1.5rem;
+    text-align: left;
+  }
+
+  .description {
+    font-size: 0.8rem;
+    text-align: left;
+  }
+
+  .buttonContainer {
+    justify-content: flex-start;
+  }
+
+  .imageMobileTablet {
+    border-radius: 0;
+  }
+}
+
+/* Desktop (lg) */
+@media (min-width: 1024px) {
+  .section {
+    gap: 30px;
+  }
+
+  .contentSidebar {
+    display: block;
+    width: 30%;
+    gap: 0;
+    margin-top: 0;
+  }
+
+  .contentItem {
+    margin-top: 20px;
+  }
+
+  .contentItem:first-child {
+    margin-top: 0;
+  }
+
+  .imageMobileTablet {
+    display: none;
+  }
+
+  .textContent {
+    margin-top: 20px;
+  }
+
+  .title {
+    font-size: 1.7rem;
+    text-align: left;
+  }
+
+  .description {
+    font-size: 0.8rem;
+    text-align: left;
+  }
+
+  .buttonContainer {
+    justify-content: flex-start;
+    margin-top: 5px;
+  }
+
+  .button {
+    margin-top: 20px;
+  }
+
+  .imageGallery {
+    display: flex;
+    width: 70%;
+    gap: 30px;
+  }
+}
+
+/* Extra large (xl) */
+@media (min-width: 1280px) {
+  .title {
+    font-size: 2.2rem;
+  }
+
+  .description {
+    font-size: 0.9rem;
+  }
+}

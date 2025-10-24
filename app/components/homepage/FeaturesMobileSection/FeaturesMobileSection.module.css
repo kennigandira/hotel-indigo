@@ -1,0 +1,140 @@
+/* Block: section */
+.section {
+  width: 100%;
+  padding: 0;
+  background-color: #ffffff;
+}
+
+/* Block: grid - 2-column layout */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 0;
+  width: 100%;
+}
+
+/* Block: column */
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Block: imageContainer - individual feature cards */
+.imageContainer {
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+  display: block;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+.imageContainer:hover {
+  transform: scale(1.02);
+}
+
+/* Modifier: square aspect ratio (1:1) */
+.imageContainer--square {
+  aspect-ratio: 1 / 1;
+}
+
+/* Modifier: tall aspect ratio (1:1.3) */
+.imageContainer--tall {
+  aspect-ratio: 1 / 1.3;
+}
+
+/* Modifier: wide aspect ratio (16:9) */
+.imageContainer--wide {
+  aspect-ratio: 16 / 9;
+}
+
+/* Image styling */
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Block: overlay - dark background with text */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(37, 37, 37, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.imageContainer:hover .overlay {
+  background-color: rgba(37, 37, 37, 0.5);
+}
+
+/* Block: label - text on overlay */
+.label {
+  color: #ffffff;
+  font-family: 'Beausite Fit', sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0;
+  letter-spacing: 0.05em;
+  line-height: 1;
+}
+
+/* Block: fullWidthWrapper - wrapper for full-width gallery card */
+.fullWidthWrapper {
+  width: 100%;
+  margin-top: 12px;
+}
+
+/* Responsive adjustments for tablets and larger */
+@media (min-width: 768px) {
+  .grid {
+    gap: 16px;
+  }
+
+  .column {
+    gap: 16px;
+  }
+
+  .fullWidthWrapper {
+    margin-top: 16px;
+  }
+
+  .label {
+    font-size: 1.125rem;
+  }
+}
+
+/* Responsive adjustments for desktops */
+@media (min-width: 1024px) {
+  .grid {
+    gap: 20px;
+  }
+
+  .column {
+    gap: 20px;
+  }
+
+  .fullWidthWrapper {
+    margin-top: 20px;
+  }
+
+  .label {
+    font-size: 1.25rem;
+  }
+
+  .imageContainer:hover {
+    transform: scale(1.03);
+  }
+}

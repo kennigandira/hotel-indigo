@@ -1,0 +1,179 @@
+/* Section: Homepage Accommodation */
+.section {
+  position: relative;
+}
+
+/* Block: Background accent box */
+.accoBox {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background-color: var(--color-primary);
+  z-index: -1;
+}
+
+/* Block: Accommodation grid */
+.imageContainer {
+  display: flex;
+  transition: gap 0.3s ease-in-out;
+}
+
+/* Block: Individual accommodation card */
+.imageBox {
+  position: relative;
+  width: calc(100% / 4);
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+}
+
+.imageBox:hover {
+  flex-grow: 1;
+}
+
+/* Block: Image wrapper */
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  height: 100%;
+}
+
+/* Block: Image styling */
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Block: Gradient overlay */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 70%;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.8) 0%,
+    rgba(0, 212, 255, 0) 50%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+/* Block: Description text */
+.description {
+  text-transform: uppercase;
+  text-align: center;
+  color: white;
+  font-weight: 300;
+  position: relative;
+}
+
+/* Modifier: Description line decoration */
+.description::after {
+  content: '';
+  display: block;
+  height: 0;
+  margin-top: 2.5rem;
+  width: 2px;
+  background-color: white;
+  margin-left: auto;
+  margin-right: auto;
+  transition: all 0.5s ease-in-out;
+}
+
+.imageBox:hover .description::after {
+  height: 50px;
+  margin-top: 0.5rem;
+}
+
+.imageBox:first-child .image {
+  object-position: 0%;
+}
+
+.imageBox:nth-child(2) .image {
+  object-position: 32%;
+}
+
+.imageBox:nth-child(3) .image {
+  object-position: 64%;
+}
+
+.imageBox:nth-child(4) .image {
+  object-position: 96%;
+}
+
+/* Block: Dining section wrapper */
+.diningContainer {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+/* Block: Dining image */
+.diningImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.diningImageWrapper {
+  width: 100%;
+  overflow: hidden;
+  border-bottom-left-radius: 100px;
+}
+
+/* Block: Dining content */
+.diningContent {
+  font-weight: 300;
+}
+
+/* Block: Dining heading */
+.diningTitle {
+  color: #cf2728;
+  text-transform: uppercase;
+  padding-bottom: 1.25rem;
+}
+
+/* Block: Dining description */
+.diningDescription {
+  font-size: 0.9rem;
+}
+
+/* Block: Explore button */
+.exploreButton {
+  background-color: #cf2728;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  font-size: 0.6rem;
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  transition:
+    background-color 0.3s ease-in-out,
+    box-shadow 0.3s ease-in-out,
+    transform 0.3s ease-in-out;
+}
+
+.exploreButton:hover {
+  background-color: #b91f20;
+  box-shadow: 0px 0px 52px 18px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+/* Block: Title heading */
+.title {
+  color: var(--color-primary, #1f2937);
+  text-transform: uppercase;
+  font-weight: 300;
+}

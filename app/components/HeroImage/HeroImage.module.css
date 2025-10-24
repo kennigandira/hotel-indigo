@@ -1,0 +1,339 @@
+/* HeroImage Component - BEM Methodology */
+
+/* Block: hero */
+.hero {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Element: hero__image */
+.hero__image {
+  object-fit: cover;
+  object-position: center;
+  width: 100%;
+  height: 100%;
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* Element: hero__video */
+.hero__video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Element: hero__content (text overlay container) */
+.hero__content {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  color: white;
+  z-index: 10;
+  animation: slideUpFade 0.8s ease-out;
+  overflow: hidden;
+}
+
+.hero__content::before,
+.hero__content::after {
+  pointer-events: none;
+}
+
+/* Element: hero__subtitle */
+.hero__subtitle {
+  margin: 0 auto 16px auto;
+  letter-spacing: 2px;
+  opacity: 0.9;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  animation: slideText 0.8s ease-out;
+}
+
+/* Element: hero__title */
+.hero__title {
+  margin: 0 auto 100px;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+  animation: slideText 0.8s ease-out 0.2s backwards;
+}
+
+.hero__controls-container {
+  position: absolute;
+  bottom: 57px;
+  left: 50px;
+  z-index: 20;
+  animation: slideUpFade 0.8s ease-out 0.2s backwards;
+}
+
+/* Element: hero__controls */
+.hero__controls {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Element: hero__control-btn */
+.hero__control-btn {
+  color: white;
+  cursor: pointer;
+}
+
+.hero__control-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.6);
+  transform: scale(1.1);
+}
+
+.hero__control-btn:active {
+  transform: scale(0.95);
+}
+
+.hero__control-btn svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* Element: hero__slideshow-nav */
+.hero__slideshow-nav {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  padding: 0 32px;
+  pointer-events: none;
+  z-index: 15;
+}
+
+/* Element: hero__nav-btn */
+.hero__nav-btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  width: 56px;
+  height: 56px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 32px;
+  font-weight: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  pointer-events: auto;
+  padding: 0;
+  line-height: 1;
+}
+
+.hero__nav-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: scale(1.05);
+}
+
+.hero__nav-btn:active {
+  transform: scale(0.95);
+}
+
+/* Modifier: hero__nav-btn--prev */
+.hero__nav-btn--prev {
+  margin-right: auto;
+}
+
+/* Modifier: hero__nav-btn--next */
+.hero__nav-btn--next {
+  margin-left: auto;
+}
+
+/* Element: hero__indicators */
+.hero__indicators {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+  z-index: 15;
+  animation: slideUpFade 0.8s ease-out 0.1s backwards;
+}
+
+/* Element: hero__indicator */
+.hero__indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.hero__indicator:hover {
+  background: rgba(255, 255, 255, 0.6);
+  transform: scale(1.2);
+}
+
+/* Modifier: hero__indicator--active */
+.hero__indicator--active {
+  background: rgba(255, 255, 255, 0.95);
+  width: 32px;
+  border-radius: 6px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideText {
+  from {
+    opacity: 0;
+    transform: translateX(10%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero {
+    height: 60vh;
+  }
+
+  .hero__content {
+    bottom: 60px;
+  }
+
+  .hero__subtitle {
+    font-size: clamp(12px, 2.5vw, 18px);
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+  }
+
+  .hero__title {
+    font-size: clamp(24px, 6vw, 48px);
+  }
+
+  .hero__slideshow-nav {
+    padding: 0 16px;
+  }
+
+  .hero__nav-btn {
+    width: 44px;
+    height: 44px;
+    font-size: 24px;
+  }
+
+  .hero__controls-container {
+    bottom: 30px;
+  }
+
+  .hero__controls {
+    gap: 16px;
+  }
+
+  .hero__control-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .hero__control-btn svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .hero__indicators {
+    bottom: 30px;
+    gap: 8px;
+  }
+
+  .hero__indicator {
+    width: 8px;
+    height: 8px;
+  }
+
+  .hero__indicator--active {
+    width: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 50vh;
+  }
+
+  .hero__content {
+    bottom: 50px;
+  }
+
+  .hero__subtitle {
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+  }
+
+  .hero__title {
+    font-size: clamp(18px, 5vw, 32px);
+  }
+
+  .hero__slideshow-nav {
+    padding: 0 8px;
+  }
+
+  .hero__nav-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+
+  .hero__controls {
+    gap: 12px;
+  }
+
+  .hero__control-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero__indicator {
+    width: 6px;
+    height: 6px;
+  }
+
+  .hero__indicator--active {
+    width: 18px;
+  }
+}

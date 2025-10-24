@@ -1,0 +1,128 @@
+/* PageTitle Component - BEM Methodology */
+
+/* Block: page-title-container */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  min-height: 300px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 249, 250, 0.95) 100%);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* Element: page-title */
+.title {
+  /* font-size: clamp(28px, 6vw, 48px); */
+  /* font-weight: 700; */
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+  margin: 0;
+  color: var(--color-primary, #1f2937);
+  animation: slideUpFade 0.6s ease-out;
+}
+
+/* Element: page-subtitle */
+.subtitle {
+  font-size: clamp(14px, 3vw, 20px);
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  line-height: 1.6;
+  margin: 16px 0 0 0;
+  color: #666;
+  opacity: 0.9;
+  animation: slideUpFade 0.6s ease-out 0.1s backwards;
+}
+
+/* Modifier: container--dark */
+.container--dark {
+  background: linear-gradient(135deg, rgba(26, 26, 26, 0.95) 0%, rgba(40, 40, 40, 0.95) 100%);
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.container--dark .title {
+  color: #ffffff;
+}
+
+.container--dark .subtitle {
+  color: #d0d0d0;
+}
+
+/* Modifier: container--compact */
+.container--compact {
+  min-height: 200px;
+  padding: 40px 20px;
+}
+
+/* Modifier: container--large */
+.container--large {
+  min-height: 400px;
+  padding: 80px 20px;
+}
+
+/* Animations */
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .container {
+    padding: 40px 16px;
+    min-height: 250px;
+  }
+
+  .container--compact {
+    padding: 30px 16px;
+    min-height: 180px;
+  }
+
+  .container--large {
+    padding: 60px 16px;
+    min-height: 350px;
+  }
+
+  .title {
+    font-size: clamp(24px, 5vw, 36px);
+  }
+
+  .subtitle {
+    font-size: clamp(12px, 2.5vw, 16px);
+    margin-top: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 30px 12px;
+    min-height: 200px;
+  }
+
+  .container--compact {
+    padding: 24px 12px;
+    min-height: 160px;
+  }
+
+  .container--large {
+    padding: 50px 12px;
+    min-height: 300px;
+  }
+
+  .title {
+    font-size: clamp(20px, 4vw, 28px);
+  }
+
+  .subtitle {
+    font-size: clamp(11px, 2vw, 14px);
+    margin-top: 10px;
+  }
+}

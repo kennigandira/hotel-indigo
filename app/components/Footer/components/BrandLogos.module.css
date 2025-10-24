@@ -1,0 +1,119 @@
+.brandLogosSection {
+  background-color: white;
+  padding: 3rem 20px;
+}
+
+@media (min-width: 640px) {
+  .brandLogosSection {
+    padding: 6rem 0;
+  }
+}
+
+.container {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  border: 1px solid #333;
+  padding: 4rem 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding: 6rem 3rem;
+  }
+}
+
+.topLogoWrapper {
+  position: absolute;
+  top: -15px;
+  left: 30px;
+  background: white;
+  padding: 0 10px;
+  z-index: 10;
+}
+
+@media (min-width: 640px) {
+  .topLogoWrapper {
+    left: 70px;
+  }
+}
+
+.topLogo {
+  width: 150px;
+  height: auto;
+}
+
+@media (min-width: 640px) {
+  .topLogo {
+    width: 180px;
+  }
+}
+
+.bottomLogoWrapper {
+  position: absolute;
+  bottom: -15px;
+  right: 30px;
+  background: white;
+  padding: 0 10px;
+  z-index: 10;
+}
+
+@media (min-width: 640px) {
+  .bottomLogoWrapper {
+    right: 70px;
+  }
+}
+
+.bottomLogo {
+  width: 170px;
+  height: auto;
+}
+
+@media (min-width: 640px) {
+  .bottomLogo {
+    width: 200px;
+  }
+}
+
+.brandLogo {
+  width: 100px;
+  height: 100%;
+  object-fit: scale-down;
+  aspect-ratio: 1 / 1;
+  flex-shrink: 0;
+}
+
+@media (min-width: 640px) {
+  .brandLogo {
+    width: 100px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .brandLogo {
+    width: 85px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .brandLogo {
+    width: 110px;
+  }
+}
+
+.brandLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.brandLink:hover {
+  opacity: 0.8;
+}
