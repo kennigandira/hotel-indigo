@@ -1,9 +1,10 @@
 'use client';
 
+import Link from 'next/link';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation } from 'swiper/modules';
 import { Offer } from '@/app/lib/types';
-import { ImageAndContent } from '../ImageAndContent';
+import { ImageAndContent } from '../../ImageAndContent';
 import styles from './ExclusiveOfferSection.module.css';
 
 // Import Swiper styles
@@ -54,22 +55,33 @@ export function ExclusiveOfferSection({ offers, locale }: ExclusiveOfferSectionP
           {offers.map((offer) => (
             <SwiperSlide key={offer.id} className={styles.swiperSlide}>
               <ImageAndContent
-                label="EXCLUSIVE OFFER"
-                heading={offer.title}
-                description={offer.description}
-                button={{
-                  text: 'View All',
-                  href: `/${locale}/offers/${offer.slug}`,
-                }}
-                image={{
-                  src: offer.image,
-                  alt: offer.title,
-                  width: 300,
-                  height: 150,
-                }}
+                images={[
+                  {
+                    src: offer.image,
+                    alt: offer.title,
+                  },
+                ]}
+                imagePosition="left"
                 roundedCorner="top-right"
-                variant="offers"
-              />
+                imageWidth={300}
+                imageHeight={150}
+              >
+                <span className="block uppercase text-center lg:text-left">EXCLUSIVE OFFER</span>
+                <h2 className="text-[1.2rem] md:text-[1.7rem] xl:text-[2.2rem] uppercase leading-[130%] text-center lg:text-left mt-0 mb-0">
+                  {offer.title}
+                </h2>
+                <div className="mt-[1.25rem] text-[0.9rem] lg:text-[0.8rem] text-center lg:text-left">
+                  {offer.description}
+                </div>
+                <div className="flex justify-center lg:block mt-[0.9375rem]">
+                  <Link
+                    href={`/${locale}/offers/${offer.slug}`}
+                    className="bg-primary text-white text-[0.6rem] sm:text-[0.7rem] px-[1.5625rem] py-[0.625rem] rounded-full uppercase inline-block mt-[1.25rem] hover:bg-secondary hover:shadow-[0px_0px_52px_18px_rgba(0,0,0,0.1)] hover:-translate-y-1 transition-all duration-300"
+                  >
+                    View All
+                  </Link>
+                </div>
+              </ImageAndContent>
             </SwiperSlide>
           ))}
         </Swiper>

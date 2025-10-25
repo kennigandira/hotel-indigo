@@ -27,6 +27,7 @@
   position: absolute;
   bottom: 0.75rem;
   left: 0;
+  top: -6px;
   height: 2px;
   width: 0;
   background-color: white;
@@ -64,7 +65,7 @@
   padding: 0.5rem;
   animation: slideDown 0.2s ease-out;
   z-index: 10;
-  margin-top: 0.5rem;
+  margin-top: 0;
 }
 
 .dropdown__menu--right {

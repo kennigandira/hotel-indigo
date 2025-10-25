@@ -1,0 +1,36 @@
+.articleHeader {
+  margin-bottom: 40px;
+}
+
+.articleHeader__title {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .articleHeader__title {
+    font-size: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .articleHeader__title {
+    font-size: 2.8rem;
+  }
+}
+
+.articleHeader__date {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 20px;
+  color: var(--color-text-body);
+}
+
+.articleHeader__icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}

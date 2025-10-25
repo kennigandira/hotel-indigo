@@ -86,6 +86,7 @@ export default function NavBar({ locale }: NavBarProps) {
                     }
                     items={item.items}
                     locale={locale}
+                    href={item.href}
                     isScrolled={navbarScrolled}
                   />
                 ) : (

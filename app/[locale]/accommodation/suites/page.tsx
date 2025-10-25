@@ -33,15 +33,17 @@ export default async function SuitesListingPage({ params }: PageParams) {
                   <div className="grid grid-cols-3 gap-4 mb-6 bg-gray-50 p-4 rounded">
                     <div>
                       <p className="text-sm text-gray-600">Size</p>
-                      <p className="font-bold">{suite.sizeInSqm} SQM</p>
+                      <p className="font-bold">{suite.size.sizeInSqm} SQM</p>
                     </div>
                     <div>
                       <p className="text-sm text-gray-600">Beds</p>
-                      <p className="font-bold">{suite.bedConfiguration}</p>
+                      <p className="font-bold">
+                        {suite.bedConfiguration.map((bed) => `${bed.quantity} ${bed.type === 'kingBed' ? 'King' : 'Single'}`).join(' / ')}
+                      </p>
                     </div>
                     <div>
                       <p className="text-sm text-gray-600">View</p>
-                      <p className="font-bold">{suite.viewType}</p>
+                      <p className="font-bold">{suite.viewType.map((v) => v.replace(/([A-Z])/g, ' $1').trim()).join(', ')}</p>
                     </div>
                   </div>
 
@@ -58,14 +60,8 @@ export default async function SuitesListingPage({ params }: PageParams) {
                     </ul>
                   </div>
 
-                  {/* Pricing & Button */}
-                  <div className="flex justify-between items-center">
-                    {suite.pricing && (
-                      <div>
-                        <p className="text-sm text-gray-600">Starting from</p>
-                        <p className="text-2xl font-bold text-blue-600">${suite.pricing.basePrice}</p>
-                      </div>
-                    )}
+                  {/* Button */}
+                  <div className="flex justify-end items-center">
                     <a
                       href={`/${locale}/accommodation/${suite.slug}`}
                       className="bg-blue-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-blue-700"

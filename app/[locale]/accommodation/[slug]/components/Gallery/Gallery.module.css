@@ -1,0 +1,90 @@
+/* Gallery Block */
+.gallery {
+  width: 100%;
+}
+
+/* Gallery Container */
+.gallery__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  padding: 0 1rem;
+}
+
+@media (min-width: 768px) {
+  .gallery__container {
+    padding: 0 2rem;
+  }
+}
+
+/* Swiper Wrapper */
+.gallery__swiper {
+  width: 100%;
+}
+
+/* Individual Slide */
+.gallery__slide {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  position: relative;
+}
+
+@media (min-width: 640px) {
+  .gallery__slide {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+/* Image Styling */
+.gallery__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Navigation Button Base */
+.gallery__button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+  background: rgba(107, 107, 107, 0.67);
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: background 0.3s ease;
+}
+
+.gallery__button:hover {
+  background: rgba(107, 107, 107, 0.85);
+}
+
+.gallery__button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Previous Button Position */
+.gallery__buttonPrev {
+  left: 0;
+}
+
+/* Next Button Position */
+.gallery__buttonNext {
+  right: 0;
+}
+
+/* Icon Styling */
+.gallery__icon {
+  fill: white;
+  width: 100%;
+  height: 100%;
+}

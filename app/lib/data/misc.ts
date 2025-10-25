@@ -1,4 +1,4 @@
-import { Award, LocalAttraction, FAQ, ContactInfo, MapSectionData } from '@/app/lib/types';
+import { Award, LocalAttraction, FAQ, ContactInfo, MapSectionData, SocialLink, BrandLogo } from '@/app/lib/types';
 
 export const awards: Award[] = [
   {
@@ -79,69 +79,62 @@ export const localAttractions: LocalAttraction[] = [
 export const faqs: FAQ[] = [
   {
     id: 'faq-1',
-    question: 'Is parking available at the hotel?',
-    answer: 'Yes, complimentary parking is provided for all hotel guests.',
+    question: 'How much is parking at Hotel Indigo Bali Seminyak Beach?',
+    answer: 'Complimentary parking is available at Hotel Indigo Bali Seminyak Beach for hotel guests.',
     category: 'facilities',
   },
   {
     id: 'faq-2',
-    question: 'What is the cancellation policy?',
+    question: 'Can I cancel my booking at Hotel Indigo Bali Seminyak Beach for a full refund?',
     answer:
-      'Cancellations made 48 hours before check-in are eligible for a full refund. Cancellations within 48 hours may incur charges.',
+      'Cancellation policies vary by rate and booking platform. Please review your booking confirmation or contact our reservations team for specific details about your reservation.',
     category: 'booking',
   },
   {
     id: 'faq-3',
-    question: 'Does the hotel have on-site dining options?',
+    question: 'Does Hotel Indigo Bali Seminyak Beach have a restaurant on site?',
     answer:
-      'Yes, we offer 8 dining venues including restaurants, cafes, and bars catering to various cuisines and preferences.',
+      'Yes, Hotel Indigo Bali Seminyak Beach features multiple dining venues including restaurants, cafes, and bars offering a variety of international and local cuisines.',
     category: 'dining',
   },
   {
     id: 'faq-4',
-    question: 'What are the check-in and check-out times?',
+    question: 'What are the check-in and check-out times for Hotel Indigo Bali Seminyak Beach?',
     answer:
-      'Standard check-in is at 2:00 PM and check-out is at 12:00 PM. Early check-in and late check-out can be arranged based on availability.',
+      'Check-in time is 3:00 PM and check-out time is 12:00 PM. Early check-in and late check-out may be available upon request and subject to availability.',
     category: 'booking',
   },
   {
     id: 'faq-5',
-    question: 'Is the pool available for all guests?',
-    answer: 'Yes, our pools are available for all hotel guests during designated operating hours.',
+    question: 'Does Hotel Indigo Bali Seminyak Beach have a pool?',
+    answer: 'Yes, Hotel Indigo Bali Seminyak Beach features beautiful pool facilities for guests to enjoy during their stay.',
     category: 'facilities',
   },
   {
     id: 'faq-6',
-    question: 'Does the hotel have fitness facilities?',
+    question: 'Is there a fitness center at Hotel Indigo Bali Seminyak Beach?',
     answer:
-      'Yes, we operate a 24/7 gym with state-of-the-art equipment and personal training services.',
+      'Yes, the hotel offers a fully-equipped fitness center available 24/7 for guests to maintain their wellness routine.',
     category: 'facilities',
   },
   {
     id: 'faq-7',
-    question: 'Is WiFi available throughout the property?',
-    answer: 'Yes, high-speed WiFi is complimentary for all guests throughout the hotel.',
+    question: 'Does Hotel Indigo Bali Seminyak Beach offer free Wi-Fi?',
+    answer: 'Yes, complimentary high-speed Wi-Fi is available throughout the hotel for all guests.',
     category: 'facilities',
   },
   {
     id: 'faq-8',
-    question: 'Are pets allowed at the hotel?',
-    answer: 'We welcome well-behaved pets with prior notification. Additional fees may apply.',
+    question: 'Can I bring my pet to Hotel Indigo Bali Seminyak Beach?',
+    answer: 'Please contact the hotel directly to inquire about our pet policy and any applicable fees or restrictions.',
     category: 'policies',
   },
   {
     id: 'faq-9',
-    question: 'Is there a special program for children?',
+    question: 'What is the Hotel Indigo Bali Seminyak Beach policy for children?',
     answer:
-      'Yes, we offer kid-friendly amenities and special activities. Please inquire at the front desk for details.',
+      'Children are welcome at Hotel Indigo Bali Seminyak Beach. For specific policies regarding age requirements, additional charges, or child-friendly amenities, please contact our reservations team.',
     category: 'children',
-  },
-  {
-    id: 'faq-10',
-    question: 'How do I book spa services?',
-    answer:
-      'Spa services can be booked through the front desk, our website, or by calling Sava Spa directly.',
-    category: 'wellness',
   },
 ];
 
@@ -213,3 +206,160 @@ export const mapSectionData: MapSectionData = {
   ],
   resortMapUrl: '/pdf/resort-map-2025.pdf',
 };
+
+// Social Media Links
+export const socialMediaLinks: SocialLink[] = [
+  {
+    id: 'social-1',
+    platform: 'facebook',
+    url: 'https://www.facebook.com/HotelIndigoBaliSeminyak',
+    ariaLabel: 'Follow us on Facebook',
+  },
+  {
+    id: 'social-2',
+    platform: 'instagram',
+    url: 'https://www.instagram.com/hotelindigobaliseminyak/',
+    ariaLabel: 'Follow us on Instagram',
+  },
+  {
+    id: 'social-3',
+    platform: 'twitter',
+    url: 'https://twitter.com/HotelIndigoBali',
+    ariaLabel: 'Follow us on Twitter',
+  },
+  {
+    id: 'social-4',
+    platform: 'tripadvisor',
+    url: 'https://www.tripadvisor.com/Hotel_Review-g469404-d7107653-Reviews-Hotel_Indigo_Bali_Seminyak_Beach-Seminyak_Kuta_District_Bali.html',
+    ariaLabel: 'Read our reviews on TripAdvisor',
+  },
+  {
+    id: 'social-5',
+    platform: 'youtube',
+    url: 'https://www.youtube.com/@HotelIndigoBaliSeminyak',
+    ariaLabel: 'Watch us on YouTube',
+  },
+  {
+    id: 'social-6',
+    platform: 'tiktok',
+    url: 'https://www.tiktok.com/@hotelindigobaliseminyak',
+    ariaLabel: 'Follow us on TikTok',
+  },
+  {
+    id: 'social-7',
+    platform: 'linkedin',
+    url: 'https://www.linkedin.com/company/hotel-indigo-bali-seminyak-beach/',
+    ariaLabel: 'Connect with us on LinkedIn',
+  },
+];
+
+// Brand Partner Logos (IHG Family)
+export const brandPartners: BrandLogo[] = [
+  {
+    id: 'brand-1',
+    name: 'Six Senses',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/Six%20Senses.png',
+    link: 'https://www.ihg.com/sixsenses/',
+    alt: 'Six Senses Hotels Resorts Spas',
+  },
+  {
+    id: 'brand-2',
+    name: 'Regent',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/Regent.png',
+    link: 'https://www.ihg.com/regent/',
+    alt: 'Regent Hotels & Resorts',
+  },
+  {
+    id: 'brand-3',
+    name: 'InterContinental',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/InterContinental.png',
+    link: 'https://www.ihg.com/intercontinental/',
+    alt: 'InterContinental Hotels & Resorts',
+  },
+  {
+    id: 'brand-4',
+    name: 'Kimpton',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/Kimpton.png',
+    link: 'https://www.ihg.com/kimptonhotels/',
+    alt: 'Kimpton Hotels & Restaurants',
+  },
+  {
+    id: 'brand-5',
+    name: 'Hotel Indigo',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/Hotel%20Indigo.png',
+    link: 'https://www.ihg.com/hotelindigo/',
+    alt: 'Hotel Indigo',
+  },
+  {
+    id: 'brand-6',
+    name: 'voco',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/voco.png',
+    link: 'https://www.ihg.com/voco/',
+    alt: 'voco Hotels',
+  },
+  {
+    id: 'brand-7',
+    name: 'Crowne Plaza',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/Crowne%20Plaza.png',
+    link: 'https://www.ihg.com/crowneplaza/',
+    alt: 'Crowne Plaza Hotels & Resorts',
+  },
+  {
+    id: 'brand-8',
+    name: 'EVEN Hotels',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/EVEN%20Hotels.png',
+    link: 'https://www.ihg.com/evenhotels/',
+    alt: 'EVEN Hotels',
+  },
+  {
+    id: 'brand-9',
+    name: 'Holiday Inn',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/Holiday%20Inn.png',
+    link: 'https://www.ihg.com/holidayinn/',
+    alt: 'Holiday Inn',
+  },
+  {
+    id: 'brand-10',
+    name: 'Holiday Inn Express',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/Holiday%20Inn%20Express.png',
+    link: 'https://www.ihg.com/holidayinnexpress/',
+    alt: 'Holiday Inn Express',
+  },
+  {
+    id: 'brand-11',
+    name: 'Garner',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/Garner.png',
+    link: 'https://www.ihg.com/garner/',
+    alt: 'Garner',
+  },
+  {
+    id: 'brand-12',
+    name: 'avid hotels',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/avid%20hotels.png',
+    link: 'https://www.ihg.com/avidhotels/',
+    alt: 'avid hotels',
+  },
+  {
+    id: 'brand-13',
+    name: 'Staybridge Suites',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/Staybridge%20Suites.png',
+    link: 'https://www.ihg.com/staybridge/',
+    alt: 'Staybridge Suites',
+  },
+  {
+    id: 'brand-14',
+    name: 'Atwell Suites',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/Atwell%20Suites.png',
+    link: 'https://www.ihg.com/atwellsuites/',
+    alt: 'Atwell Suites',
+  },
+  {
+    id: 'brand-15',
+    name: 'Candlewood Suites',
+    url: 'https://www.ihg.com/content/dam/ibc/images/Brand/Logos/Candlewood%20Suites.png',
+    link: 'https://www.ihg.com/candlewood/',
+    alt: 'Candlewood Suites',
+  },
+];
+
+// Import the types at the top if not already imported

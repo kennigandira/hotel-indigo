@@ -1,0 +1,154 @@
+/* Block: Swiper container */
+.swiper {
+  position: relative;
+  padding-bottom: 60px;
+}
+
+/* Block: Individual slide */
+.slide {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  position: relative;
+}
+
+@media (min-width: 640px) {
+  .slide {
+    aspect-ratio: 0.7 / 1;
+  }
+}
+
+/* Block: Card wrapper */
+.card {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* Block: Image */
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+/* Block: Gradient overlay */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 200px;
+  font-family: var(--font-beausite);
+  font-weight: 300;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.8) 0%,
+    rgba(0, 0, 0, 0.4) 40%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 20px;
+}
+
+/* Block: Title text */
+.title {
+  text-transform: uppercase;
+  color: white;
+  font-size: 1.2rem;
+  line-height: 1.2rem;
+  padding: 0 20px;
+  text-align: center;
+  position: relative;
+  transition: all 0.5s ease-in-out;
+}
+
+/* Modifier: Title decoration line */
+.title::after {
+  content: '';
+  display: block;
+  height: 0;
+  width: 2px;
+  background-color: white;
+  margin: 20px auto 0;
+  transition: all 0.5s ease-in-out;
+}
+
+.card:hover .title::after {
+  height: 50px;
+  margin-top: 8px;
+}
+
+/* Block: Navigation buttons */
+.navButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 30px;
+  height: 30px;
+  background-color: rgba(107, 107, 107, 0.67);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border-radius: 0;
+}
+
+@media (min-width: 640px) {
+  .navButton {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+.navButton:hover {
+  background-color: rgba(107, 107, 107, 0.9);
+}
+
+.navButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Modifier: Previous button */
+.buttonPrev {
+  left: 10px;
+}
+
+@media (min-width: 640px) {
+  .buttonPrev {
+    left: 0;
+  }
+}
+
+/* Modifier: Next button */
+.buttonNext {
+  right: 10px;
+}
+
+@media (min-width: 640px) {
+  .buttonNext {
+    right: 0;
+  }
+}
+
+/* Swiper disabled state for navigation buttons */
+.navButton.swiper-button-disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  pointer-events: none;
+}

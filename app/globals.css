@@ -18,7 +18,7 @@
 :root {
   --color-primary: #002d52;
   --color-secondary: #a26928;
-  --color-grey: #f4f4f1;
+  --color-ivory: #f4f4f1;
   --color-text-body: #333333;
   --color-white: #ffffff;
   --swiper-pagination-bullet-width: 15px;
@@ -31,7 +31,7 @@
 @theme inline {
   --color-primary: var(--color-primary);
   --color-secondary: var(--color-secondary);
-  --color-gray: var(--color-grey);
+  --color-ivory: var(--color-ivory);
   --color-white: var(--color-white);
   --font-sans: var(--font-beausite);
 }
@@ -39,6 +39,7 @@
 body {
   background: var(--color-white);
   color: var(--color-text-body);
+  font-weight: 300;
   font-family: 'Beausite Fit', sans-serif;
 }
 

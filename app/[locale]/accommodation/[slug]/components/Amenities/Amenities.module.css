@@ -1,0 +1,113 @@
+/* Amenities Component - BEM Methodology */
+
+/* Block: title */
+.title {
+  color: var(--color-primary);
+  font-family: var(--font-primary);
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  font-weight: 300;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .title {
+    font-size: 2.2rem;
+  }
+}
+
+/* Block: policyText */
+.policyText {
+  text-align: center;
+  font-size: 0.7rem;
+  margin-bottom: 3rem;
+  margin-top: 2rem;
+}
+
+@media (min-width: 640px) {
+  .policyText {
+    font-size: 0.9rem;
+  }
+}
+
+/* Block: categoriesGrid */
+.categoriesGrid {
+  display: flex;
+  padding: 0 10px;
+  flex-direction: column;
+  gap: 30px;
+}
+
+@media (min-width: 640px) {
+  .categoriesGrid {
+    flex-direction: row;
+    gap: 40px;
+  }
+}
+
+/* Block: category */
+.category {
+  font-size: 0.9rem;
+  margin-top: 0;
+}
+
+@media (min-width: 640px) {
+  .category {
+    width: calc(100% / 3);
+  }
+}
+
+/* Element: categoryTitle */
+.categoryTitle {
+  text-transform: uppercase;
+  color: var(--color-primary);
+  font-weight: 300;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .categoryTitle {
+    text-align: left;
+  }
+}
+
+/* Block: amenitiesList */
+.amenitiesList {
+  padding: 0 20px;
+  list-style: none;
+}
+
+@media (min-width: 640px) {
+  .amenitiesList {
+    padding: 0;
+  }
+}
+
+/* Element: amenityItem */
+.amenityItem {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+@media (min-width: 640px) {
+  .amenityItem {
+    margin-bottom: 20px;
+  }
+}
+
+/* Element: iconWrapper */
+.iconWrapper {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconWrapper :global(svg) {
+  height: 1.5rem;
+  width: 1.5rem;
+}

@@ -17,9 +17,14 @@ export const eventVenues: EventVenue[] = [
       'Dedicated Wedding Coordinator',
     ],
     images: [
-      '/images/events/wedding-1.jpg',
-      '/images/events/wedding-2.jpg',
-      '/images/events/wedding-3.jpg',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/ade/935/684ade935dc95766093988.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/ade/dc3/684adedc330d6625549331.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/adf/263/684adf263b5be076088669.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/adf/6c3/684adf6c33b24033736439.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/adf/b48/684adfb48f55d234193366.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/ae0/019/684ae0019b89e867997865.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/ae0/462/684ae046254dc195868396.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/ae0/8da/684ae08da6e52698421702.webp',
     ],
     subVenues: [
       {
@@ -79,8 +84,8 @@ export const eventVenues: EventVenue[] = [
       'Catering Services',
     ],
     images: [
-      '/images/events/meeting-1.jpg',
-      '/images/events/meeting-2.jpg',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/ae1/1d4/684ae11d42b28524887330.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/ae1/605/684ae1605badc656296732.webp',
     ],
     subVenues: [
       {

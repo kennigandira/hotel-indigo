@@ -1,0 +1,24 @@
+/* FAQ Component - BEM Methodology */
+/* Minimal CSS Module for animations that can't be done with Tailwind */
+
+/* Arrow rotation animation */
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+/* Rotate arrow when accordion is open */
+input:checked + label .arrow {
+  transform: rotate(180deg);
+}
+
+/* Content collapse/expand animation */
+.content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.7s ease;
+}
+
+/* Expand content when accordion is open */
+input:checked ~ .content {
+  max-height: 500px;
+}

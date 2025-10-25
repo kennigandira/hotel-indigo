@@ -8,7 +8,7 @@ const config: Config = {
         primary: 'var(--color-primary)',
         secondary: 'var(--color-secondary)',
         white: 'var(--color-white)',
-        grey: 'var(--color-grey)',
+        ivory: 'var(--color-ivory)',
       },
     },
   },

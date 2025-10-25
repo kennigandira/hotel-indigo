@@ -1,0 +1,103 @@
+/* Offers Component - BEM Naming Convention */
+
+/* Block: offers carousel container */
+.offersCarousel {
+  position: relative;
+  width: 100%;
+}
+
+/* Element: swiper container */
+.swiper {
+  width: 100%;
+}
+
+/* Element: offer title with hover effect */
+.offerTitle {
+  text-align: center;
+  text-transform: uppercase;
+  color: white;
+  font-size: 1.2rem;
+  position: relative;
+}
+
+/* Pseudo-element for animated line under title */
+.offerTitle::after {
+  content: '';
+  display: block;
+  height: 0;
+  width: 2px;
+  background-color: white;
+  margin: 1.25rem auto 0;
+  transition: all 0.5s ease-in-out;
+}
+
+/* Hover state - grow line */
+a:hover .offerTitle::after {
+  height: 50px;
+  margin-top: 0.5rem;
+}
+
+/* Responsive font size for offer title */
+@media (min-width: 640px) {
+  .offerTitle {
+    font-size: 1.8rem;
+  }
+}
+
+/* Element: navigation button */
+.navigationButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  background-color: #6b6b6bab;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: background-color 0.3s ease-in-out;
+}
+
+/* Responsive sizing for navigation buttons */
+@media (min-width: 640px) {
+  .navigationButton {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+.navigationButton:hover {
+  background-color: #5a5a5aab;
+}
+
+/* Modifier: previous button */
+.prevButton {
+  left: 10px;
+}
+
+@media (min-width: 640px) {
+  .prevButton {
+    left: 16vw;
+  }
+}
+
+/* Modifier: next button */
+.nextButton {
+  right: 10px;
+}
+
+@media (min-width: 640px) {
+  .nextButton {
+    right: 16vw;
+  }
+}
+
+/* Modifier: disabled state (when at start/end of carousel) */
+.prevButton.swiper-button-disabled,
+.nextButton.swiper-button-disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

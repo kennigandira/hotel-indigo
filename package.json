@@ -12,7 +12,10 @@
     "build-storybook": "storybook build"
   },
   "dependencies": {
+    "@headlessui/react": "^2.2.9",
     "@types/react-google-recaptcha": "^2.1.9",
+    "date-fns": "^4.1.0",
+    "html-react-parser": "^5.2.7",
     "next": "15.5",
     "react": "19.2.0",
     "react-datepicker": "^8.8.0",
@@ -25,15 +28,12 @@
     "@storybook/addon-a11y": "^9.1.13",
     "@storybook/addon-docs": "^9.1.13",
     "@storybook/addon-onboarding": "^9.1.13",
-    "@storybook/addon-vitest": "^9.1.13",
     "@storybook/nextjs": "^9.1.13",
     "@storybook/nextjs-vite": "^9.1.13",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@vitest/browser": "^4.0.1",
-    "@vitest/coverage-v8": "^4.0.1",
     "eslint": "^9",
     "eslint-config-next": "15.5",
     "eslint-plugin-storybook": "^9.1.13",
@@ -42,7 +42,6 @@
     "storybook": "^9.1.13",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "typescript-plugin-css-modules": "^5.2.0",
-    "vitest": "^4.0.1"
+    "typescript-plugin-css-modules": "^5.2.0"
   }
 }

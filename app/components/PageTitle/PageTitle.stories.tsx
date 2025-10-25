@@ -94,3 +94,28 @@ export const LongTitle: Story = {
     size: 'default',
   },
 }
+
+/**
+ * With image on the right side (like dining page)
+ */
+export const WithImage: Story = {
+  args: {
+    title: 'Dining',
+    subtitle: 'Our unique food and beverage concept is inspired by our vibrant neighborhood, which has become a melting pot of all flavors of the world but still holds a strong influence from local culinary traditions.',
+    image: '/images/dining.png',
+    imageAlt: 'Dining at Hotel Indigo',
+    imageWidth: 240,
+    imageHeight: 240,
+  },
+}
+
+/**
+ * Left aligned text without image
+ */
+export const LeftAligned: Story = {
+  args: {
+    title: 'Wellness',
+    subtitle: 'Discover our world-class wellness facilities designed for your ultimate relaxation and rejuvenation.',
+    alignment: 'left',
+  },
+}

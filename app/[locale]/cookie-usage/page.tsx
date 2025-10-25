@@ -2,57 +2,104 @@ import { PageParams } from '@/app/lib/types'
 
 export default async function CookieUsagePage({ params }: PageParams) {
   const { locale } = await params
+
   return (
-    <article className="max-w-4xl mx-auto px-4 py-16">
-      <h1 className="text-4xl font-bold mb-8">Cookie Usage</h1>
+    <section className="py-[3rem] sm:py-[5rem]">
+      <div className="container mx-auto font-primary font-light">
+        <h1 className="uppercase text-primary text-[1.5rem] sm:text-[2.5rem] mb-[30px]">
+          Cookie Usage Policy
+        </h1>
 
-      <div className="prose prose-lg max-w-none space-y-6 text-gray-700">
-        <section>
-          <h2 className="text-2xl font-bold mb-4">What are Cookies?</h2>
-          <p>
-            Cookies are small files that are stored on your browser or device when you visit our website. They help us
-            remember your preferences and improve your browsing experience.
-          </p>
-        </section>
+        <div className="text-[.9rem]">
+          <p className="mb-[15px] font-semibold">What we collect</p>
 
-        <section>
-          <h2 className="text-2xl font-bold mb-4">How We Use Cookies</h2>
-          <p>We use cookies to:</p>
-          <ul className="list-disc list-inside space-y-2 mt-4">
-            <li>Remember your login information</li>
-            <li>Track your preferences and browsing history</li>
-            <li>Analyze website traffic and performance</li>
-            <li>Provide personalized recommendations</li>
-            <li>Display relevant advertisements</li>
+          <p className="mb-[15px]">We may collect the following information:</p>
+
+          <ul className="list-decimal ml-[40px] mb-[15px]">
+            <li>name and job title</li>
+            <li>contact information including email address</li>
+            <li>demographic information such as postcode, preferences and interests</li>
+            <li>other information relevant to customer surveys and/or offers</li>
           </ul>
-        </section>
 
-        <section>
-          <h2 className="text-2xl font-bold mb-4">Types of Cookies</h2>
-          <p>
-            <strong>Essential Cookies:</strong> Required for basic website functionality
-          </p>
-          <p>
-            <strong>Performance Cookies:</strong> Help us understand how visitors use our website
-          </p>
-          <p>
-            <strong>Marketing Cookies:</strong> Used to deliver relevant advertisements
-          </p>
-        </section>
+          <p className="mb-[15px] font-semibold">What we do with the information we gather</p>
 
-        <section>
-          <h2 className="text-2xl font-bold mb-4">Managing Cookies</h2>
-          <p>
-            You can control cookie settings in your browser. Most browsers allow you to refuse cookies or alert you
-            when cookies are being sent.
+          <p className="mb-[15px]">
+            We require this information to understand your needs and provide you with a better
+            service, and in particular for the following reasons:
           </p>
-        </section>
 
-        <section>
-          <h2 className="text-2xl font-bold mb-4">Contact Us</h2>
-          <p>If you have questions about our cookie policy, please contact us at hotelindigobali.reservations@ihg.com</p>
-        </section>
+          <ul className="list-decimal ml-[40px] mb-[15px]">
+            <li>Internal record keeping</li>
+            <li>We may use the information to improve our products and services.</li>
+            <li>
+              We may periodically send promotional emails about new products, special offers or
+              other information which we think you may find interesting using the email address
+              which you have provided.
+            </li>
+            <li>
+              From time to time, we may also use your information to contact you for market
+              research purposes. We may contact you by email, phone, fax or mail.
+            </li>
+            <li>We may use the information to customise the website according to your interests.</li>
+          </ul>
+
+          <p className="mb-[15px] font-semibold">Security</p>
+
+          <p className="mb-[15px]">
+            We are committed to ensuring that your information is secure. In order to prevent
+            unauthorised access or disclosure, we have put in place suitable physical, electronic
+            and managerial procedures to safeguard and secure the information we collect online.
+          </p>
+
+          <p className="mb-[15px] font-semibold">Links to other websites</p>
+
+          <p className="mb-[15px]">
+            Our website may contain links to other websites of interest. However, once you have
+            used these links to leave our site, you should note that we do not have any control
+            over that other website. Therefore, we cannot be responsible for the protection and
+            privacy of any information which you provide whilst visiting such sites and such sites
+            are not governed by this privacy statement. You should exercise caution and look at the
+            privacy statement applicable to the website in question.
+          </p>
+
+          <p className="mb-[15px] font-semibold">Controlling your personal information</p>
+
+          <p className="mb-[15px]">
+            You may choose to restrict the collection or use of your personal information in the
+            following ways:
+          </p>
+
+          <p className="mb-[15px]">
+            Whenever you are asked to fill in a form on the website, look for the box that you can
+            click to indicate that you do not want the information to be used by anybody for direct
+            marketing purposes
+          </p>
+
+          <p className="mb-[15px]">
+            If you have previously agreed to us using your personal information for direct marketing
+            purposes, you may change your mind at any time by writing to us from contat email here.
+          </p>
+
+          <p className="mb-[15px]">
+            We will not sell, distribute or lease your personal information to third parties unless
+            we have your permission or are required by law to do so.
+          </p>
+
+          <p className="mb-[15px]">
+            We may use your personal information to send you promotional information about third
+            parties which we think you may find interesting if you tell us that you wish this to
+            happen.
+          </p>
+
+          <p className="mb-[15px]">
+            You may request details of personal information which we hold about you under the Data
+            Protection Act 1998. A small fee will be payable. If you would like a copy of the
+            information held on you please write to Hotel Indigo Bali Seminyak Beach JI.Camplung
+            Tanduk No. 10 Seminyak, Bali Indonesia.
+          </p>
+        </div>
       </div>
-    </article>
+    </section>
   )
 }

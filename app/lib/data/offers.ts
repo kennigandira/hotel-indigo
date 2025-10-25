@@ -5,10 +5,17 @@ export const offers: Offer[] = [
     id: 'offer-1',
     slug: 'monopoly-bali-edition',
     title: 'MONOPOLY: Bali Edition',
-    category: 'accommodation',
+    category: 'event',
     description: 'The world\'s most famous board game, MONOPOLY, was unveiled in a grand celebration that brought together key tourism stakeholders, local entities, and enthusiastic guests eager to experience the island\'s first-ever official MONOPOLY board.',
     longDescription: 'A unique experience combining luxury accommodation with the iconic Monopoly Bali Edition board game.',
     image: 'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/685/a47/793/685a477936f99422181215.webp',
+    images: [
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/685/a47/793/685a477936f99422181215.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/685/a48/73a/685a4873ae4fc169140336.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/685/a47/793/685a477936bae965397111.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/685/a48/73a/685a4873af004821599462.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/685/a48/745/685a487454989668984018.webp',
+    ],
     validFrom: '2025-01-01',
     validUntil: '2025-12-31',
     discount: {
@@ -38,12 +45,18 @@ export const offers: Offer[] = [
     longDescription:
       'Enjoy our exclusive Summer in Bali offer featuring complimentary airport pick-up and a sumptuous breakfast experience at our property.',
     image: 'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/593/998/682593998fb79349110485.webp',
-    validFrom: '2025-06-01',
-    validUntil: '2025-08-31',
+    images: [
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/593/998/682593998fb79349110485.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/593/99c/68259399c0316239649486.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/593/9a3/6825939a37825407964300.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/593/9ae/6825939ae5fd6120925029.webp',
+    ],
+    validFrom: '2025-01-01',
+    validUntil: '2025-09-30',
     discount: {
       percentage: 20,
     },
-    terms: 'Valid for bookings made between specific dates. Subject to availability.',
+    terms: 'Bookable until September 30, 2025. Stays until November 30, 2025. Subject to availability.',
   },
   {
     id: 'offer-4',
@@ -53,6 +66,12 @@ export const offers: Offer[] = [
     description: 'Book directly through IHG\'s website and/or mobile apps to secure the lowest available room rate',
     longDescription: 'Book directly through IHG\'s website and/or mobile apps to secure the lowest available room rate.',
     image: 'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/847/328/6728473287ab4464102184.webp',
+    images: [
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/847/328/6728473287ab4464102184.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/847/328/67284732893d1876819539.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/847/330/672847330cdc7426001014.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/847/330/672847330f8a7493671187.webp',
+    ],
     validFrom: '2025-01-01',
     validUntil: '2025-12-31',
     discount: {
@@ -67,6 +86,12 @@ export const offers: Offer[] = [
     description: 'Complimentary daily resort credit starts from IDR 300.000',
     longDescription: 'Enjoy complimentary daily resort credit starting from IDR 300,000 for an enhanced stay experience.',
     image: 'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/849/673/672849673d380172718512.webp',
+    images: [
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/849/673/672849673d380172718512.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/849/624/6728496244d48399747264.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/849/62b/67284962bf9fd757578024.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/849/62d/67284962db59c045604763.webp',
+    ],
     validFrom: '2025-01-01',
     validUntil: '2025-12-31',
     discount: {
@@ -81,6 +106,11 @@ export const offers: Offer[] = [
     description: 'Awaken your senses with a complimentary breakfast that promises to kickstart your day in the most delicious way possible.',
     longDescription: 'Awaken your senses with a complimentary breakfast that promises to kickstart your day in the most delicious way possible.',
     image: 'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/85b/2c5/67285b2c579b8430702769.webp',
+    images: [
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/85b/2c5/67285b2c579b8430702769.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/85b/2c5/67285b2c5a3fc613845636.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/85b/2cc/67285b2ccda06323346015.webp',
+    ],
     validFrom: '2025-01-01',
     validUntil: '2025-12-31',
     discount: {
@@ -95,6 +125,11 @@ export const offers: Offer[] = [
     description: 'Booking at least 14 days or more in advance to enjoy up to 10% savings on our Best Flexible Rates',
     longDescription: 'Booking at least 14 days or more in advance to enjoy up to 10% savings on our Best Flexible Rates',
     image: 'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/859/c65/672859c6578a1726554799.webp',
+    images: [
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/859/c65/672859c6578a1726554799.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/859/c5b/672859c5b8be7732880744.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/859/cbb/672859cbbf916502605501.webp',
+    ],
     validFrom: '2025-01-01',
     validUntil: '2025-12-31',
     discount: {
@@ -109,6 +144,12 @@ export const offers: Offer[] = [
     description: 'Perfect stay with delicious breakfast and dinner included.',
     longDescription: 'Perfect stay with delicious breakfast and dinner included.',
     image: 'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/860/9d7/6728609d7db72772923251.webp',
+    images: [
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/860/9d7/6728609d7db72772923251.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/860/9d7/6728609d7db76724953245.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/860/9e2/6728609e2754e417037791.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/860/a3e/672860a3e3b8a257429552.webp',
+    ],
     validFrom: '2025-01-01',
     validUntil: '2025-12-31',
     discount: {
@@ -123,6 +164,12 @@ export const offers: Offer[] = [
     description: 'Stay 5 nights or more and save up to 10% from our rate.',
     longDescription: 'Stay 5 nights or more and save up to 10% from our rate.',
     image: 'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/862/435/6728624353eb2231504280.webp',
+    images: [
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/862/435/6728624353eb2231504280.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/862/469/6728624695bc1983822827.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/862/4d3/6728624d39e7e652441232.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/862/4d2/6728624d2922b844407965.webp',
+    ],
     validFrom: '2025-01-01',
     validUntil: '2025-12-31',
     discount: {
@@ -137,6 +184,11 @@ export const offers: Offer[] = [
     description: 'Celebrate the tropical festivity in holistic relaxation',
     longDescription: 'Celebrate the tropical festivity in holistic relaxation with our exclusive spa packages.',
     image: 'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/68d/bca/31a/68dbca31aea19047160489.webp',
+    images: [
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/68d/bca/31a/68dbca31aea19047160489.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/68d/bca/3b4/68dbca3b48ca0992870816.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/68d/bca/3f5/68dbca3f570aa835256923.webp',
+    ],
     validFrom: '2025-01-01',
     validUntil: '2025-12-31',
     discount: {

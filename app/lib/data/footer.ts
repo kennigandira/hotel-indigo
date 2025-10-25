@@ -187,6 +187,11 @@ export const IHG_LINKS: FooterLink[] = [
     isExternal: true,
     target: '_blank',
   },
+  {
+    id: 'sitemap',
+    label: 'Site Map',
+    href: '/[locale]/sitemap',
+  },
 ];
 
 /**

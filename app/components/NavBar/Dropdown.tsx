@@ -9,6 +9,7 @@ interface DropdownProps {
   trigger: React.ReactNode;
   items: NavLink[];
   locale: string;
+  href?: string;
   isButton?: boolean;
   menuPosition?: 'left' | 'right';
   defaultOpen?: boolean;
@@ -19,6 +20,7 @@ export function Dropdown({
   trigger,
   items,
   locale,
+  href,
   isButton = false,
   menuPosition = 'left',
   defaultOpen = false,
@@ -49,7 +51,11 @@ export function Dropdown({
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
     >
-      {isButton ? (
+      {href ? (
+        <Link href={`/${locale}${href}`} className={triggerClassName}>
+          {trigger}
+        </Link>
+      ) : isButton ? (
         <button className={triggerClassName}>{trigger}</button>
       ) : (
         <div className={triggerClassName}>{trigger}</div>

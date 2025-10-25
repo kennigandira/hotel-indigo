@@ -1,54 +1,66 @@
-/**
- * Accommodation Data Types
- */
 export interface RoomAmenity {
   id: string;
   name: string;
   icon?: string;
 }
 
-export interface AccommodationBase {
+export interface RoomCapacity {
+  baseCapacity: {
+    adults: number;
+    children: number;
+  };
+  maxCapacity: {
+    adults: number;
+    children: number;
+  };
+  extraBedOptions: {
+    maxExtraBeds: number;
+    maxBabyCots: number;
+    maxTotalExtra: number;
+  };
+  pricing: {
+    babyCotFreeAgeLimit: number;
+    extraBedChargeable: boolean;
+  };
+}
+
+export interface BedConfiguration {
+  type: 'kingBed' | 'singleBed';
+  quantity: number;
+}
+
+export interface AccomodationRoomSize {
+  sizeInSqm: number;
+  sizeInSqft: number;
+}
+
+export enum AccomodationViews {
+  SurroundingNeighborhood = 'surroundingNeighborhood',
+  Garden = 'garden',
+  PartialOcean = 'partialOcean',
+  SwimmingPool = 'swimmingPool',
+  LushGarden = 'lushGarden',
+  CourteyardArea = 'courtyardArea',
+  Elevated = 'elevated',
+  Ocean = 'ocean',
+}
+
+export interface Accommodation {
   id: string;
   slug: string;
   name: string;
   type: 'room' | 'suite' | 'villa';
-  bedConfiguration: string;
-  sizeInSqm: number;
-  sizeInSqft: number;
-  viewType: string;
+  bedConfiguration: BedConfiguration[];
+  size: AccomodationRoomSize;
+  viewType: AccomodationViews[];
   description: string;
-  longDescription: string;
-  maxOccupancy: number;
+  roomCapacity: RoomCapacity;
   features: RoomAmenity[];
   bathAmenities: RoomAmenity[];
   techAmenities: RoomAmenity[];
   images: string[];
-  galleryImages: string[];
   videoUrl?: string;
-  pricing?: {
-    basePrice: number;
-    currency: string;
-    lastUpdated: string;
-  };
 }
-
-export interface Room extends AccommodationBase {
-  type: 'room';
-}
-
-export interface Suite extends AccommodationBase {
-  type: 'suite';
-  hasLivingArea: boolean;
-}
-
-export interface Villa extends AccommodationBase {
-  type: 'villa';
-  hasPrivatePool: boolean;
-  hasPrivateKitchen: boolean;
-  butlerService: boolean;
-}
-
-export type Accommodation = Room | Suite | Villa;
 
 /**
  * Dining Venue Data Types
@@ -86,7 +98,7 @@ export interface Facility {
   id: string;
   slug: string;
   name: string;
-  type: 'spa' | 'gym' | 'pool';
+  type: 'spa' | 'gym' | 'activities';
   description: string;
   longDescription: string;
   operating24_7: boolean;
@@ -98,6 +110,14 @@ export interface Facility {
   equipment?: string[];
   images: string[];
   features: RoomAmenity[];
+  bookingUrl?: string;
+  menuUrl?: string;
+  activities?: {
+    name: string;
+    price?: number;
+    isFree: boolean;
+    venue?: string;
+  }[];
 }
 
 /**
@@ -142,6 +162,7 @@ export interface Offer {
   description: string;
   longDescription: string;
   image: string;
+  images?: string[];
   validFrom: string;
   validUntil?: string;
   discount?: {
@@ -160,6 +181,7 @@ export interface PressRelease {
   title: string;
   description: string;
   content: string;
+  htmlContent?: string;
   publishedDate: string;
   image: string;
   author?: string;
@@ -196,6 +218,18 @@ export interface Award {
   image: string;
   category?: string;
   link?: string;
+}
+
+export interface AwardItem {
+  title: string;
+  organization?: string;
+  link?: string;
+}
+
+export interface AwardYear {
+  year: number;
+  awards: AwardItem[];
+  disclaimer?: string;
 }
 
 /**
@@ -387,6 +421,32 @@ export interface WellnessSectionProps {
 }
 
 /**
+ * ImageAndText Component Types
+ */
+export interface MetadataItem {
+  id: string;
+  label: string;
+  value: string;
+}
+
+export interface AmenityItem {
+  id: string;
+  name: string;
+  icon?: string;
+}
+
+export interface AmenityCategory {
+  id: string;
+  title: string;
+  items: AmenityItem[];
+}
+
+export interface VideoModalData {
+  url: string;
+  title: string;
+}
+
+/**
  * Wedding and Events Section Component Types
  */
 export interface WeddingAndEventsSectionProps {
@@ -445,4 +505,24 @@ export interface MapSectionData {
 export interface MapSectionProps {
   locale: Locale;
   data?: MapSectionData;
+}
+
+/**
+ * Venue Capacity Chart Types
+ */
+export interface VenueCapacity {
+  name: string;
+  height: string;
+  length: string;
+  width: string;
+  sizeInSqm: string;
+}
+
+export interface VenueSection {
+  sectionType: 'indoor' | 'outdoor';
+  venues: VenueCapacity[];
+}
+
+export interface CapacityChartProps {
+  sections: VenueSection[];
 }

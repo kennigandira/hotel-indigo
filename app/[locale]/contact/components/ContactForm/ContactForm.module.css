@@ -1,0 +1,170 @@
+/* ContactForm Component Styles - BEM Methodology */
+
+/* Block: contactForm */
+.contactForm {
+  width: 100%;
+}
+
+/* Element: contactForm__title */
+.contactForm__title {
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 640px) {
+  .contactForm__title {
+    font-size: 1.5rem;
+  }
+}
+
+/* Element: contactForm__fields */
+.contactForm__fields {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* Element: contactForm__field */
+.contactForm__field {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #dfdfdf;
+  padding: 10px;
+}
+
+@media (min-width: 640px) {
+  .contactForm__field {
+    width: calc(50% - 10px);
+  }
+}
+
+/* Modifier: contactForm__field--fullWidth */
+.contactForm__field--fullWidth {
+  width: 100%;
+  align-items: flex-start;
+}
+
+/* Element: contactForm__input */
+.contactForm__input {
+  border: 0;
+  outline: none;
+  width: 100%;
+  padding: 0 10px;
+  font-family: 'Beausite Fit', sans-serif;
+  font-size: 1rem;
+  color: var(--color-text-body);
+}
+
+.contactForm__input:focus {
+  outline: none;
+}
+
+/* Element: contactForm__select */
+.contactForm__select {
+  border: 0;
+  outline: none;
+  width: 100%;
+  padding: 10px;
+  font-family: 'Beausite Fit', sans-serif;
+  font-size: 1rem;
+  color: var(--color-text-body);
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.contactForm__select:focus {
+  outline: none;
+}
+
+/* Element: contactForm__textarea */
+.contactForm__textarea {
+  border: 0;
+  outline: none;
+  width: 100%;
+  padding: 0 10px;
+  font-family: 'Beausite Fit', sans-serif;
+  font-size: 1rem;
+  color: var(--color-text-body);
+  resize: vertical;
+}
+
+.contactForm__textarea:focus {
+  outline: none;
+}
+
+/* Element: contactForm__submitWrapper */
+.contactForm__submitWrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+/* Element: contactForm__submitButton */
+.contactForm__submitButton {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-size: 0.9rem;
+  padding: 10px 25px;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  transform: translateY(0);
+}
+
+.contactForm__submitButton:hover:not(:disabled) {
+  background-color: var(--color-secondary);
+  box-shadow: 0px 0px 52px 18px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+.contactForm__submitButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Element: contactForm__honeypot - Hidden field for spam protection */
+.contactForm__honeypot {
+  opacity: 0;
+  position: absolute;
+  height: 0;
+  width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+/* Element: contactForm__successMessage */
+.contactForm__successMessage {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  border-radius: 4px;
+  color: #155724;
+  font-size: 0.9rem;
+}
+
+/* Element: contactForm__errorMessage */
+.contactForm__errorMessage {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  color: #721c24;
+  font-size: 0.9rem;
+}
+
+/* SVG icon styling */
+.contactForm__field svg {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+}

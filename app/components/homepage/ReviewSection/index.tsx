@@ -26,7 +26,7 @@ const HalfStarIcon = () => (
 
 export function ReviewSection() {
   return (
-    <section className="bg-grey py-20 relative">
+    <section className="bg-ivory py-20 relative">
       {/* Guest Image */}
       <picture>
         <source

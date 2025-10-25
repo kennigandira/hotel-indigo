@@ -1,0 +1,87 @@
+/* Block: intro */
+.intro {
+  padding: 3rem 0;
+}
+
+@media (min-width: 640px) {
+  .intro {
+    padding: 6rem 0;
+  }
+}
+
+/* Element: container */
+.intro__container {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+  font-weight: 300;
+}
+
+/* Element: title */
+.intro__title {
+  text-align: center;
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .intro__title {
+    font-size: 2.8rem;
+  }
+}
+
+/* Element: features list */
+.intro__features {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  padding-bottom: 0.75rem;
+  list-style: none;
+  margin: 0;
+}
+
+/* Element: features item */
+.intro__features-item {
+  color: var(--color-secondary);
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (min-width: 640px) {
+  .intro__features-item {
+    font-size: 1rem;
+  }
+}
+
+/* Add vertical separator after each item except the last */
+.intro__features-item:not(:last-child)::after {
+  content: '';
+  display: block;
+  height: 15px;
+  width: 1px;
+  background-color: var(--color-secondary);
+}
+
+/* Element: description */
+.intro__description {
+  text-align: center;
+  padding: 0 60px;
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
+}
+
+.intro__description p {
+  margin-top: 20px;
+}
+
+@media (max-width: 639px) {
+  .intro__description {
+    padding: 0;
+  }
+}

@@ -1,0 +1,91 @@
+/* ContactInfo Component Styles - BEM Methodology */
+
+/* Block: contactInfo */
+.contactInfo {
+  width: 100%;
+}
+
+/* Element: contactInfo__title */
+.contactInfo__title {
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 640px) {
+  .contactInfo__title {
+    font-size: 1.5rem;
+  }
+}
+
+/* Element: contactInfo__section */
+.contactInfo__section {
+  margin-bottom: 30px;
+}
+
+/* Element: contactInfo__sectionTitle */
+.contactInfo__sectionTitle {
+  text-transform: uppercase;
+  font-size: 1rem;
+  color: var(--color-primary);
+  margin-bottom: 10px;
+}
+
+@media (min-width: 640px) {
+  .contactInfo__sectionTitle {
+    font-size: 1.2rem;
+  }
+}
+
+/* Element: contactInfo__hotelName */
+.contactInfo__hotelName {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+@media (min-width: 640px) {
+  .contactInfo__hotelName {
+    font-size: 1.2rem;
+  }
+}
+
+/* Element: contactInfo__addressLink */
+.contactInfo__addressLink {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* Element: contactInfo__contactName */
+.contactInfo__contactName {
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+@media (min-width: 640px) {
+  .contactInfo__contactName {
+    font-size: 1rem;
+  }
+}
+
+/* Element: contactInfo__detail */
+.contactInfo__detail {
+  font-size: 0.9rem;
+}
+
+@media (min-width: 640px) {
+  .contactInfo__detail {
+    font-size: 1rem;
+  }
+}
+
+/* Element: contactInfo__link */
+.contactInfo__link {
+  color: var(--color-primary);
+  transition: color 0.3s ease;
+  text-decoration: none;
+}
+
+.contactInfo__link:hover {
+  color: var(--color-secondary);
+}

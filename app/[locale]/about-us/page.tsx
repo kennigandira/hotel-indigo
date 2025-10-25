@@ -7,6 +7,7 @@ import { SEMINYAK_ATTRACTIONS } from '@/app/lib/data/attractions';
 
 export default async function AboutUsPage({ params }: PageParams) {
   const { locale } = await params;
+
   return (
     <div>
       <HeroImage title="HOTEL INDIGO BALI SEMINYAK BEACH" subtitle="ABOUT US & NEIGHBORHOOD" />
