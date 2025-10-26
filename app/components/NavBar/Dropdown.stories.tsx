@@ -1,5 +1,5 @@
-import type { Meta, StoryObj } from '@storybook/react'
-import { Dropdown } from './Dropdown'
+import type { Meta, StoryObj } from '@storybook/react';
+import { Dropdown } from './Dropdown';
 
 const meta = {
   title: 'Components/NavBar/Dropdown',
@@ -18,24 +18,32 @@ const meta = {
       </div>
     ),
   ],
-} satisfies Meta<typeof Dropdown>
+} satisfies Meta<typeof Dropdown>;
 
-export default meta
-type Story = StoryObj<typeof meta>
+export default meta;
+type Story = StoryObj<typeof meta>;
 
 const sampleItems = [
-  { label: 'Rooms', href: '/accommodation/rooms' },
-  { label: 'Suites', href: '/accommodation/suites' },
-  { label: 'One Bedroom Villa', href: '/accommodation/one-bedroom-villa' },
-  { label: 'Two Bedroom Villa', href: '/accommodation/two-bedroom-villa' },
-]
+  { label: 'Rooms', href: '/accommodation/rooms', labelKey: 'rooms' },
+  { label: 'Suites', href: '/accommodation/suites', labelKey: 'suites' },
+  {
+    label: 'One Bedroom Villa',
+    href: '/accommodation/one-bedroom-villa',
+    labelKey: 'one_bedroom_villa',
+  },
+  {
+    label: 'Two Bedroom Villa',
+    href: '/accommodation/two-bedroom-villa',
+    labelKey: 'two_bedroom_villa',
+  },
+];
 
 export const Default: Story = {
   args: {
     trigger: 'Accommodations',
     items: sampleItems,
   },
-}
+};
 
 export const DefaultOpen: Story = {
   args: {
@@ -43,7 +51,7 @@ export const DefaultOpen: Story = {
     items: sampleItems,
     defaultOpen: true,
   },
-}
+};
 
 export const WithIcon: Story = {
   args: {
@@ -64,7 +72,7 @@ export const WithIcon: Story = {
     ),
     items: sampleItems,
   },
-}
+};
 
 export const WithIconOpen: Story = {
   args: {
@@ -86,7 +94,7 @@ export const WithIconOpen: Story = {
     items: sampleItems,
     defaultOpen: true,
   },
-}
+};
 
 export const LanguageDropdown: Story = {
   args: {
@@ -106,16 +114,16 @@ export const LanguageDropdown: Story = {
       </>
     ),
     items: [
-      { label: 'English', href: '/en' },
-      { label: 'Indonesia', href: '/id' },
-      { label: 'Russia', href: '/ru' },
-      { label: 'Korea', href: '/ko' },
-      { label: 'Simplified Chinese', href: '/zh' },
-      { label: 'Arabic', href: '/ar' },
+      { label: 'English', href: '/en', labelKey: 'english' },
+      { label: 'Indonesia', href: '/id', labelKey: 'indonesia' },
+      { label: 'Russia', href: '/ru', labelKey: 'russia' },
+      { label: 'Korea', href: '/ko', labelKey: 'korea' },
+      { label: 'Simplified Chinese', href: '/zh', labelKey: 'simplified_chinese' },
+      { label: 'Arabic', href: '/ar', labelKey: 'arabic' },
     ],
     isButton: true,
   },
-}
+};
 
 export const LanguageDropdownOpen: Story = {
   args: {
@@ -135,17 +143,17 @@ export const LanguageDropdownOpen: Story = {
       </>
     ),
     items: [
-      { label: 'English', href: '/en' },
-      { label: 'Indonesia', href: '/id' },
-      { label: 'Russia', href: '/ru' },
-      { label: 'Korea', href: '/ko' },
-      { label: 'Simplified Chinese', href: '/zh' },
-      { label: 'Arabic', href: '/ar' },
+      { label: 'English', href: '/en', labelKey: 'english' },
+      { label: 'Indonesia', href: '/id', labelKey: 'indonesia' },
+      { label: 'Russia', href: '/ru', labelKey: 'russia' },
+      { label: 'Korea', href: '/ko', labelKey: 'korea' },
+      { label: 'Simplified Chinese', href: '/zh', labelKey: 'simplified_chinese' },
+      { label: 'Arabic', href: '/ar', labelKey: 'arabic' },
     ],
     isButton: true,
     defaultOpen: true,
   },
-}
+};
 
 export const DiningDropdown: Story = {
   args: {
@@ -165,17 +173,25 @@ export const DiningDropdown: Story = {
       </>
     ),
     items: [
-      { label: 'Sugarsand', href: '/dining/sugarsand' },
-      { label: 'Breakfast Club Seminyak', href: '/dining/breakfast-club' },
-      { label: 'Makase', href: '/dining/makase' },
-      { label: 'Pottery Cafe', href: '/dining/pottery-cafe' },
-      { label: 'Cave Pool Lounge', href: '/dining/cave-pool-lounge' },
-      { label: 'Home Delivery', href: '/dining/home-delivery' },
-      { label: 'Tree Bar', href: '/dining/tree-bar' },
-      { label: 'KIOSK', href: '/dining/kiosk' },
+      { label: 'Sugarsand', href: '/dining/sugarsand', labelKey: 'sugarsand' },
+      {
+        label: 'Breakfast Club Seminyak',
+        href: '/dining/breakfast-club',
+        labelKey: 'breakfast_club_seminyak',
+      },
+      { label: 'Makase', href: '/dining/makase', labelKey: 'makase' },
+      { label: 'Pottery Cafe', href: '/dining/pottery-cafe', labelKey: 'pottery_cafe' },
+      {
+        label: 'Cave Pool Lounge',
+        href: '/dining/cave-pool-lounge',
+        labelKey: 'cave_pool_lounge',
+      },
+      { label: 'Home Delivery', href: '/dining/home-delivery', labelKey: 'home_delivery' },
+      { label: 'Tree Bar', href: '/dining/tree-bar', labelKey: 'tree_bar' },
+      { label: 'KIOSK', href: '/dining/kiosk', labelKey: 'kiosk' },
     ],
   },
-}
+};
 
 export const DiningDropdownOpen: Story = {
   args: {
@@ -195,15 +211,23 @@ export const DiningDropdownOpen: Story = {
       </>
     ),
     items: [
-      { label: 'Sugarsand', href: '/dining/sugarsand' },
-      { label: 'Breakfast Club Seminyak', href: '/dining/breakfast-club' },
-      { label: 'Makase', href: '/dining/makase' },
-      { label: 'Pottery Cafe', href: '/dining/pottery-cafe' },
-      { label: 'Cave Pool Lounge', href: '/dining/cave-pool-lounge' },
-      { label: 'Home Delivery', href: '/dining/home-delivery' },
-      { label: 'Tree Bar', href: '/dining/tree-bar' },
-      { label: 'KIOSK', href: '/dining/kiosk' },
+      { label: 'Sugarsand', href: '/dining/sugarsand', labelKey: 'sugarsand' },
+      {
+        label: 'Breakfast Club Seminyak',
+        href: '/dining/breakfast-club',
+        labelKey: 'breakfast_club_seminyak',
+      },
+      { label: 'Makase', href: '/dining/makase', labelKey: 'makase' },
+      { label: 'Pottery Cafe', href: '/dining/pottery-cafe', labelKey: 'pottery_cafe' },
+      {
+        label: 'Cave Pool Lounge',
+        href: '/dining/cave-pool-lounge',
+        labelKey: 'cave_pool_lounge',
+      },
+      { label: 'Home Delivery', href: '/dining/home-delivery', labelKey: 'home_delivery' },
+      { label: 'Tree Bar', href: '/dining/tree-bar', labelKey: 'tree_bar' },
+      { label: 'KIOSK', href: '/dining/kiosk', labelKey: 'kiosk' },
     ],
     defaultOpen: true,
   },
-}
+};

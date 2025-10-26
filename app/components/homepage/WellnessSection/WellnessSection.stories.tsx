@@ -22,6 +22,7 @@ type Story = StoryObj<typeof meta>;
  */
 export const Default: Story = {
   args: {
+    locale: 'en',
   },
 };
 
@@ -30,6 +31,7 @@ export const Default: Story = {
  */
 export const English: Story = {
   args: {
+    locale: 'en',
   },
 };
 
@@ -38,6 +40,7 @@ export const English: Story = {
  */
 export const Indonesian: Story = {
   args: {
+    locale: 'id',
   },
 };
 
@@ -46,6 +49,7 @@ export const Indonesian: Story = {
  */
 export const Russian: Story = {
   args: {
+    locale: 'ru',
   },
 };
 
@@ -54,6 +58,7 @@ export const Russian: Story = {
  */
 export const Korean: Story = {
   args: {
+    locale: 'ko',
   },
 };
 
@@ -62,6 +67,7 @@ export const Korean: Story = {
  */
 export const Chinese: Story = {
   args: {
+    locale: 'zh',
   },
 };
 
@@ -70,6 +76,7 @@ export const Chinese: Story = {
  */
 export const Arabic: Story = {
   args: {
+    locale: 'ar',
   },
 };
 
@@ -78,6 +85,7 @@ export const Arabic: Story = {
  */
 export const CustomItems: Story = {
   args: {
+    locale: 'en',
     items: [
       {
         id: 'custom-1',
@@ -108,6 +116,7 @@ export const CustomItems: Story = {
  */
 export const SingleItem: Story = {
   args: {
+    locale: 'en',
     items: [DEFAULT_WELLNESS_ITEMS[0]],
   },
 };
@@ -117,6 +126,7 @@ export const SingleItem: Story = {
  */
 export const DesktopView: Story = {
   args: {
+    locale: 'en',
   },
   parameters: {
     viewport: {
@@ -130,6 +140,7 @@ export const DesktopView: Story = {
  */
 export const TabletView: Story = {
   args: {
+    locale: 'en',
   },
   parameters: {
     viewport: {
@@ -143,6 +154,7 @@ export const TabletView: Story = {
  */
 export const MobileView: Story = {
   args: {
+    locale: 'en',
   },
   parameters: {
     viewport: {

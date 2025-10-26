@@ -8,7 +8,7 @@ import type { Locale } from '@/app/lib/types';
 import styles from './Dropdown.module.css';
 
 interface DropdownItem {
-  labelKey?: string;
+  labelKey: string;
   label?: string;
   href: string;
   locale?: Locale;
@@ -50,8 +50,11 @@ export function Dropdown({
 
   const menuPositionClassname = menuPosition === 'right' ? styles['dropdown__menu--right'] : '';
 
-  const triggerClassName = isScrolled ? `${styles.dropdown__trigger} ${styles['dropdown__trigger--dark']}` : styles.dropdown__trigger;
-  const linkClassName = (baseClass: string) => isScrolled ? `${baseClass} ${styles['dropdown__link--dark']}` : baseClass;
+  const triggerClassName = isScrolled
+    ? `${styles.dropdown__trigger} ${styles['dropdown__trigger--dark']}`
+    : styles.dropdown__trigger;
+  const linkClassName = (baseClass: string) =>
+    isScrolled ? `${baseClass} ${styles['dropdown__link--dark']}` : baseClass;
 
   return (
     <div

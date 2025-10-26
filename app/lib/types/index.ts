@@ -449,18 +449,6 @@ export interface VideoModalData {
 }
 
 /**
- * Wedding and Events Section Component Types
- */
-export interface WeddingAndEventsSectionProps {
-}
-
-/**
- * Social Media Section Component Types
- */
-export interface SocialSectionProps {
-}
-
-/**
  * Map Section Component Types
  */
 export interface ImageSources {

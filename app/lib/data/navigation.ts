@@ -1,32 +1,32 @@
-import type { Locale } from '@/app/lib/types'
+import type { Locale } from '@/app/lib/types';
 
 export interface NavLink {
-  label: string
-  href: string
+  label: string;
+  href: string;
 }
 
 export interface NavLinkWithKey {
-  labelKey: string
-  href: string
-  locale?: string
+  labelKey: string;
+  href: string;
+  locale?: Locale;
 }
 
 export interface NavItemWithKey {
-  labelKey: string
-  href: string
-  items?: NavLinkWithKey[]
+  labelKey: string;
+  href: string;
+  items?: NavLinkWithKey[];
 }
 
 export interface NavDropdown {
-  label: string
-  href: string
-  items: NavLink[]
+  label: string;
+  href: string;
+  items: NavLink[];
 }
 
 export interface NavItem {
-  label: string
-  href?: string
-  items?: NavLink[]
+  label: string;
+  href?: string;
+  items?: NavLink[];
 }
 
 // Navigation structure with translation keys
@@ -97,7 +97,7 @@ export const MAIN_NAV_ITEMS = [
     labelKey: 'faqContact',
     href: '/contact',
   },
-]
+];
 
 export const LANGUAGE_OPTIONS: Array<{ locale: Locale; label: string }> = [
   { locale: 'en', label: 'English' },
@@ -106,6 +106,7 @@ export const LANGUAGE_OPTIONS: Array<{ locale: Locale; label: string }> = [
   { locale: 'ko', label: 'Korea' },
   { locale: 'zh', label: 'Simplified Chinese' },
   { locale: 'ar', label: 'Arabic' },
-]
+];
 
-export const BOOK_NOW_URL = 'https://www.hotelindigo.com/redirect?path=asearch&brandCode=IN&localeCode=en&regionCode=1&hotelCode=DPSIN'
+export const BOOK_NOW_URL =
+  'https://www.hotelindigo.com/redirect?path=asearch&brandCode=IN&localeCode=en&regionCode=1&hotelCode=DPSIN';

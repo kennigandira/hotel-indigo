@@ -39,12 +39,14 @@ export default async function HomePage(props: { params: Promise<{ locale: Locale
 
   const mainHeading = (
     <>
-      {t('aboutHeading').split('\n').map((line, i) => (
-        <span key={i}>
-          {line}
-          {i < 2 && <br />}
-        </span>
-      ))}
+      {t('aboutHeading')
+        .split('\n')
+        .map((line, i) => (
+          <span key={i}>
+            {line}
+            {i < 2 && <br />}
+          </span>
+        ))}
     </>
   );
 
@@ -72,7 +74,7 @@ export default async function HomePage(props: { params: Promise<{ locale: Locale
 
       <AccomodationSection />
 
-      <WeddingAndEventsSection locale={locale} />
+      <WeddingAndEventsSection />
 
       <WellnessSection locale={locale} />
 

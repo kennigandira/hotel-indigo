@@ -4,7 +4,12 @@ import { useEffect, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import type { Locale } from '@/app/lib/types';
-import { MAIN_NAV_ITEMS, LANGUAGE_OPTIONS, BOOK_NOW_URL, type NavItemWithKey } from '@/app/lib/data/navigation';
+import {
+  MAIN_NAV_ITEMS,
+  LANGUAGE_OPTIONS,
+  BOOK_NOW_URL,
+  type NavItemWithKey,
+} from '@/app/lib/data/navigation';
 import { Dropdown } from './Dropdown';
 import { Icon } from '@/app/components/Icon';
 import styles from './NavBar.module.css';
@@ -109,6 +114,7 @@ export default function NavBar() {
                   label: lang.label,
                   href: '/',
                   locale: lang.locale,
+                  labelKey: lang.label,
                 }))}
                 isButton
                 isScrolled={navbarScrolled}

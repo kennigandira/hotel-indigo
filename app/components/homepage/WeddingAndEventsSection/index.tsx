@@ -2,10 +2,9 @@
 
 import Link from 'next/link';
 import { eventVenues } from '@/app/lib/data/events';
-import { WeddingAndEventsSectionProps } from '@/app/lib/types';
 import styles from './WeddingAndEventsSection.module.css';
 
-export function WeddingAndEventsSection({ locale }: WeddingAndEventsSectionProps) {
+export function WeddingAndEventsSection() {
   // Get wedding and meeting data
   const weddingData = eventVenues.find((v) => v.slug === 'wedding');
   const meetingData = eventVenues.find((v) => v.slug === 'meeting');
@@ -54,7 +53,7 @@ export function WeddingAndEventsSection({ locale }: WeddingAndEventsSectionProps
                   Hotel Indigo Bali Seminyak Beach.
                 </p>
                 <div className={styles.buttonContainer}>
-                  <Link href={`/${locale}/wedding`} className={styles.button}>
+                  <Link href="/wedding" className={styles.button}>
                     Explore
                   </Link>
                 </div>
@@ -95,7 +94,7 @@ export function WeddingAndEventsSection({ locale }: WeddingAndEventsSectionProps
                   in our unique breakout room or under the Balinese skies on our pre-function lawn.
                 </p>
                 <div className={styles.buttonContainer}>
-                  <Link href={`/${locale}/meeting`} className={styles.button}>
+                  <Link href="/meeting" className={styles.button}>
                     Explore
                   </Link>
                 </div>
