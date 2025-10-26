@@ -1,4 +1,6 @@
-import type { Locale } from '@/app/lib/types';
+'use client';
+
+import { useTranslations } from 'next-intl';
 import {
   AWARDS,
   SOCIAL_LINKS,
@@ -17,20 +19,8 @@ import { FooterNav } from './components/FooterNav';
 import { BrandLogos } from './components/BrandLogos';
 import styles from './Footer.module.css';
 
-interface FooterProps {
-  locale: Locale;
-}
-
-export function Footer({ locale }: FooterProps) {
-  const legalLinksWithLocale = LEGAL_LINKS.map((link) => ({
-    ...link,
-    href: link.href.replace('[locale]', locale),
-  }));
-
-  const ihgLinksWithLocale = IHG_LINKS.map((link) => ({
-    ...link,
-    href: link.href.replace('[locale]', locale),
-  }));
+export function Footer() {
+  const t = useTranslations('footer');
 
   return (
     <footer className={styles.footer}>
@@ -53,8 +43,8 @@ export function Footer({ locale }: FooterProps) {
             <SocialLinks links={SOCIAL_LINKS} />
 
             <div className="sm:w-[25%] flex flex-col sm:flex-row sm:gap-[30px]">
-              <FooterNav links={ihgLinksWithLocale} rewardsImage={IHG_REWARDS.one} />
-              <FooterNav links={legalLinksWithLocale} rewardsImage={IHG_REWARDS.business} />
+              <FooterNav links={IHG_LINKS} rewardsImage={IHG_REWARDS.one} />
+              <FooterNav links={LEGAL_LINKS} rewardsImage={IHG_REWARDS.business} />
             </div>
 
             <div className={styles.mobileRewardsContainer}>
@@ -75,16 +65,19 @@ export function Footer({ locale }: FooterProps) {
                   className={styles.bestPriceLink}
                 >
                   <span className={styles.bestPriceTitle}>
-                    Best Price
-                    <br />
-                    Guarantee
+                    {t('bestPriceGuarantee').split('\n').map((line, i) => (
+                      <span key={i}>
+                        {line}
+                        {i === 0 && <br />}
+                      </span>
+                    ))}
                   </span>
                 </a>
-                <p className={styles.bestPriceSubtitle}>When you book with us</p>
+                <p className={styles.bestPriceSubtitle}>{t('whenYouBookWithUs')}</p>
               </div>
 
               <div className="mt-8 sm:mt-10">
-                <p className={styles.phoneLabel}>Book Online / Call</p>
+                <p className={styles.phoneLabel}>{t('bookOnlineCall')}</p>
                 <a href={HOTEL_CONTACT.phoneHref} className={styles.phoneLink}>
                   {HOTEL_CONTACT.phone}
                 </a>
@@ -99,15 +92,14 @@ export function Footer({ locale }: FooterProps) {
       <section className={styles.copyrightSection}>
         <div className={styles.container}>
           <p className={styles.copyrightText}>
-            © 2025 Hotel Indigo Bali Seminyak Beach. All rights reserved. This hotel is owned by
-            PT. Bali Perkasasukses and managed by{' '}
+            {t('copyright')}{' '}
             <a
               href="https://www.ihg.com/"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.copyrightLink}
             >
-              InterContinental Hotels Group.
+              {t('ihg')}
             </a>
           </p>
         </div>

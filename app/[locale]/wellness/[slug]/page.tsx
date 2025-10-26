@@ -30,9 +30,16 @@ export default async function WellnessDetailPage({ params }: DynamicPageParams) 
     return <div>Wellness facility not found</div>;
   }
 
+  const heroImage = facilityData.heroImage ? [facilityData.heroImage] : [];
+
   return (
     <div>
-      <HeroImage title="RESTORE YOUR NATURAL BALANCE" subtitle="HEALTH & WELLNESS" />
+      <HeroImage
+        title="RESTORE YOUR NATURAL BALANCE"
+        subtitle="HEALTH & WELLNESS"
+        images={heroImage}
+        isAnimated
+      />
 
       <Intro
         title={facilityData.name}

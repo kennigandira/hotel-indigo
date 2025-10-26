@@ -1,0 +1,165 @@
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  --tw-bg-opacity: 1;
+  background-color: hsl(var(--b1) / var(--tw-bg-opacity));
+  padding: 1.5rem;
+  width: 91.666667%;
+  max-width: 64rem;
+  border-radius: var(--rounded-box, 1rem);
+}
+
+.video {
+  background-color: transparent;
+  padding: 0;
+  max-width: 64rem;
+  width: 91.666667%;
+  aspect-ratio: 16 / 9;
+}
+
+.modal-open {
+  overflow: hidden;
+}
+
+.rounded-none {
+  border-radius: 0;
+}
+
+.font-primary {
+  font-family: "Beausite Fit", sans-serif;
+}
+
+.font-light {
+  font-weight: 300;
+}
+
+.aspect-video {
+  aspect-ratio: 16 / 9;
+}
+
+.w-11\/12 {
+  width: 91.666667%;
+}
+
+.max-w-5xl {
+  max-width: 64rem;
+}
+
+.bg-transparent {
+  background-color: transparent;
+}
+
+.shadow-none {
+  box-shadow: none;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--rounded-btn, .5rem);
+  height: 3rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  min-height: 3rem;
+}
+
+.btn-sm {
+  height: 2rem;
+  padding-left: .75rem;
+  padding-right: .75rem;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  min-height: 2rem;
+}
+
+.btn-circle {
+  border-radius: 9999px;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+}
+
+.absolute {
+  position: absolute;
+}
+
+.right-0 {
+  right: 0;
+}
+
+.top-0 {
+  top: 0;
+}
+
+.right-2 {
+  right: .5rem;
+}
+
+.top-2 {
+  top: .5rem;
+}
+
+.btn-ghost {
+  border-width: 1px;
+  border-color: transparent;
+  background-color: transparent;
+  color: currentColor;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+.text-primary {
+  --tw-text-opacity: 1;
+  color: hsl(var(--p) / var(--tw-text-opacity));
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.my-4 {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.text-\[\.9rem\] {
+  font-size: .9rem;
+}
+
+.list-disc {
+  list-style-type: disc;
+}
+
+.pb-2 {
+  padding-bottom: .5rem;
+}
+
+.flex {
+  display: flex;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+
+.gap-\[10px\] {
+  gap: 10px;
+}

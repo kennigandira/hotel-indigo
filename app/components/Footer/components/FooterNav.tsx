@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import { Link } from '@/i18n/routing';
 import type { FooterLink } from '@/app/lib/types';
 import styles from './FooterNav.module.css';
 

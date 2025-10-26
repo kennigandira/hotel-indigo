@@ -1,4 +1,5 @@
-import { PageParams } from '@/app/lib/types';
+import { getTranslations } from 'next-intl/server';
+import type { Locale } from '@/app/lib/types';
 import HeroImage from '../components/HeroImage';
 import { HERO_SLIDES_SEMINYAK, HERO_VIDEO_SEMINYAK } from '../lib/data/heroImages';
 import { IntroSection } from '../components/homepage/IntroSection';
@@ -11,6 +12,7 @@ import { offers } from '../lib/data/offers';
 import { SocialSection } from '../components/homepage/SocialSection';
 import { MapSection } from '../components/homepage/MapSection';
 import { ReviewSection } from '../components/homepage/ReviewSection';
+
 const IMAGES_DATA = {
   avif: {
     src1280: 'https://seminyak.hotelindigo.com/_app/immutable/assets/slideshow-2.BDvNC4ig.avif',
@@ -30,18 +32,22 @@ const IMAGES_DATA = {
   alt: 'Hotel Indigo - Bali Seminyak Beach',
 };
 
-const MainHeading = () => (
-  <>
-    The First 5-star
-    <br />
-    Hotel Indigo
-    <br />
-    In A Resort Location
-  </>
-);
+export default async function HomePage(props: { params: Promise<{ locale: Locale }> }) {
+  const params = await props.params;
+  const { locale } = params;
+  const t = await getTranslations('homepage.intro');
 
-export default async function HomePage({ params }: PageParams) {
-  const { locale } = await params;
+  const mainHeading = (
+    <>
+      {t('aboutHeading').split('\n').map((line, i) => (
+        <span key={i}>
+          {line}
+          {i < 2 && <br />}
+        </span>
+      ))}
+    </>
+  );
+
   return (
     <div>
       <HeroImage
@@ -56,28 +62,27 @@ export default async function HomePage({ params }: PageParams) {
         <div className="container">
           <IntroSection
             exploreHref="/about-us/"
-            locale={locale}
             imageData={IMAGES_DATA}
-            mainHeading={<MainHeading />}
-            aboutHeading="About Us & Our Neighborhood"
-            description="Hotel Indigo Bali Seminyak Beach is situated in the heart of one of Bali's most vibrant districts, a place where centuries of tradition and culture blend seamlessly with an atmosphere of casual sophistication."
+            mainHeading={mainHeading}
+            aboutHeading={t('aboutHeading')}
+            description={t('description')}
           />
         </div>
       </section>
 
-      <AccomodationSection locale={locale} />
+      <AccomodationSection />
 
       <WeddingAndEventsSection locale={locale} />
 
       <WellnessSection locale={locale} />
 
-      <ExclusiveOfferSection locale={locale} offers={offers} />
+      <ExclusiveOfferSection offers={offers} />
 
       <GallerySection />
 
-      <SocialSection locale={locale} />
+      <SocialSection />
 
-      <MapSection locale={locale} />
+      <MapSection />
 
       <ReviewSection />
     </div>

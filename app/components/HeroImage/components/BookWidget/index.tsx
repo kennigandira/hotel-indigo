@@ -125,7 +125,7 @@ export function BookWidget({
     <div
       className={`absolute bottom-0 z-10 left-[30vw] right-[30vw] hidden lg:flex justify-center ${className}`}
     >
-      <div className="bg-white text-body flex items-center pl-5 rounded-l-lg rounded-r-xl border-0">
+      <div className="bg-white text-body flex items-stretch pl-5 rounded-l-lg rounded-r-xl border-0">
         <div className="flex font-primary gap-0">
           <div className="relative z-[10]">
             <div className="p-[10px] cursor-pointer relative z-[2]">

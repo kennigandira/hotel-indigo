@@ -16,8 +16,8 @@ type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {
   args: {
-    attractions: SEMINYAK_ATTRACTIONS,
     locale: 'en',
+    attractions: SEMINYAK_ATTRACTIONS,
   },
 };
 

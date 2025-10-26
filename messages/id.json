@@ -1,0 +1,95 @@
+{
+  "navigation": {
+    "aboutUs": "Tentang Kami",
+    "accommodations": "Akomodasi",
+    "rooms": "Kamar",
+    "suites": "Suite",
+    "oneBedroomVilla": "Villa Satu Kamar Tidur",
+    "twoBedroomVilla": "Villa Dua Kamar Tidur",
+    "wellness": "Kesehatan",
+    "savaSpa": "Sava Spa",
+    "gym": "Gym 24/7",
+    "activities": "Aktivitas",
+    "dining": "Restoran",
+    "sugarsand": "Sugarsand",
+    "breakfastClub": "Breakfast Club Seminyak",
+    "makase": "Makase",
+    "potteryCafe": "Pottery Cafe",
+    "cavePoolLounge": "Cave Pool Lounge",
+    "homeDelivery": "Antar ke Kamar",
+    "treeBar": "Tree Bar",
+    "kiosk": "KIOSK",
+    "event": "Acara",
+    "meeting": "Pertemuan",
+    "wedding": "Pernikahan",
+    "offers": "Penawaran",
+    "pressRelease": "Siaran Pers",
+    "gallery": "Galeri",
+    "awards": "Penghargaan",
+    "faqContact": "FAQ & Kontak",
+    "bookNow": "Pesan Sekarang",
+    "language": "Bahasa"
+  },
+  "footer": {
+    "bestPriceGuarantee": "Jaminan Harga\nTerbaik",
+    "whenYouBookWithUs": "Saat Anda memesan dengan kami",
+    "bookOnlineCall": "Pesan Online / Telepon",
+    "copyright": "© 2025 Hotel Indigo Bali Seminyak Beach. Semua hak dilindungi. Hotel ini dimiliki oleh PT. Bali Perkasasukses dan dikelola oleh",
+    "ihg": "InterContinental Hotels Group.",
+    "subscribeNewsletter": "Berlangganan newsletter kami",
+    "emailPlaceholder": "Masukkan email Anda",
+    "subscribe": "Berlangganan",
+    "socialMedia": "Ikuti Kami",
+    "legal": {
+      "termOfUse": "Ketentuan Penggunaan",
+      "privacyPolicy": "Kebijakan Privasi",
+      "privacyStatement": "Pernyataan Privasi",
+      "cookieUsage": "Penggunaan Cookie",
+      "sitemap": "Peta Situs"
+    },
+    "ihgLinks": {
+      "bookings": "Pemesanan",
+      "careers": "Karir",
+      "contactUs": "Hubungi Kami",
+      "corporateInfo": "Info Perusahaan"
+    }
+  },
+  "common": {
+    "exploreMore": "Jelajahi Lebih",
+    "learnMore": "Pelajari Lebih",
+    "viewAll": "Lihat Semua",
+    "readMore": "Baca Lebih",
+    "bookNow": "Pesan Sekarang",
+    "reserveNow": "Reservasi Sekarang",
+    "checkAvailability": "Cek Ketersediaan",
+    "viewDetails": "Lihat Detail",
+    "close": "Tutup",
+    "next": "Selanjutnya",
+    "previous": "Sebelumnya",
+    "loading": "Memuat...",
+    "error": "Terjadi kesalahan",
+    "tryAgain": "Coba Lagi"
+  },
+  "homepage": {
+    "hero": {
+      "mainHeading": "Hotel Indigo\nBintang 5 Pertama\nDi Lokasi Resort",
+      "viewVirtualTour": "Tur Virtual 360°"
+    },
+    "intro": {
+      "aboutHeading": "Tentang Kami & Lingkungan Kami",
+      "description": "Hotel Indigo Bali Seminyak Beach terletak di jantung salah satu distrik paling semarak di Bali, tempat di mana tradisi dan budaya berabad-abad berpadu mulus dengan atmosfer kecanggihan kasual."
+    }
+  },
+  "languages": {
+    "en": "English",
+    "id": "Indonesia",
+    "ru": "Rusia",
+    "ko": "Korea",
+    "zh": "Mandarin",
+    "ar": "Arab"
+  },
+  "metadata": {
+    "defaultTitle": "Hotel Indigo Bali Seminyak Beach",
+    "defaultDescription": "Hotel butik hanya beberapa langkah dari pantai Seminyak"
+  }
+}

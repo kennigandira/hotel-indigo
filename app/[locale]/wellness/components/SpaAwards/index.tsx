@@ -4,7 +4,7 @@ import styles from './SpaAwards.module.css';
 const AWARD_BADGES = [
   {
     id: 1,
-    src: 'https://seminyak.hotelindigo.com/images/awards/award-1.png',
+    src: 'https://seminyak.hotelindigo.com/images/facilities/spa-awards.png',
     alt: 'Best Spa in 5-Star Resort Indonesia',
   },
   {
@@ -21,19 +21,14 @@ const AWARD_BADGES = [
 
 export function SpaAwards() {
   return (
-    <section className={styles.awards}>
+    <section className="pb-20">
       <div className="container mx-auto px-4">
         <div className={styles.awards__grid}>
-          {AWARD_BADGES.map((award) => (
-            <div key={award.id} className={styles.awards__badge}>
-              <img
-                src={award.src}
-                alt={award.alt}
-                className={styles.awards__image}
-                loading="lazy"
-              />
-            </div>
-          ))}
+          <img
+            src="https://seminyak.hotelindigo.com/images/facilities/spa-awards.png"
+            alt="Best Spa in 5-Star Resort Indonesia"
+            width={640}
+          />
         </div>
       </div>
     </section>

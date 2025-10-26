@@ -1,0 +1,52 @@
+{
+  "navigation": {
+    "aboutUs": "关于我们",
+    "accommodations": "住宿",
+    "rooms": "客房",
+    "suites": "套房",
+    "oneBedroomVilla": "一卧室别墅",
+    "twoBedroomVilla": "两卧室别墅",
+    "wellness": "健康",
+    "savaSpa": "Sava 水疗",
+    "gym": "24小时健身房",
+    "activities": "活动",
+    "dining": "餐饮",
+    "event": "活动",
+    "meeting": "会议",
+    "wedding": "婚礼",
+    "offers": "优惠",
+    "pressRelease": "新闻稿",
+    "gallery": "图库",
+    "awards": "奖项",
+    "faqContact": "常见问题与联系",
+    "bookNow": "立即预订",
+    "language": "语言"
+  },
+  "footer": {
+    "bestPriceGuarantee": "最优价格\n保证",
+    "whenYouBookWithUs": "直接预订享优惠",
+    "bookOnlineCall": "在线预订 / 致电",
+    "copyright": "© 2025 巴厘岛塞米尼亚克海滩英迪格酒店。版权所有。本酒店由 PT. Bali Perkasasukses 拥有并由",
+    "ihg": "洲际酒店集团管理。",
+    "subscribeNewsletter": "订阅我们的新闻通讯",
+    "emailPlaceholder": "输入您的电子邮件",
+    "subscribe": "订阅"
+  },
+  "common": {
+    "exploreMore": "了解更多",
+    "bookNow": "立即预订",
+    "viewAll": "查看全部"
+  },
+  "languages": {
+    "en": "English",
+    "id": "印度尼西亚",
+    "ru": "俄罗斯",
+    "ko": "韩国",
+    "zh": "简体中文",
+    "ar": "阿拉伯"
+  },
+  "metadata": {
+    "defaultTitle": "巴厘岛塞米尼亚克海滩英迪格酒店",
+    "defaultDescription": "距离塞米尼亚克海滩仅几步之遥的精品酒店"
+  }
+}

@@ -21,7 +21,6 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = {
   args: {
     offers,
-    locale: 'en',
   } satisfies ExclusiveOfferSectionProps,
 };
 
@@ -32,7 +31,6 @@ export const Default: Story = {
 export const SingleOffer: Story = {
   args: {
     offers: [offers[0]],
-    locale: 'en',
   } satisfies ExclusiveOfferSectionProps,
 };
 
@@ -43,7 +41,6 @@ export const SingleOffer: Story = {
 export const ThreeOffers: Story = {
   args: {
     offers: offers.slice(0, 3),
-    locale: 'en',
   } satisfies ExclusiveOfferSectionProps,
 };
 
@@ -54,7 +51,6 @@ export const ThreeOffers: Story = {
 export const IndonesianLocale: Story = {
   args: {
     offers,
-    locale: 'id',
   } satisfies ExclusiveOfferSectionProps,
 };
 
@@ -64,7 +60,6 @@ export const IndonesianLocale: Story = {
 export const AccommodationOffers: Story = {
   args: {
     offers: offers.filter((offer) => offer.category === 'accommodation'),
-    locale: 'en',
   } satisfies ExclusiveOfferSectionProps,
 };
 
@@ -74,6 +69,5 @@ export const AccommodationOffers: Story = {
 export const DiningOffers: Story = {
   args: {
     offers: offers.filter((offer) => offer.category === 'dining'),
-    locale: 'en',
   } satisfies ExclusiveOfferSectionProps,
 };

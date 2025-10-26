@@ -35,7 +35,6 @@ const sampleImageData = {
 
 export const Default: Story = {
   args: {
-    locale: 'en',
     mainHeading: (
       <>
         The First 5-star
@@ -48,32 +47,22 @@ export const Default: Story = {
     aboutHeading: 'About Us & Our Neighborhood',
     description:
       "Hotel Indigo Bali Seminyak Beach is situated in the heart of one of Bali's most vibrant districts, a place where centuries of tradition and culture blend seamlessly with an atmosphere of casual sophistication.",
-    exploreHref: '/en/about-us',
+    exploreHref: '/about-us',
     imageData: sampleImageData,
   },
 };
 
-export const IndonesianLocale: Story = {
+export const WithDifferentHeading: Story = {
   args: {
     ...Default.args,
-    locale: 'id',
-    exploreHref: '/id/about-us',
-  },
-};
-
-export const RussianLocale: Story = {
-  args: {
-    ...Default.args,
-    locale: 'ru',
     mainHeading: (
       <>
-        The First 5-star
+        Experience Luxury
         <br />
-        Hotel Indigo
+        At Hotel Indigo
         <br />
-        In A Resort Location
+        Bali Seminyak Beach
       </>
     ),
-    exploreHref: '/ru/about-us',
   },
 };

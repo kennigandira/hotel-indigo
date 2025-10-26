@@ -1,0 +1,52 @@
+{
+  "navigation": {
+    "aboutUs": "О нас",
+    "accommodations": "Размещение",
+    "rooms": "Номера",
+    "suites": "Люксы",
+    "oneBedroomVilla": "Вилла с одной спальней",
+    "twoBedroomVilla": "Вилла с двумя спальнями",
+    "wellness": "Велнес",
+    "savaSpa": "Спа Sava",
+    "gym": "Тренажерный зал 24/7",
+    "activities": "Мероприятия",
+    "dining": "Рестораны",
+    "event": "Мероприятия",
+    "meeting": "Встречи",
+    "wedding": "Свадьбы",
+    "offers": "Предложения",
+    "pressRelease": "Пресс-релизы",
+    "gallery": "Галерея",
+    "awards": "Награды",
+    "faqContact": "FAQ и Контакты",
+    "bookNow": "Забронировать",
+    "language": "Язык"
+  },
+  "footer": {
+    "bestPriceGuarantee": "Гарантия\nЛучшей Цены",
+    "whenYouBookWithUs": "При бронировании у нас",
+    "bookOnlineCall": "Забронировать онлайн / Позвонить",
+    "copyright": "© 2025 Hotel Indigo Bali Seminyak Beach. Все права защищены. Этот отель принадлежит PT. Bali Perkasasukses и управляется",
+    "ihg": "InterContinental Hotels Group.",
+    "subscribeNewsletter": "Подпишитесь на нашу рассылку",
+    "emailPlaceholder": "Введите ваш email",
+    "subscribe": "Подписаться"
+  },
+  "common": {
+    "exploreMore": "Узнать больше",
+    "bookNow": "Забронировать",
+    "viewAll": "Посмотреть все"
+  },
+  "languages": {
+    "en": "English",
+    "id": "Индонезия",
+    "ru": "Русский",
+    "ko": "Корея",
+    "zh": "Китайский",
+    "ar": "Арабский"
+  },
+  "metadata": {
+    "defaultTitle": "Hotel Indigo Bali Seminyak Beach",
+    "defaultDescription": "Бутик-отель в нескольких шагах от пляжа Семиньяк"
+  }
+}

@@ -1,80 +1,95 @@
-import { PageParams } from '@/app/lib/types'
-import { accommodations } from '@/app/lib/data/accommodations'
+import Link from 'next/link';
+import { PageParams } from '@/app/lib/types';
+import { accommodations } from '@/app/lib/data/accommodations';
+import HeroImage from '@/app/components/HeroImage';
+import PageTitle from '@/app/components/PageTitle';
+import { ImageAndContent } from '@/app/components/ImageAndContent';
+import Button from '@/app/components/Button';
+import { parseBedConfigToString, parseRoomSize } from '../utils';
+import { Offers } from '../rooms/components/Offers';
+import { offers } from '@/app/lib/data/offers';
 
 export default async function SuitesListingPage({ params }: PageParams) {
-  const { locale } = await params
-  const suites = accommodations.filter((acc) => acc.type === 'suite')
+  const { locale } = await params;
+  const suites = accommodations.filter((acc) => acc.type === 'suite');
 
   return (
     <div>
-      {/* Hero Section */}
-      <section className="bg-gray-200 h-64 flex items-center justify-center">
-        <h1 className="text-4xl font-bold text-gray-600">Our Suites</h1>
-      </section>
+      <HeroImage
+        images={[
+          {
+            src: 'https://seminyak.hotelindigo.com/images/accommodation/hero-suite.webp',
+            alt: 'Hotel Suites Hero Image',
+          },
+        ]}
+        title=""
+        subtitle=""
+      />
+      <PageTitle
+        title="Suites"
+        subtitle="Our luxurious suites offer elevated comfort with separate living areas, spa-inspired bathrooms with bathtubs, and exclusive amenities. Each suite is thoughtfully designed to reflect the vibrant culture of Seminyak, providing the perfect sanctuary for discerning travelers seeking enhanced space and privacy."
+      />
 
-      {/* Suites Listing */}
-      <section className="max-w-7xl mx-auto px-4 py-16">
-        <h1 className="text-3xl font-bold mb-4">Luxurious Suites</h1>
-        <p className="text-gray-700 mb-12">
-          Experience elevated comfort with our premium suites, featuring separate living areas, spa-inspired bathrooms,
-          and exclusive amenities for the discerning traveler.
-        </p>
+      <div className="container mx-auto px-4 py-12">
+        {suites.map((suite, index) => {
+          const size = parseRoomSize(suite.size);
+          const bedConfigString = parseBedConfigToString(suite.bedConfiguration);
 
-        <div className="space-y-8">
-          {suites.map((suite) => (
-            <div key={suite.id} className="border rounded-lg overflow-hidden hover:shadow-lg transition">
-              <div className="grid grid-cols-3 gap-6">
-                <div className="bg-gray-200 h-64"></div>
-                <div className="col-span-2 p-6">
-                  <h2 className="text-2xl font-bold mb-2">{suite.name}</h2>
-                  <p className="text-gray-600 mb-4">{suite.description}</p>
+          const features = [size, bedConfigString];
 
-                  {/* Specs */}
-                  <div className="grid grid-cols-3 gap-4 mb-6 bg-gray-50 p-4 rounded">
-                    <div>
-                      <p className="text-sm text-gray-600">Size</p>
-                      <p className="font-bold">{suite.size.sizeInSqm} SQM</p>
-                    </div>
-                    <div>
-                      <p className="text-sm text-gray-600">Beds</p>
-                      <p className="font-bold">
-                        {suite.bedConfiguration.map((bed) => `${bed.quantity} ${bed.type === 'kingBed' ? 'King' : 'Single'}`).join(' / ')}
-                      </p>
-                    </div>
-                    <div>
-                      <p className="text-sm text-gray-600">View</p>
-                      <p className="font-bold">{suite.viewType.map((v) => v.replace(/([A-Z])/g, ' $1').trim()).join(', ')}</p>
-                    </div>
-                  </div>
-
-                  {/* Features */}
-                  <div className="mb-6">
-                    <h3 className="font-bold mb-2">Suite Highlights:</h3>
-                    <ul className="grid grid-cols-2 gap-2">
-                      {suite.features.slice(0, 4).map((feature) => (
-                        <li key={feature.id} className="flex items-center gap-2 text-sm">
-                          <span className="text-blue-600">✓</span>
-                          {feature.name}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  {/* Button */}
-                  <div className="flex justify-end items-center">
-                    <a
-                      href={`/${locale}/accommodation/${suite.slug}`}
-                      className="bg-blue-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-blue-700"
-                    >
-                      View Details →
-                    </a>
-                  </div>
+          return (
+            <div
+              key={suite.id}
+              className="flex flex-col gap-0 md:gap-[30px] lg:gap-0 sm:flex-row items-center py-0 sm:py-12 sm:border-b border-[#eee]"
+            >
+              <ImageAndContent
+                images={suite.images.map((img, idx) => ({
+                  src: img,
+                  alt: `${suite.name} - Image ${idx + 1}`,
+                }))}
+                imagePosition={index % 2 === 0 ? 'left' : 'right'}
+                roundedCorner={index % 2 === 0 ? 'top-right' : 'top-left'}
+                galleryTitle={suite.name}
+              >
+                <a
+                  href={`/${locale}/accommodation/${suite.slug}`}
+                  className="text-[1.2rem] md:text-[1.7rem] xl:text-[2.2rem] uppercase leading-[130%] text-center lg:text-left mt-0 mb-0"
+                >
+                  {suite.name}
+                </a>
+                <ul className="my-5 text-secondary">
+                  {features.map((feature, index) => (
+                    <li key={index} className="text-center sm:text-left">
+                      {feature}
+                    </li>
+                  ))}
+                </ul>
+                <div
+                  className="mt-5 text-[0.9rem] lg:text-[0.9rem] text-center lg:text-left"
+                  dangerouslySetInnerHTML={{ __html: suite.description }}
+                />
+                <div className="flex justify-center lg:justify-start mt-3.75 gap-2.5">
+                  <Button>Video</Button>
+                  <Button variant="outline">Amenities</Button>
                 </div>
-              </div>
+              </ImageAndContent>
             </div>
-          ))}
+          );
+        })}
+      </div>
+      <section className="py-[50px] bg-ivory">
+        <div className="container mx-auto text-center font-primary font-light">
+          <p className="text-body text-[.9rem]">
+            Suite accommodations feature enhanced space and amenities for ultimate comfort. The One
+            King Bed Suite can accommodate up to two (2) adults with one (1) child below 12 years
+            old using an existing bed or with an extra bed. A maximum of three (3) adults may be
+            accommodated with an additional extra bed. Two-bedroom suites offer expanded capacity
+            for families. Baby cots are complimentary for kids below two (2) years old. Extra beds
+            are chargeable.
+          </p>
         </div>
       </section>
+      <Offers offers={offers} locale={locale} />
     </div>
-  )
+  );
 }

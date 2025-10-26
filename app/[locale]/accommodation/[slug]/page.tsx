@@ -5,6 +5,7 @@ import { AccommodationIntro } from './components/Intro';
 import { Gallery } from './components/Gallery';
 import Amenities from './components/Amenities';
 import { RelatedAccommodations } from './components/Related';
+import { parseBedConfigToString, parseRoomSize, parseViewTypeToString } from '../utils';
 
 // Helper function to convert numbers to word + (number) format
 const formatNumber = (num: number): string => {
@@ -41,39 +42,7 @@ export default async function AccommodationDetailPage({ params }: DynamicPagePar
     return <div>Accommodation not found</div>;
   }
 
-  // Transform bedConfiguration array to string for display
-  const bedConfigString = accommodation.bedConfiguration
-    .map((bed) => {
-      const type = bed.type === 'kingBed' ? 'KING BED' : 'SINGLE BED';
-      return bed.quantity > 1 ? `${bed.quantity} ${type}S` : `${bed.quantity} ${type}`;
-    })
-    .join(' OR ');
-
-  // Transform viewType array to string for display
-  const viewTypeString = accommodation.viewType
-    .map((view) => {
-      switch (view) {
-        case 'surroundingNeighborhood':
-          return 'SURROUNDING NEIGHBORHOOD VIEW';
-        case 'garden':
-          return 'GARDEN VIEW';
-        case 'partialOcean':
-          return 'PARTIAL OCEAN VIEW';
-        case 'courtyardArea':
-          return 'COURTYARD ACCESS';
-        case 'swimmingPool':
-          return 'PRIVATE POOL VIEW';
-        case 'ocean':
-          return 'OCEAN VIEW';
-        case 'elevated':
-          return 'ELEVATED VIEW';
-        case 'lushGarden':
-          return 'LUSH GARDEN VIEW';
-        default:
-          return view.toUpperCase();
-      }
-    })
-    .join(', ');
+  const bedConfigString = parseBedConfigToString(accommodation.bedConfiguration);
 
   // Transform images for gallery
   const galleryImages = accommodation.images.map((url, index) => ({
@@ -108,17 +77,17 @@ export default async function AccommodationDetailPage({ params }: DynamicPagePar
 
   // Build capacity policy text with formatted numbers
   const capacityPolicyText = `The maximum capacity for ${formattedRoomName} is ${formatNumber(accommodation.roomCapacity.baseCapacity.adults)} adults with ${formatNumber(accommodation.roomCapacity.maxCapacity.children)} kid${accommodation.roomCapacity.maxCapacity.children > 1 ? 's' : ''} below 12 years old using an existing bed or with an extra bed. ${accommodation.type.charAt(0).toUpperCase() + accommodation.type.slice(1)} may accommodate up to ${accommodation.roomCapacity.extraBedOptions.maxExtraBeds} extra bed${accommodation.roomCapacity.extraBedOptions.maxExtraBeds > 1 ? 's' : ''} or ${accommodation.roomCapacity.extraBedOptions.maxBabyCots} baby cot${accommodation.roomCapacity.extraBedOptions.maxBabyCots > 1 ? 's' : ''}. Baby cots are complimentary for kids below ${accommodation.roomCapacity.pricing.babyCotFreeAgeLimit} years old. ${accommodation.roomCapacity.pricing.extraBedChargeable ? 'The extra bed is chargeable.' : ''}`;
-
   return (
     <div>
-      <HeroImage subtitle="HOTEL INDIGO BALI SEMINYAK BEACH" title="ABOUT US & OUR NEIGHBORHOOD" />
-
+      <HeroImage {...accommodation.heroImage} />
       <AccommodationIntro
         name={accommodation.name}
-        sizeInSqm={accommodation.size.sizeInSqm}
-        sizeInSqft={accommodation.size.sizeInSqft}
+        size={parseRoomSize({
+          sizeInSqm: accommodation.size.sizeInSqm,
+          sizeInSqft: accommodation.size.sizeInSqft,
+        })}
         bedConfiguration={bedConfigString}
-        viewType={viewTypeString}
+        viewType={parseViewTypeToString(accommodation.viewType)}
         description={accommodation.description}
       />
       <Gallery images={galleryImages} />

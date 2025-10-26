@@ -16,8 +16,7 @@ type Story = StoryObj<typeof meta>
 export const StandardRoom: Story = {
   args: {
     name: 'Standard Room',
-    sizeInSqm: 50,
-    sizeInSqft: 538,
+    size: '50 SQM / 538 SQFT',
     bedConfiguration: '2 SINGLE OR 1 KING BED',
     viewType: 'SURROUNDING NEIGHBORHOOD VIEW',
     description:
@@ -28,8 +27,7 @@ export const StandardRoom: Story = {
 export const SuiteGardenView: Story = {
   args: {
     name: 'One King Bed Suite Garden View',
-    sizeInSqm: 69,
-    sizeInSqft: 742,
+    size: '69 SQM / 742 SQFT',
     bedConfiguration: '1 KING BED',
     viewType: 'GARDEN VIEW',
     description:
@@ -40,8 +38,7 @@ export const SuiteGardenView: Story = {
 export const OneBedroomVilla: Story = {
   args: {
     name: 'One Bedroom Villa',
-    sizeInSqm: 300,
-    sizeInSqft: 3230,
+    size: '300 SQM / 3,230 SQFT',
     bedConfiguration: '1 KING BED',
     viewType: 'GARDEN VIEW WITH PRIVATE POOL',
     description:
@@ -52,8 +49,7 @@ export const OneBedroomVilla: Story = {
 export const TwoBedroomVilla: Story = {
   args: {
     name: 'Two Bedroom Villa',
-    sizeInSqm: 600,
-    sizeInSqft: 6460,
+    size: '600 SQM / 6,460 SQFT',
     bedConfiguration: '2 KING BEDS',
     viewType: 'GARDEN VIEW WITH PRIVATE POOL',
     description:

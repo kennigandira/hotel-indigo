@@ -68,7 +68,7 @@ export function ContactForm({
 
     // Honeypot check - if website field is filled, it's likely a bot
     if (formData.website) {
-      console.warn('Spam detected - honeypot field filled');
+      // Silent spam rejection - no need to log in production
       return;
     }
 

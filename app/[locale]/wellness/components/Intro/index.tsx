@@ -34,7 +34,7 @@ export function Intro({
         className={styles.intro__image}
       />
 
-      <div className="container mx-auto font-primary font-light flex relative z-[2]">
+      <div className="container mx-auto font-primary font-light flex relative z-2">
         <div className={styles.intro__content}>
           <h1 className={styles.intro__title}>{title}</h1>
 

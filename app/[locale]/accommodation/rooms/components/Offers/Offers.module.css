@@ -11,6 +11,17 @@
   width: 100%;
 }
 
+/* Element: individual slide sizing */
+.slide {
+  width: 85vw;
+}
+
+@media (min-width: 640px) {
+  .slide {
+    width: 47.5vw !important;
+  }
+}
+
 /* Element: offer title with hover effect */
 .offerTitle {
   text-align: center;

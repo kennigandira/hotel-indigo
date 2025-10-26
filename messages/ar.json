@@ -1,0 +1,52 @@
+{
+  "navigation": {
+    "aboutUs": "معلومات عنا",
+    "accommodations": "الإقامة",
+    "rooms": "الغرف",
+    "suites": "الأجنحة",
+    "oneBedroomVilla": "فيلا بغرفة نوم واحدة",
+    "twoBedroomVilla": "فيلا بغرفتي نوم",
+    "wellness": "الصحة",
+    "savaSpa": "منتجع سافا الصحي",
+    "gym": "صالة رياضية 24/7",
+    "activities": "الأنشطة",
+    "dining": "المطاعم",
+    "event": "الفعاليات",
+    "meeting": "الاجتماعات",
+    "wedding": "حفلات الزفاف",
+    "offers": "العروض",
+    "pressRelease": "البيانات الصحفية",
+    "gallery": "المعرض",
+    "awards": "الجوائز",
+    "faqContact": "الأسئلة الشائعة والاتصال",
+    "bookNow": "احجز الآن",
+    "language": "اللغة"
+  },
+  "footer": {
+    "bestPriceGuarantee": "ضمان\nأفضل سعر",
+    "whenYouBookWithUs": "عند الحجز معنا",
+    "bookOnlineCall": "احجز عبر الإنترنت / اتصل",
+    "copyright": "© 2025 فندق إنديجو بالي سيمينياك بيتش. جميع الحقوق محفوظة. هذا الفندق مملوك لشركة PT. Bali Perkasasukses وتديره",
+    "ihg": "مجموعة فنادق إنتركونتيننتال.",
+    "subscribeNewsletter": "اشترك في نشرتنا الإخبارية",
+    "emailPlaceholder": "أدخل بريدك الإلكتروني",
+    "subscribe": "اشترك"
+  },
+  "common": {
+    "exploreMore": "استكشف المزيد",
+    "bookNow": "احجز الآن",
+    "viewAll": "عرض الكل"
+  },
+  "languages": {
+    "en": "English",
+    "id": "إندونيسيا",
+    "ru": "روسيا",
+    "ko": "كوريا",
+    "zh": "الصينية",
+    "ar": "العربية"
+  },
+  "metadata": {
+    "defaultTitle": "فندق إنديجو بالي سيمينياك بيتش",
+    "defaultDescription": "فندق بوتيك على بعد خطوات من شاطئ سيمينياك"
+  }
+}

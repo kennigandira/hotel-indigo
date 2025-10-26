@@ -1,0 +1,52 @@
+{
+  "navigation": {
+    "aboutUs": "소개",
+    "accommodations": "객실",
+    "rooms": "룸",
+    "suites": "스위트",
+    "oneBedroomVilla": "원 베드룸 빌라",
+    "twoBedroomVilla": "투 베드룸 빌라",
+    "wellness": "웰니스",
+    "savaSpa": "사바 스파",
+    "gym": "24시간 체육관",
+    "activities": "액티비티",
+    "dining": "다이닝",
+    "event": "이벤트",
+    "meeting": "미팅",
+    "wedding": "웨딩",
+    "offers": "프로모션",
+    "pressRelease": "보도자료",
+    "gallery": "갤러리",
+    "awards": "수상 내역",
+    "faqContact": "FAQ & 문의",
+    "bookNow": "지금 예약",
+    "language": "언어"
+  },
+  "footer": {
+    "bestPriceGuarantee": "최저가\n보장",
+    "whenYouBookWithUs": "직접 예약 시",
+    "bookOnlineCall": "온라인 예약 / 전화",
+    "copyright": "© 2025 Hotel Indigo Bali Seminyak Beach. 모든 권리 보유. 이 호텔은 PT. Bali Perkasasukses 소유이며",
+    "ihg": "InterContinental Hotels Group가 운영합니다.",
+    "subscribeNewsletter": "뉴스레터 구독",
+    "emailPlaceholder": "이메일을 입력하세요",
+    "subscribe": "구독"
+  },
+  "common": {
+    "exploreMore": "더 알아보기",
+    "bookNow": "지금 예약",
+    "viewAll": "모두 보기"
+  },
+  "languages": {
+    "en": "English",
+    "id": "인도네시아",
+    "ru": "러시아",
+    "ko": "한국어",
+    "zh": "중국어",
+    "ar": "아랍어"
+  },
+  "metadata": {
+    "defaultTitle": "호텔 인디고 발리 세미냑 비치",
+    "defaultDescription": "세미냑 해변가의 부티크 호텔"
+  }
+}

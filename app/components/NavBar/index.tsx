@@ -1,17 +1,17 @@
 'use client';
 
-import Link from 'next/link';
 import { useEffect, useState } from 'react';
+import { useLocale, useTranslations } from 'next-intl';
+import { Link } from '@/i18n/routing';
 import type { Locale } from '@/app/lib/types';
-import { MAIN_NAV_ITEMS, LANGUAGE_OPTIONS, BOOK_NOW_URL } from '@/app/lib/data/navigation';
+import { MAIN_NAV_ITEMS, LANGUAGE_OPTIONS, BOOK_NOW_URL, type NavItemWithKey } from '@/app/lib/data/navigation';
 import { Dropdown } from './Dropdown';
+import { Icon } from '@/app/components/Icon';
 import styles from './NavBar.module.css';
 
-interface NavBarProps {
-  locale: string;
-}
-
-export default function NavBar({ locale }: NavBarProps) {
+export default function NavBar() {
+  const locale = useLocale();
+  const t = useTranslations('navigation');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [expandedMobileSection, setExpandedMobileSection] = useState<string | null>(null);
   const [navbarScrolled, setNavbarScrolled] = useState(false);
@@ -48,7 +48,7 @@ export default function NavBar({ locale }: NavBarProps) {
       <div className={styles.navbar__container}>
         {/* Logo */}
         <div>
-          <Link href={`/${locale}`}>
+          <Link href="/">
             <img
               src={navbarScrolled ? '/compact-hig-logo.png' : '/expanded-hig-logo.png'}
               alt="Hotel Indigo Seminyak Logo"
@@ -60,41 +60,31 @@ export default function NavBar({ locale }: NavBarProps) {
         {/* Desktop Menu */}
         <div className={`${styles.navbar__menu} ${navbarScrolled ? 'pr-0!' : 'pr-[50px]!'}`}>
           <ul className={styles.navbar__items}>
-            {MAIN_NAV_ITEMS.map((item) => (
-              <li key={item.label} className={styles.navbar__item}>
+            {MAIN_NAV_ITEMS.map((item: NavItemWithKey) => (
+              <li key={item.labelKey} className={styles.navbar__item}>
                 {item.items ? (
                   <Dropdown
                     trigger={
                       <>
-                        {item.label}
-                        <svg
+                        {t(item.labelKey)}
+                        <Icon
+                          size="xs"
+                          name="chevron-down"
                           className={`${styles['navbar__dropdown-icon']} ${navbarScrolled ? styles['navbar__dropdown-icon--dark'] : ''}`}
-                          aria-hidden="true"
-                          xmlns="http://www.w3.org/2000/svg"
-                          fill="none"
-                          viewBox="0 0 10 6"
-                        >
-                          <path
-                            stroke="currentColor"
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth="2"
-                            d="m1 1 4 4 4-4"
-                          />
-                        </svg>
+                          aria-label="Toggle dropdown"
+                        />
                       </>
                     }
                     items={item.items}
-                    locale={locale}
                     href={item.href}
                     isScrolled={navbarScrolled}
                   />
                 ) : (
                   <Link
-                    href={`/${locale}${item.href}`}
+                    href={item.href}
                     className={`${styles.navbar__link} ${navbarScrolled ? styles['navbar__link--dark'] : ''}`}
                   >
-                    {item.label}
+                    {t(item.labelKey)}
                   </Link>
                 )}
               </li>
@@ -107,28 +97,19 @@ export default function NavBar({ locale }: NavBarProps) {
                 trigger={
                   <>
                     {locale.toUpperCase()}
-                    <svg
+                    <Icon
+                      size="xs"
+                      name="chevron-down"
                       className={`${styles['navbar__dropdown-icon']} ${navbarScrolled ? styles['navbar__dropdown-icon--dark'] : ''}`}
-                      aria-hidden="true"
-                      xmlns="http://www.w3.org/2000/svg"
-                      fill="none"
-                      viewBox="0 0 10 6"
-                    >
-                      <path
-                        stroke="currentColor"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="m1 1 4 4 4-4"
-                      />
-                    </svg>
+                      aria-label="Toggle language selector"
+                    />
                   </>
                 }
                 items={LANGUAGE_OPTIONS.map((lang) => ({
                   label: lang.label,
-                  href: `/${lang.locale}`,
+                  href: '/',
+                  locale: lang.locale,
                 }))}
-                locale=""
                 isButton
                 isScrolled={navbarScrolled}
               />
@@ -140,7 +121,7 @@ export default function NavBar({ locale }: NavBarProps) {
             rel="noopener noreferrer"
             className={navbarScrolled ? styles['navbar__book-btn'] : 'hidden'}
           >
-            Book Now
+            {t('bookNow')}
           </a>
         </div>
 
@@ -151,63 +132,46 @@ export default function NavBar({ locale }: NavBarProps) {
           aria-label="Toggle mobile menu"
           aria-expanded={isMobileMenuOpen}
         >
-          <svg
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-          >
-            <line x1="3" y1="6" x2="21" y2="6" />
-            <line x1="3" y1="12" x2="21" y2="12" />
-            <line x1="3" y1="18" x2="21" y2="18" />
-          </svg>
+          <Icon name="menu" size="md" aria-label="Menu" />
         </button>
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
           <div className={styles['navbar__mobile-menu']}>
             <ul className="uppercase items-center gap-[15px] lg:text-[.5rem] xl:text-[.8rem] hidden sm:flex text-white py-10">
-              {MAIN_NAV_ITEMS.map((item) => (
+              {MAIN_NAV_ITEMS.map((item: NavItemWithKey) => (
                 <li
-                  key={item.label}
+                  key={item.labelKey}
                   className="relative after:content-[''] after:absolute after:block after:left-0 after:-top-1.5 after:h-0.5 after:w-0 after:transition-all hover:after:w-[30px] after:bg-white"
                 >
                   {item.items ? (
                     <>
                       <button
                         className={styles['navbar__mobile-link']}
-                        onClick={() => toggleMobileSection(item.label)}
+                        onClick={() => toggleMobileSection(item.labelKey)}
                       >
-                        {item.label}
-                        <svg
+                        {t(item.labelKey)}
+                        <Icon
+                          name="chevron-down"
                           className={`${styles['navbar__mobile-chevron']} ${
-                            expandedMobileSection === item.label
+                            expandedMobileSection === item.labelKey
                               ? styles['navbar__mobile-chevron--expanded']
                               : ''
                           }`}
-                          width="16"
-                          height="16"
-                          viewBox="0 0 24 24"
-                          fill="none"
-                          stroke="currentColor"
-                          strokeWidth="2"
-                        >
-                          <polyline points="6 9 12 15 18 9" />
-                        </svg>
+                          aria-label="Expand menu"
+                        />
                       </button>
 
-                      {expandedMobileSection === item.label && (
+                      {expandedMobileSection === item.labelKey && (
                         <ul className={styles['navbar__mobile-submenu']}>
                           {item.items.map((subItem) => (
-                            <li key={subItem.label}>
+                            <li key={subItem.labelKey}>
                               <Link
-                                href={`/${locale}${subItem.href}`}
+                                href={subItem.href}
                                 className={styles['navbar__mobile-sublink']}
                                 onClick={closeMobileMenu}
                               >
-                                {subItem.label}
+                                {t(subItem.labelKey)}
                               </Link>
                             </li>
                           ))}
@@ -216,11 +180,11 @@ export default function NavBar({ locale }: NavBarProps) {
                     </>
                   ) : (
                     <Link
-                      href={`/${locale}${item.href}`}
+                      href={item.href}
                       className={styles['navbar__mobile-link']}
                       onClick={closeMobileMenu}
                     >
-                      {item.label}
+                      {t(item.labelKey)}
                     </Link>
                   )}
                 </li>
@@ -232,22 +196,16 @@ export default function NavBar({ locale }: NavBarProps) {
                   className={styles['navbar__mobile-link']}
                   onClick={() => toggleMobileSection('language')}
                 >
-                  Language ({locale.toUpperCase()})
-                  <svg
+                  {t('language')} ({locale.toUpperCase()})
+                  <Icon
+                    name="chevron-down"
                     className={`${styles['navbar__mobile-chevron']} ${
                       expandedMobileSection === 'language'
                         ? styles['navbar__mobile-chevron--expanded']
                         : ''
                     }`}
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                  >
-                    <polyline points="6 9 12 15 18 9" />
-                  </svg>
+                    aria-label="Expand language selector"
+                  />
                 </button>
 
                 {expandedMobileSection === 'language' && (
@@ -255,7 +213,8 @@ export default function NavBar({ locale }: NavBarProps) {
                     {LANGUAGE_OPTIONS.map((lang) => (
                       <li key={lang.locale}>
                         <Link
-                          href={`/${lang.locale}`}
+                          href="/"
+                          locale={lang.locale}
                           className={styles['navbar__mobile-sublink']}
                           onClick={closeMobileMenu}
                         >

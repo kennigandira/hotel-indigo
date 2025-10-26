@@ -1,5 +1,6 @@
 'use client';
 
+import { useLocale } from 'next-intl';
 import Link from 'next/link';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation } from 'swiper/modules';
@@ -14,8 +15,6 @@ import 'swiper/css/navigation';
 export interface ExclusiveOfferSectionProps {
   /** Array of offers to display in carousel */
   offers: Offer[];
-  /** Locale for generating links */
-  locale: string;
 }
 
 /**
@@ -38,7 +37,9 @@ export interface ExclusiveOfferSectionProps {
  * />
  * ```
  */
-export function ExclusiveOfferSection({ offers, locale }: ExclusiveOfferSectionProps) {
+export function ExclusiveOfferSection({ offers }: ExclusiveOfferSectionProps) {
+  const locale = useLocale();
+
   return (
     <section className="relative hidden sm:block pt-[30px] sm:pt-32">
       <div className="container mx-auto relative sm:pb-20 z-2">

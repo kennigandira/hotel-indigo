@@ -3,10 +3,10 @@ import NavBar from './index'
 import HeroImage from '../HeroImage'
 import { HERO_SLIDES_SEMINYAK } from '@/app/lib/data/heroImages'
 
-const NavBarWithHeroImage = ({locale}: {locale: string}) => {
+const NavBarWithHeroImage = () => {
     return (
         <>
-        <NavBar locale={locale} />
+        <NavBar />
         <HeroImage images={HERO_SLIDES_SEMINYAK} isAnimated />
         </>
     )
@@ -27,49 +27,22 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 
-export const English: Story = {
-  args: {
-    locale: 'en',
-  },
-}
+export const English: Story = {}
 
-export const Indonesian: Story = {
-  args: {
-    locale: 'id',
-  },
-}
+export const Indonesian: Story = {}
 
-export const Russian: Story = {
-  args: {
-    locale: 'ru',
-  },
-}
+export const Russian: Story = {}
 
-export const Korean: Story = {
-  args: {
-    locale: 'ko',
-  },
-}
+export const Korean: Story = {}
 
-export const Chinese: Story = {
-  args: {
-    locale: 'zh',
-  },
-}
+export const Chinese: Story = {}
 
-export const Arabic: Story = {
-  args: {
-    locale: 'ar',
-  },
-}
+export const Arabic: Story = {}
 
 /**
  * Desktop layout (lg breakpoint and above)
  */
 export const DesktopView: Story = {
-  args: {
-    locale: 'en',
-  },
   parameters: {
     viewport: {
       defaultViewport: 'desktop',
@@ -81,9 +54,6 @@ export const DesktopView: Story = {
  * Tablet layout (md breakpoint)
  */
 export const TabletView: Story = {
-  args: {
-    locale: 'en',
-  },
   parameters: {
     viewport: {
       defaultViewport: 'tablet',
@@ -95,9 +65,6 @@ export const TabletView: Story = {
  * Mobile layout (sm breakpoint)
  */
 export const MobileView: Story = {
-  args: {
-    locale: 'en',
-  },
   parameters: {
     viewport: {
       defaultViewport: 'iphone12',

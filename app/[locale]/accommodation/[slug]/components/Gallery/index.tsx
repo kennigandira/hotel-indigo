@@ -3,6 +3,7 @@
 import { useRef } from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation } from 'swiper/modules';
+import { Icon } from '@/app/components/Icon';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import styles from './Gallery.module.css';
@@ -52,9 +53,10 @@ export function Gallery({ images }: GalleryProps) {
 
   return (
     <section className={styles.gallery}>
-      <div className={styles.gallery__container}>
+      <div className="container mx-auto">
         <Swiper
-          slidesPerView={1}
+          slidesPerView="auto"
+          centeredSlides={true}
           spaceBetween={40}
           loop={images.length > 1}
           navigation={{
@@ -62,15 +64,10 @@ export function Gallery({ images }: GalleryProps) {
             nextEl: '.next-gallery',
           }}
           modules={[Navigation]}
-          className={styles.gallery__swiper}
         >
           {images.map((image, index) => (
             <SwiperSlide key={index} className={styles.gallery__slide}>
-              <img
-                src={image.src}
-                alt={image.alt}
-                className={styles.gallery__image}
-              />
+              <img src={image.src} alt={image.alt} className={styles.gallery__image} />
             </SwiperSlide>
           ))}
         </Swiper>
@@ -82,16 +79,7 @@ export function Gallery({ images }: GalleryProps) {
           aria-label="Previous image"
           tabIndex={0}
         >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            className={styles.gallery__icon}
-            width="100%"
-            height="100%"
-            fill="none"
-            viewBox="0 0 256 256"
-          >
-            <path d="M164.24,203.76a6,6,0,1,1-8.48,8.48l-80-80a6,6,0,0,1,0-8.48l80-80a6,6,0,0,1,8.48,8.48L88.49,128Z" />
-          </svg>
+          <Icon name="arrow-left-bold" className={styles.gallery__icon} aria-label="Previous" />
         </span>
 
         <span
@@ -101,16 +89,7 @@ export function Gallery({ images }: GalleryProps) {
           aria-label="Next image"
           tabIndex={0}
         >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            className={styles.gallery__icon}
-            width="100%"
-            height="100%"
-            fill="none"
-            viewBox="0 0 256 256"
-          >
-            <path d="M180.24,132.24l-80,80a6,6,0,0,1-8.48-8.48L167.51,128,91.76,52.24a6,6,0,0,1,8.48-8.48l80,80A6,6,0,0,1,180.24,132.24Z" />
-          </svg>
+          <Icon name="arrow-right-bold" className={styles.gallery__icon} aria-label="Next" />
         </span>
       </div>
     </section>

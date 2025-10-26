@@ -1,0 +1,60 @@
+/* Block: icon base styles */
+.icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+/* Modifier: size - xsmall */
+.icon--xs {
+  width: 0.625rem;
+  height: 0.625rem;
+}
+
+/* Modifier: size - small */
+.icon--sm {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Modifier: size - medium (default) */
+.icon--md {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+/* Modifier: size - large */
+.icon--lg {
+  width: 2rem;
+  height: 2rem;
+}
+
+/* Modifier: size - extra large */
+.icon--xl {
+  width: 3rem;
+  height: 3rem;
+}
+
+/* Modifier: color - primary */
+.icon--primary {
+  color: var(--color-primary);
+  stroke: var(--color-primary);
+}
+
+/* Modifier: color - secondary */
+.icon--secondary {
+  color: var(--color-secondary);
+  stroke: var(--color-secondary);
+}
+
+/* Modifier: color - white */
+.icon--white {
+  color: var(--color-white);
+  stroke: var(--color-white);
+}
+
+/* Modifier: color - current (inherits from parent) */
+.icon--current {
+  color: currentColor;
+  stroke: currentColor;
+}

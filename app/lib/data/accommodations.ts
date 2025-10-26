@@ -58,12 +58,17 @@ export const accommodations: Accommodation[] = [
       { id: 't4', name: 'Free WiFi access throughout the resort', icon: 'wifi' },
     ],
     images: [
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e3a/3cd/684e3a3cd9681493859880.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e3c/8b6/684e3c8b63697298858166.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e3c/df5/684e3cdf5c10c768134903.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e3d/33e/684e3d33ee5c9494738073.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e3d/7a0/684e3d7a03efd750698870.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6eb/a29/6726eba292c5a872639343.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6eb/99a/6726eb99a7082887572278.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6eb/9ad/6726eb9ad6017231822683.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6eb/9ad/6726eb9ad755d525694304.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6eb/9b6/6726eb9b68663487641615.webp',
     ],
+    heroImage: {
+      src: 'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6eb/a29/6726eba292c5a872639343.webp',
+      alt: 'Hotel Indigo - Bali Seminyak Beach',
+      subtitle: 'AN INVITING HIDEAWAY IN<br><span>THE HEART OF SEMINYAK<span></span></span>',
+    },
   },
   {
     id: 'room-2',
@@ -118,8 +123,10 @@ export const accommodations: Accommodation[] = [
       { id: 't4', name: 'Free WiFi access throughout the resort', icon: 'wifi' },
     ],
     images: [
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e40/93f/684e4093f3c55359064368.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e40/daa/684e40daa6f98882254969.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6ed/7be/6726ed7be76c4395134918.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6ed/818/6726ed8185844064908832.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6ed/818/6726ed8185844480483873.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6ed/821/6726ed82154ec449111285.webp',
     ],
   },
   {
@@ -133,7 +140,8 @@ export const accommodations: Accommodation[] = [
       sizeInSqft: 538,
     },
     viewType: [AccomodationViews.CourteyardArea],
-    description: 'Direct access to the resort courtyard',
+    description:
+      '<p>The Standard Rooms Courtyard Access at Hotel Indigo Bali Seminyak Beach, is an ideal choice amongst the best hotels in Seminyak, located on the ground floor of the resort. The courtyard access rooms offer great convenience for guests who wish to enjoy the hotel’s entertainment facilities. The rooms are in a great location, just a short walk from the pool while ensuring that entertainment facilities will not be far away.</p><p>Views of lush tropical gardens from lounge chairs on the private terrace.</p>',
     roomCapacity: {
       baseCapacity: {
         adults: 2,
@@ -174,8 +182,10 @@ export const accommodations: Accommodation[] = [
       { id: 't4', name: 'Free WiFi access throughout the resort', icon: 'wifi' },
     ],
     images: [
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e41/ac2/684e41ac297ad967758367.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e41/f63/684e41f63e49c089044934.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6ef/ae5/6726efae540bb023853156.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6ef/bfa/6726efbfa9cfa564838684.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6ef/c68/6726efc68ba00731108504.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/6ef/c03/6726efc033d33918043720.webp',
     ],
   },
   {
@@ -189,7 +199,8 @@ export const accommodations: Accommodation[] = [
       sizeInSqft: 538,
     },
     viewType: [AccomodationViews.PartialOcean],
-    description: 'Catch glimpses of the ocean from your balcony',
+    description:
+      'Hotel Indigo Bali Seminyak Beach is a standout amongst the Seminyak hotels on the beach, the Standard Room Partial Ocean View presents a partial view of the sparkling ocean beyond, swimming pools and lush garden through its private balcony with daybed, this room provides an eclectically-designed escape with ample daylight and features a spa-inspired ensuite bathroom.',
     roomCapacity: {
       baseCapacity: {
         adults: 2,
@@ -230,8 +241,10 @@ export const accommodations: Accommodation[] = [
       { id: 't4', name: 'Free WiFi access throughout the resort', icon: 'wifi' },
     ],
     images: [
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e42/99a/684e4299a76c6068353903.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e42/d74/684e42d744e49072026639.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/72f/007/67272f007f09d706830358.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/72e/fa7/67272efa7fb71189620824.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/72e/fb1/67272efb15c8a873190563.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/72e/fb1/67272efb11583452027812.webp',
     ],
   },
   {
@@ -245,7 +258,8 @@ export const accommodations: Accommodation[] = [
       sizeInSqft: 1076,
     },
     viewType: [AccomodationViews.SurroundingNeighborhood],
-    description: 'Perfect for families or groups traveling together',
+    description:
+      'This room type connects our One King Bed Standard Room and Two Single Beds Standard Room. The interconnecting rooms offer a private balconies with day beds, two bathrooms, and a walk-in wardrobe with vanity.',
     roomCapacity: {
       baseCapacity: {
         adults: 4,
@@ -285,8 +299,11 @@ export const accommodations: Accommodation[] = [
       { id: 't3', name: 'Free WiFi access throughout the resort', icon: 'wifi' },
     ],
     images: [
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e43/87a/684e4387afc59050175076.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e43/cef/684e43cef14b4479513059.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/730/7be/6727307bed4e4226012785.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/730/81b/67273081b3d84059429699.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/730/7cb/6727307cb1160606696700.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/730/7ca/6727307caf673860393930.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/730/7d4/6727307d4f6ec501406001.webp',
     ],
   },
   // Suites
@@ -342,9 +359,11 @@ export const accommodations: Accommodation[] = [
       { id: 't4', name: 'Free WiFi access throughout the resort', icon: 'wifi' },
     ],
     images: [
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e44/c65/684e44c652d75476172518.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e45/132/684e45132bab2751098876.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e45/5bd/684e455bd31ec659729667.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/30a/150/68230a15064a3890282590.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/30a/12b/68230a12b7cbf374356514.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/30a/12d/68230a12dddcb609885984.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/30a/135/68230a135bc6d087315615.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/30a/145/68230a145dffb721756109.webp',
     ],
   },
   {
@@ -399,8 +418,11 @@ export const accommodations: Accommodation[] = [
       { id: 't4', name: 'Free WiFi access throughout the resort', icon: 'wifi' },
     ],
     images: [
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e46/9bb/684e469bb67f5341933088.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e46/e1a/684e46e1a19d9311798042.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7df/909/6727df9095dd0542610206.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7df/96b/6727df96b1101386713232.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7df/915/6727df915e4bb245301717.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7df/916/6727df9163dea143579178.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7df/920/6727df920458c703374355.webp',
     ],
   },
   {
@@ -455,8 +477,8 @@ export const accommodations: Accommodation[] = [
       { id: 't4', name: 'Free WiFi access throughout the resort', icon: 'wifi' },
     ],
     images: [
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e47/c14/684e47c1480fd623733127.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e48/095/684e4809526d8549892821.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e0/ff9/6727e0ff9f92d262364321.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e0/ffa/6727e0ffa1f38944044540.webp',
     ],
   },
   {
@@ -511,8 +533,12 @@ export const accommodations: Accommodation[] = [
       { id: 't4', name: 'Free WiFi access throughout the resort', icon: 'wifi' },
     ],
     images: [
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e48/f3f/684e48f3fb9ca751091773.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e49/3e0/684e493e06f9f851829334.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/30a/709/68230a70990bf780787354.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/30a/709/68230a709bfde456138166.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/30a/711/68230a7119718750022041.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/30a/726/68230a726b9a8138334750.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/30a/72d/68230a72d9b5d774326532.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/682/30a/72e/68230a72e54e8077361968.webp',
     ],
   },
   {
@@ -567,8 +593,13 @@ export const accommodations: Accommodation[] = [
       { id: 't4', name: 'Free WiFi access throughout the resort', icon: 'wifi' },
     ],
     images: [
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e4a/326/684e4a32623e5854893667.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e4a/7db/684e4a7db7d1e451913732.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e4/a36/6727e4a36c481067495452.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e4/a88/6727e4a887296636742758.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e4/a41/6727e4a4148b9031699112.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e4/c04/6727e4c04e974048731211.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e4/c05/6727e4c050717251780031.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e4/c0e/6727e4c0ec770581873245.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e4/e29/6727e4e298ac0580572891.webp',
     ],
   },
   {
@@ -623,8 +654,9 @@ export const accommodations: Accommodation[] = [
       { id: 't4', name: 'Free WiFi access throughout the resort', icon: 'wifi' },
     ],
     images: [
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e4b/6ee/684e4b6ee60f5051733834.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e4b/bd6/684e4bbd6e4b7780754607.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e6/35d/6727e635d600f119830867.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e6/35d/6727e635d78c8686777059.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e6/369/6727e63697fb6719048630.webp',
     ],
   },
   // Villas
@@ -639,7 +671,8 @@ export const accommodations: Accommodation[] = [
       sizeInSqft: 3230,
     },
     viewType: [AccomodationViews.Garden, AccomodationViews.SwimmingPool],
-    description: 'Luxury villa with private pool and butler service',
+    description:
+      '<p>Delight in the genuine comfort of our luxury Seminyak villas with a private pool, personalized service, verdant gardens, and artful modern design infused with a Balinese touch. Built within a lush enclave under palm trees inspired by the Balinese traditional village or Banjar, our one-bedroom villas are designed as a hideaway home for couples or friends who desire bespoke services and seek more privacy on holiday.</p><p>Upon arriving at these villas, guests will be greeted by the authentic character of Balinese design, with intricately-carved doors painted in majestic colors. These luxury villas in Seminyak are truly a gorgeous spectacle to behold. Enjoy ample space in your villa’s spacious bedroom with an oversized spa-inspired bathroom, a generous living room, and a dedicated dining pavilion.</p>',
     roomCapacity: {
       baseCapacity: {
         adults: 2,
@@ -681,9 +714,13 @@ export const accommodations: Accommodation[] = [
       { id: 't4', name: 'Free WiFi access throughout the resort', icon: 'wifi' },
     ],
     images: [
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e4c/c79/684e4cc799bb9276349060.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e4d/101/684e4d1011e05784976659.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e4d/576/684e4d57661c5426062869.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e8/edb/6727e8edb2f6d638336925.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e8/f4e/6727e8f4e5aae964675282.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e8/ee6/6727e8ee6be10832960019.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e8/fc4/6727e8fc43c67478249076.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e8/fc6/6727e8fc6c06b203620863.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e8/fce/6727e8fce478a227206617.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7e8/fd1/6727e8fd16b4c447765136.webp',
     ],
   },
   {
@@ -697,7 +734,8 @@ export const accommodations: Accommodation[] = [
       sizeInSqft: 6460,
     },
     viewType: [AccomodationViews.Garden, AccomodationViews.SwimmingPool],
-    description: 'Expansive two-bedroom villa for ultimate privacy',
+    description:
+      '<p>Thoughful amenities, personalized services, and a secluded setting combine to form a blissful Balinese retreat in tropical surrounds. Nestle into our Two-bedroom Pool Villas, where all-encompassing features, lavish amenities, and a designated intimate setting promise personal rejuvenation in the vibrant neighborhood of Seminyak. Set amidst our resort’s rendition of a Balinese traditional village or Banjar, our two-bedroom villas are designed as the perfect getaway for families or friends who desire bespoke services and seek more privacy on holiday.</p><p>Upon arriving at these villas, guests will be greeted by the authentic character of Balinese design, with intricately-carved doors painted in majestic colors, making them stand out among the best villas in Seminyak.</p>',
     roomCapacity: {
       baseCapacity: {
         adults: 4,
@@ -740,9 +778,11 @@ export const accommodations: Accommodation[] = [
       { id: 't4', name: 'Free WiFi access throughout the resort', icon: 'wifi' },
     ],
     images: [
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e4e/464/684e4e464c5a6629892969.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e4e/8dd/684e4e8ddde34990638368.webp',
-      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/e4e/d31/684e4ed31f8f5659091063.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7eb/dad/6727ebdad9ef0727216598.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7eb/d4c/6727ebd4c84ab353028148.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7eb/d59/6727ebd5985ab868978390.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7eb/d59/6727ebd5953a2688886978.webp',
+      'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/672/7eb/d63/6727ebd63e556741415818.webp',
     ],
   },
 ];

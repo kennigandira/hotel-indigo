@@ -21,63 +21,49 @@ type Story = StoryObj<typeof meta>;
  * Default story with English locale
  */
 export const Default: Story = {
-  args: {
-    locale: 'en',
-  },
+  args: {},
 };
 
 /**
  * English locale
  */
 export const English: Story = {
-  args: {
-    locale: 'en',
-  },
+  args: {},
 };
 
 /**
  * Indonesian locale
  */
 export const Indonesian: Story = {
-  args: {
-    locale: 'id',
-  },
+  args: {},
 };
 
 /**
  * Russian locale
  */
 export const Russian: Story = {
-  args: {
-    locale: 'ru',
-  },
+  args: {},
 };
 
 /**
  * Korean locale
  */
 export const Korean: Story = {
-  args: {
-    locale: 'ko',
-  },
+  args: {},
 };
 
 /**
  * Chinese (Mandarin) locale
  */
 export const Chinese: Story = {
-  args: {
-    locale: 'zh',
-  },
+  args: {},
 };
 
 /**
  * Arabic locale
  */
 export const Arabic: Story = {
-  args: {
-    locale: 'ar',
-  },
+  args: {},
 };
 
 /**
@@ -85,7 +71,6 @@ export const Arabic: Story = {
  */
 export const CustomAccommodations: Story = {
   args: {
-    locale: 'en',
     accommodations: [
       {
         id: 'deluxe-room',
@@ -109,9 +94,7 @@ export const CustomAccommodations: Story = {
  * Desktop layout (lg breakpoint and above)
  */
 export const DesktopView: Story = {
-  args: {
-    locale: 'en',
-  },
+  args: {},
   parameters: {
     viewport: {
       defaultViewport: 'desktop',
@@ -123,9 +106,7 @@ export const DesktopView: Story = {
  * Tablet layout (md breakpoint)
  */
 export const TabletView: Story = {
-  args: {
-    locale: 'en',
-  },
+  args: {},
   parameters: {
     viewport: {
       defaultViewport: 'tablet',
@@ -137,9 +118,7 @@ export const TabletView: Story = {
  * Mobile layout (sm breakpoint)
  */
 export const MobileView: Story = {
-  args: {
-    locale: 'en',
-  },
+  args: {},
   parameters: {
     viewport: {
       defaultViewport: 'iphone12',

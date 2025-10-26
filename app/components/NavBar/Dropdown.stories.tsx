@@ -34,7 +34,6 @@ export const Default: Story = {
   args: {
     trigger: 'Accommodations',
     items: sampleItems,
-    locale: 'en',
   },
 }
 
@@ -42,7 +41,6 @@ export const DefaultOpen: Story = {
   args: {
     trigger: 'Accommodations',
     items: sampleItems,
-    locale: 'en',
     defaultOpen: true,
   },
 }
@@ -65,7 +63,6 @@ export const WithIcon: Story = {
       </>
     ),
     items: sampleItems,
-    locale: 'en',
   },
 }
 
@@ -87,7 +84,6 @@ export const WithIconOpen: Story = {
       </>
     ),
     items: sampleItems,
-    locale: 'en',
     defaultOpen: true,
   },
 }
@@ -117,7 +113,6 @@ export const LanguageDropdown: Story = {
       { label: 'Simplified Chinese', href: '/zh' },
       { label: 'Arabic', href: '/ar' },
     ],
-    locale: '',
     isButton: true,
   },
 }
@@ -147,7 +142,6 @@ export const LanguageDropdownOpen: Story = {
       { label: 'Simplified Chinese', href: '/zh' },
       { label: 'Arabic', href: '/ar' },
     ],
-    locale: '',
     isButton: true,
     defaultOpen: true,
   },
@@ -180,7 +174,6 @@ export const DiningDropdown: Story = {
       { label: 'Tree Bar', href: '/dining/tree-bar' },
       { label: 'KIOSK', href: '/dining/kiosk' },
     ],
-    locale: 'en',
   },
 }
 
@@ -211,7 +204,6 @@ export const DiningDropdownOpen: Story = {
       { label: 'Tree Bar', href: '/dining/tree-bar' },
       { label: 'KIOSK', href: '/dining/kiosk' },
     ],
-    locale: 'en',
     defaultOpen: true,
   },
 }

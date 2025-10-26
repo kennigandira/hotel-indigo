@@ -1,13 +1,12 @@
 'use client';
 
-import { SocialSectionProps } from '@/app/lib/types';
 import styles from './SocialSection.module.css';
 
 const INSTAGRAM_URL = 'https://www.instagram.com/hotelindigobali/';
 const LIGHTWIDGET_EMBED_URL =
   'https://cdn.lightwidget.com/widgets/1d28e1aebc5c5c53945abe4385a9e4a2.html';
 
-export function SocialSection({ locale }: SocialSectionProps) {
+export function SocialSection() {
   return (
     <section className="sm:pt-[100px] pb-0 sm:pb-5">
       <div className="container flex flex-col items-center">

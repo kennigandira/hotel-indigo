@@ -12,29 +12,31 @@
   color: var(--color-primary);
 }
 
-.resortActivities__grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 2rem;
-  max-width: 1200px;
-  margin: 0 auto;
+.swiper {
+  padding: 0 50px;
 }
 
 .resortActivities__card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  margin-bottom: 0.5rem;
+  background: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s;
 }
 
 .resortActivities__card:hover {
   transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
 }
 
 .resortActivities__imageWrapper {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1;
   overflow: hidden;
 }
 
@@ -42,35 +44,97 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
 }
 
-.resortActivities__overlay {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.3));
-  color: white;
-  padding: 1.5rem;
-  text-align: center;
+.resortActivities__content {
+  position: relative;
+  width: 100%;
+  padding: 1.875rem 1.5rem;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 150px;
+}
+
+@media (min-width: 640px) {
+  .resortActivities__content {
+    padding: 1.875rem 3.125rem;
+  }
 }
 
 .resortActivities__name {
-  font-size: 1.25rem;
-  font-weight: 600;
-  margin: 0 0 0.5rem 0;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  font-size: 1.2rem;
+  text-align: center;
+  margin-bottom: 0.75rem;
+  font-weight: 300;
   letter-spacing: 0.05em;
 }
 
+@media (min-width: 640px) {
+  .resortActivities__name {
+    font-size: 1.3rem;
+  }
+}
+
+.resortActivities__details {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--color-text-body);
+}
+
 .resortActivities__venue {
-  font-size: 0.875rem;
-  margin: 0 0 0.5rem 0;
-  opacity: 0.9;
+  margin: 0 0 0.25rem 0;
+  font-weight: 300;
 }
 
 .resortActivities__price {
-  font-size: 1rem;
-  font-weight: 500;
   margin: 0;
-  color: var(--color-secondary);
+  font-weight: 300;
+}
+
+/* Navigation Buttons */
+.navigationButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  background: white;
+  border: 2px solid var(--color-primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navigationButton:hover {
+  background: var(--color-primary);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.navigationButton:hover .navigationIcon {
+  fill: white;
+}
+
+.navigationButton--prev {
+  left: 0;
+}
+
+.navigationButton--next {
+  right: 0;
+}
+
+.navigationIcon {
+  width: 24px;
+  height: 24px;
+  fill: var(--color-primary);
+  transition: fill 0.3s ease;
 }

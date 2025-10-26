@@ -5,6 +5,18 @@ export interface NavLink {
   href: string
 }
 
+export interface NavLinkWithKey {
+  labelKey: string
+  href: string
+  locale?: string
+}
+
+export interface NavItemWithKey {
+  labelKey: string
+  href: string
+  items?: NavLinkWithKey[]
+}
+
 export interface NavDropdown {
   label: string
   href: string
@@ -17,70 +29,72 @@ export interface NavItem {
   items?: NavLink[]
 }
 
+// Navigation structure with translation keys
+// The actual labels are translated in messages/{locale}.json under "navigation" namespace
 export const MAIN_NAV_ITEMS = [
   {
-    label: 'About Us',
+    labelKey: 'aboutUs',
     href: '/about-us',
   },
   {
-    label: 'Accommodations',
+    labelKey: 'accommodations',
     href: '/accommodation/rooms',
     items: [
-      { label: 'Rooms', href: '/accommodation/rooms' },
-      { label: 'Suites', href: '/accommodation/suites' },
-      { label: 'One Bedroom Villa', href: '/accommodation/one-bedroom-villa' },
-      { label: 'Two Bedroom Villa', href: '/accommodation/two-bedroom-villa' },
+      { labelKey: 'rooms', href: '/accommodation/rooms' },
+      { labelKey: 'suites', href: '/accommodation/suites' },
+      { labelKey: 'oneBedroomVilla', href: '/accommodation/one-bedroom-villa' },
+      { labelKey: 'twoBedroomVilla', href: '/accommodation/two-bedroom-villa' },
     ],
   },
   {
-    label: 'Wellness',
+    labelKey: 'wellness',
     href: '/wellness',
     items: [
-      { label: 'Sava Spa', href: '/wellness/sava-spa' },
-      { label: '24/7 Gym', href: '/wellness/gym' },
-      { label: 'Activities', href: '/wellness/activities' },
+      { labelKey: 'savaSpa', href: '/wellness/sava-spa' },
+      { labelKey: 'gym', href: '/wellness/gym' },
+      { labelKey: 'activities', href: '/wellness/activities' },
     ],
   },
   {
-    label: 'Dining',
+    labelKey: 'dining',
     href: '/dining',
     items: [
-      { label: 'Sugarsand', href: '/dining/sugarsand' },
-      { label: 'Breakfast Club Seminyak', href: '/dining/breakfast-club' },
-      { label: 'Makase', href: '/dining/makase' },
-      { label: 'Pottery Cafe', href: '/dining/pottery-cafe' },
-      { label: 'Cave Pool Lounge', href: '/dining/cave-pool-lounge' },
-      { label: 'Home Delivery', href: '/dining/home-delivery' },
-      { label: 'Tree Bar', href: '/dining/tree-bar' },
-      { label: 'KIOSK', href: '/dining/kiosk' },
+      { labelKey: 'sugarsand', href: '/dining/sugarsand' },
+      { labelKey: 'breakfastClub', href: '/dining/breakfast-club' },
+      { labelKey: 'makase', href: '/dining/makase' },
+      { labelKey: 'potteryCafe', href: '/dining/pottery-cafe' },
+      { labelKey: 'cavePoolLounge', href: '/dining/cave-pool-lounge' },
+      { labelKey: 'homeDelivery', href: '/dining/home-delivery' },
+      { labelKey: 'treeBar', href: '/dining/tree-bar' },
+      { labelKey: 'kiosk', href: '/dining/kiosk' },
     ],
   },
   {
-    label: 'Event',
+    labelKey: 'event',
     href: '/meeting',
     items: [
-      { label: 'Meeting', href: '/meeting' },
-      { label: 'Wedding', href: '/wedding' },
+      { labelKey: 'meeting', href: '/meeting' },
+      { labelKey: 'wedding', href: '/wedding' },
     ],
   },
   {
-    label: 'Offers',
+    labelKey: 'offers',
     href: '/offers',
   },
   {
-    label: 'Press Release',
+    labelKey: 'pressRelease',
     href: '/press-release',
   },
   {
-    label: 'Gallery',
+    labelKey: 'gallery',
     href: '/gallery',
   },
   {
-    label: 'Awards',
+    labelKey: 'awards',
     href: '/awards',
   },
   {
-    label: 'FAQ & Contact',
+    labelKey: 'faqContact',
     href: '/contact',
   },
 ]

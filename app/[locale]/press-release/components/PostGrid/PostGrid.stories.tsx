@@ -27,8 +27,8 @@ type Story = StoryObj<typeof meta>;
  */
 export const Default: Story = {
   args: {
-    pressReleases: pressReleases,
     locale: 'en',
+    pressReleases: pressReleases,
   } satisfies PostGridProps,
 };
 

@@ -1,0 +1,182 @@
+{
+  "navigation": {
+    "aboutUs": "About Us",
+    "accommodations": "Accommodations",
+    "rooms": "Rooms",
+    "suites": "Suites",
+    "oneBedroomVilla": "One Bedroom Villa",
+    "twoBedroomVilla": "Two Bedroom Villa",
+    "wellness": "Wellness",
+    "savaSpa": "Sava Spa",
+    "gym": "24/7 Gym",
+    "activities": "Activities",
+    "dining": "Dining",
+    "sugarsand": "Sugarsand",
+    "breakfastClub": "Breakfast Club Seminyak",
+    "makase": "Makase",
+    "potteryCafe": "Pottery Cafe",
+    "cavePoolLounge": "Cave Pool Lounge",
+    "homeDelivery": "Home Delivery",
+    "treeBar": "Tree Bar",
+    "kiosk": "KIOSK",
+    "event": "Event",
+    "meeting": "Meeting",
+    "wedding": "Wedding",
+    "offers": "Offers",
+    "pressRelease": "Press Release",
+    "gallery": "Gallery",
+    "awards": "Awards",
+    "faqContact": "FAQ & Contact",
+    "bookNow": "Book Now",
+    "language": "Language"
+  },
+  "footer": {
+    "bestPriceGuarantee": "Best Price\nGuarantee",
+    "whenYouBookWithUs": "When you book with us",
+    "bookOnlineCall": "Book Online / Call",
+    "copyright": "© 2025 Hotel Indigo Bali Seminyak Beach. All rights reserved. This hotel is owned by PT. Bali Perkasasukses and managed by",
+    "ihg": "InterContinental Hotels Group.",
+    "subscribeNewsletter": "Subscribe to our newsletter",
+    "emailPlaceholder": "Enter your email",
+    "subscribe": "Subscribe",
+    "socialMedia": "Follow Us",
+    "legal": {
+      "termOfUse": "Term of Use",
+      "privacyPolicy": "Privacy Policy",
+      "privacyStatement": "Privacy Statement",
+      "cookieUsage": "Cookie Usage",
+      "sitemap": "Sitemap"
+    },
+    "ihgLinks": {
+      "bookings": "Bookings",
+      "careers": "Careers",
+      "contactUs": "Contact Us",
+      "corporateInfo": "Corporate Info"
+    }
+  },
+  "common": {
+    "exploreMore": "Explore More",
+    "learnMore": "Learn More",
+    "viewAll": "View All",
+    "readMore": "Read More",
+    "bookNow": "Book Now",
+    "reserveNow": "Reserve Now",
+    "checkAvailability": "Check Availability",
+    "viewDetails": "View Details",
+    "close": "Close",
+    "next": "Next",
+    "previous": "Previous",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "tryAgain": "Try Again"
+  },
+  "homepage": {
+    "hero": {
+      "mainHeading": "The First 5-star\nHotel Indigo\nIn A Resort Location",
+      "viewVirtualTour": "360° Virtual Tour"
+    },
+    "intro": {
+      "aboutHeading": "About Us & Our Neighborhood",
+      "description": "Hotel Indigo Bali Seminyak Beach is situated in the heart of one of Bali's most vibrant districts, a place where centuries of tradition and culture blend seamlessly with an atmosphere of casual sophistication."
+    },
+    "accommodations": {
+      "heading": "Accommodations",
+      "description": "Experience luxury and comfort in our thoughtfully designed rooms, suites, and villas."
+    },
+    "weddingEvents": {
+      "heading": "Wedding & Events",
+      "description": "Create unforgettable moments in our stunning venues."
+    },
+    "wellness": {
+      "heading": "Wellness & Recreation",
+      "description": "Rejuvenate your body and mind at our world-class spa and fitness facilities."
+    },
+    "exclusiveOffers": {
+      "heading": "Exclusive Offers",
+      "description": "Discover our special packages and promotions."
+    },
+    "gallery": {
+      "heading": "Gallery",
+      "description": "Explore our beautiful property through stunning photography."
+    },
+    "social": {
+      "heading": "Follow Us on Social Media",
+      "description": "Stay connected and share your experiences."
+    },
+    "map": {
+      "heading": "Find Us",
+      "description": "Located in the heart of Seminyak Beach."
+    },
+    "reviews": {
+      "heading": "Guest Reviews",
+      "description": "See what our guests are saying about us."
+    }
+  },
+  "accommodation": {
+    "amenities": "Amenities",
+    "viewGallery": "View Gallery",
+    "roomFeatures": "Room Features",
+    "bedOptions": "Bed Options",
+    "guestCapacity": "Guest Capacity",
+    "roomSize": "Room Size",
+    "viewType": "View Type",
+    "relatedRooms": "You May Also Like"
+  },
+  "dining": {
+    "menuHeading": "Menu",
+    "openingHours": "Opening Hours",
+    "location": "Location",
+    "reserveTable": "Reserve a Table",
+    "viewMenu": "View Menu"
+  },
+  "wellness": {
+    "spaServices": "Spa Services",
+    "gymFacilities": "Gym Facilities",
+    "openingHours": "Opening Hours",
+    "bookTreatment": "Book a Treatment"
+  },
+  "contact": {
+    "heading": "Contact Us",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send Message",
+    "address": "Address",
+    "faq": "Frequently Asked Questions"
+  },
+  "offers": {
+    "heading": "Special Offers",
+    "validUntil": "Valid Until",
+    "termsConditions": "Terms & Conditions"
+  },
+  "press": {
+    "heading": "Press Releases",
+    "latestNews": "Latest News",
+    "publishedOn": "Published on"
+  },
+  "languages": {
+    "en": "English",
+    "id": "Indonesia",
+    "ru": "Russia",
+    "ko": "Korea",
+    "zh": "Simplified Chinese",
+    "ar": "Arabic"
+  },
+  "metadata": {
+    "defaultTitle": "Hotel Indigo Bali Seminyak Beach",
+    "defaultDescription": "Boutique hotel steps from Seminyak beach front",
+    "accommodation": {
+      "title": "Accommodations | Hotel Indigo Bali Seminyak Beach",
+      "description": "Discover our luxurious rooms, suites, and villas at Hotel Indigo Bali Seminyak Beach."
+    },
+    "dining": {
+      "title": "Dining | Hotel Indigo Bali Seminyak Beach",
+      "description": "Experience exceptional dining at our restaurants and bars."
+    },
+    "wellness": {
+      "title": "Wellness & Spa | Hotel Indigo Bali Seminyak Beach",
+      "description": "Rejuvenate at Sava Spa and our world-class fitness facilities."
+    }
+  }
+}

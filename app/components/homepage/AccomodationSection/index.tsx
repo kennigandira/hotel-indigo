@@ -1,6 +1,7 @@
 'use client';
 
-import Link from 'next/link';
+import { useLocale, useTranslations } from 'next-intl';
+import { Link } from '@/i18n/routing';
 import { AccomodationSectionProps } from '@/app/lib/types';
 import { DEFAULT_ACCOMMODATION_CARDS, DEFAULT_DINING_SECTION } from './accommodationData';
 import styles from './AccomodationSection.module.css';
@@ -17,16 +18,17 @@ import { ImageAndContent } from '../../ImageAndContent';
  * @component
  * @example
  * ```tsx
- * <AccomodationSection locale="en" />
+ * <AccomodationSection />
  * ```
  */
 
 const OBJECT_POSITIONS = ['0%', '32%', '64%', '96%'];
 export function AccomodationSection({
-  locale,
   accommodations = DEFAULT_ACCOMMODATION_CARDS,
   dining = DEFAULT_DINING_SECTION,
 }: AccomodationSectionProps) {
+  const locale = useLocale();
+  const t = useTranslations('common');
   const [hoveredImage, setHoveredImage] = useState<string | null>(null);
   return (
     <section id="homeAccommodation" className="relative py-4 sm:py-4 md:py-0 lg:py-24 ">
@@ -53,7 +55,7 @@ export function AccomodationSection({
           {accommodations.map((accommodation, index) => (
             <Link
               key={accommodation.id}
-              href={`/${locale}${accommodation.href}`}
+              href={accommodation.href}
               className={`${styles.imageBox} group`}
               onMouseEnter={() => setHoveredImage(accommodation.image)}
               onMouseLeave={() => setHoveredImage(null)}
@@ -115,7 +117,7 @@ export function AccomodationSection({
           </div>
           <div className="flex justify-center lg:block mt-[0.9375rem]">
             <Link
-              href="/en/dining"
+              href="/dining"
               className="bg-primary text-white text-[0.6rem] sm:text-[0.7rem] px-[1.5625rem] py-[0.625rem] rounded-full uppercase inline-block mt-[1.25rem] hover:bg-secondary hover:shadow-[0px_0px_52px_18px_rgba(0,0,0,0.1)] hover:-translate-y-1 transition-all duration-300"
             >
               Explore

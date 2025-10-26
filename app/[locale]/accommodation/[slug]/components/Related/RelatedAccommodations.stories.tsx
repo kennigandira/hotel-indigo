@@ -13,11 +13,6 @@ const meta = {
     },
   },
   argTypes: {
-    locale: {
-      control: 'select',
-      options: ['en', 'id', 'ru', 'ko', 'zh', 'ar'],
-      description: 'The locale for the component',
-    },
     currentAccommodationId: {
       control: 'text',
       description: 'ID of the current accommodation to exclude from the list',

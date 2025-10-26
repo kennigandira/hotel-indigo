@@ -60,6 +60,7 @@ export interface Accommodation {
   techAmenities: RoomAmenity[];
   images: string[];
   videoUrl?: string;
+  heroImage?: HeroImageSlide;
 }
 
 /**
@@ -117,7 +118,9 @@ export interface Facility {
     price?: number;
     isFree: boolean;
     venue?: string;
+    image?: string;
   }[];
+  heroImage?: HeroImageSlide;
 }
 
 /**
@@ -398,7 +401,6 @@ export interface DiningCardSection {
 }
 
 export interface AccomodationSectionProps {
-  locale: Locale;
   accommodations?: AccommodationCardItem[];
   dining?: DiningCardSection;
 }
@@ -450,14 +452,12 @@ export interface VideoModalData {
  * Wedding and Events Section Component Types
  */
 export interface WeddingAndEventsSectionProps {
-  locale: Locale;
 }
 
 /**
  * Social Media Section Component Types
  */
 export interface SocialSectionProps {
-  locale: Locale;
 }
 
 /**
@@ -503,7 +503,6 @@ export interface MapSectionData {
 }
 
 export interface MapSectionProps {
-  locale: Locale;
   data?: MapSectionData;
 }
 

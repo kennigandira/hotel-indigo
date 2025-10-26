@@ -4,8 +4,7 @@ import styles from './Intro.module.css';
 
 export interface AccommodationIntroProps {
   name: string;
-  sizeInSqm: number;
-  sizeInSqft: number;
+  size: string;
   bedConfiguration: string;
   viewType: string;
   description: string;
@@ -13,13 +12,12 @@ export interface AccommodationIntroProps {
 
 export function AccommodationIntro({
   name,
-  sizeInSqm,
-  sizeInSqft,
+  size,
   bedConfiguration,
   viewType,
   description,
 }: AccommodationIntroProps) {
-  const features = [`${sizeInSqm} SQM / ${sizeInSqft} SQFT`, bedConfiguration, viewType];
+  const features = [size, bedConfiguration, viewType];
 
   return (
     <section className={styles.intro}>

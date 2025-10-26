@@ -9,34 +9,16 @@ const meta = {
   parameters: {
     layout: 'fullscreen',
   },
-  argTypes: {
-    locale: {
-      control: 'select',
-      options: ['en', 'id', 'ru', 'ko', 'zh', 'ar'],
-      description: 'Language locale for offer links',
-    },
-  },
+  argTypes: {},
 } satisfies Meta<typeof Offers>;
 
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-/**
- * Default story showing all available offers from the data file.
- * This demonstrates the full carousel with all hotel offers including:
- * - Summer in Bali
- * - Best Flexible Rate
- * - Seminyak Bliss
- * - Breakfast On Us
- * - Book Early & Save
- * - Dinner Bed & Breakfast
- * - Stay Longer Pay Less
- * And more...
- */
 export const Default: Story = {
   args: {
-    offers: offers,
     locale: 'en',
+    offers: offers,
   },
 };
 
@@ -46,8 +28,8 @@ export const Default: Story = {
  */
 export const LimitedOffers: Story = {
   args: {
-    offers: offers.slice(0, 3),
     locale: 'en',
+    offers: offers.slice(0, 3),
   },
 };
 
@@ -57,8 +39,8 @@ export const LimitedOffers: Story = {
  */
 export const SingleOffer: Story = {
   args: {
-    offers: [offers[2]], // Summer in Bali
     locale: 'en',
+    offers: [offers[2]], // Summer in Bali
   },
 };
 
@@ -68,8 +50,8 @@ export const SingleOffer: Story = {
  */
 export const AccommodationOffersOnly: Story = {
   args: {
-    offers: offers.filter((offer) => offer.category === 'accommodation'),
     locale: 'en',
+    offers: offers.filter((offer) => offer.category === 'accommodation'),
   },
 };
 
@@ -77,9 +59,3 @@ export const AccommodationOffersOnly: Story = {
  * Indonesian locale example.
  * Demonstrates how the component works with different locales.
  */
-export const IndonesianLocale: Story = {
-  args: {
-    offers: offers,
-    locale: 'id',
-  },
-};

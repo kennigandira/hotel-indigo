@@ -21,9 +21,9 @@
 .navigationButton {
   position: absolute;
   top: 25%;
-  width: 50px;
-  height: 50px;
-  background-color: #8282827d;
+  width: 30px;
+  height: 30px;
+  background-color: rgba(107, 107, 107, 0.67);
   border: none;
   cursor: pointer;
   display: flex;
@@ -39,12 +39,13 @@
   .navigationButton {
     top: 50%;
     transform: translateY(-50%);
-    background-color: #2525258c;
+    width: 50px;
+    height: 50px;
   }
 }
 
 .navigationButton:hover {
-  background-color: #2525258c;
+  background-color: rgba(107, 107, 107, 0.85);
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
 }
 

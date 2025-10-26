@@ -2,6 +2,8 @@
 
 import { useState, useEffect, useRef } from 'react';
 import type { HeroImageProps } from '@/app/lib/types';
+import parse from 'html-react-parser';
+import { Icon } from '@/app/components/Icon';
 import styles from './HeroImage.module.css';
 import { To360 } from './components/To360';
 import { BookWidget } from './components/BookWidget';
@@ -31,7 +33,7 @@ export default function HeroImage({
   // Handle slideshow auto-advance
   useEffect(() => {
     if (!isAnimated || background === 'video' || !isPlaying) {
-      if (slideshowTimerRef.current) clearTimeout(slideshowTimerRef.current);
+      if (slideshowTimerRef.current) clearInterval(slideshowTimerRef.current);
       return;
     }
 
@@ -40,7 +42,7 @@ export default function HeroImage({
     }, SLIDESHOW_INTERVAL);
 
     return () => {
-      if (slideshowTimerRef.current) clearTimeout(slideshowTimerRef.current);
+      if (slideshowTimerRef.current) clearInterval(slideshowTimerRef.current);
     };
   }, [isAnimated, background, isPlaying, slideImages.length]);
 
@@ -111,17 +113,7 @@ export default function HeroImage({
                 aria-label="Switch to static image"
                 title="Switch to image"
               >
-                <svg
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                >
-                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
-                  <circle cx="12" cy="13" r="4" />
-                </svg>
+                <Icon name="camera" size="md" aria-label="Camera" />
               </button>
 
               <button
@@ -130,16 +122,7 @@ export default function HeroImage({
                 aria-label={isPlaying ? 'Pause video' : 'Play video'}
                 title={isPlaying ? 'Pause' : 'Play'}
               >
-                {isPlaying ? (
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                    <rect x="6" y="4" width="4" height="16" />
-                    <rect x="14" y="4" width="4" height="16" />
-                  </svg>
-                ) : (
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                )}
+                <Icon name={isPlaying ? 'pause' : 'play'} size="md" aria-label={isPlaying ? 'Pause' : 'Play'} />
               </button>
 
               <button
@@ -148,33 +131,7 @@ export default function HeroImage({
                 aria-label={isMuted ? 'Unmute' : 'Mute'}
                 title={isMuted ? 'Unmute' : 'Mute'}
               >
-                {isMuted ? (
-                  <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                  >
-                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
-                    <line x1="23" y1="9" x2="17" y2="15" />
-                    <line x1="17" y1="9" x2="23" y2="15" />
-                  </svg>
-                ) : (
-                  <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                  >
-                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
-                    <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
-                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
-                  </svg>
-                )}
+                <Icon name={isMuted ? 'volume-mute' : 'volume-on'} size="md" aria-label={isMuted ? 'Muted' : 'Volume on'} />
               </button>
             </div>
           </div>
@@ -191,7 +148,7 @@ export default function HeroImage({
               <p
                 className={`${styles['hero__subtitle']} uppercase text-[0.9rem] sm:text-[1.5rem] lg:text-[1.8rem] xl:text-[2rem] font-light leading-[100%]`}
               >
-                {currentImage.subtitle || subtitle}
+                {currentImage.subtitle ? parse(currentImage.subtitle) : subtitle}
               </p>
             )}
             {(currentImage.title || title) && (

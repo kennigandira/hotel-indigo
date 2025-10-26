@@ -190,7 +190,7 @@ export const IHG_LINKS: FooterLink[] = [
   {
     id: 'sitemap',
     label: 'Site Map',
-    href: '/[locale]/sitemap',
+    href: '/sitemap',
   },
 ];
 
@@ -201,22 +201,22 @@ export const LEGAL_LINKS: FooterLink[] = [
   {
     id: 'legal-1',
     label: 'Term of Use',
-    href: '/[locale]/term-of-use',
+    href: '/term-of-use',
   },
   {
     id: 'legal-2',
     label: 'Privacy Statement',
-    href: '/[locale]/privacy-statement',
+    href: '/privacy-statement',
   },
   {
     id: 'legal-3',
     label: 'Privacy Policy',
-    href: '/[locale]/privacy-policy',
+    href: '/privacy-policy',
   },
   {
     id: 'legal-4',
     label: 'Cookie Usage',
-    href: '/[locale]/cookie-usage',
+    href: '/cookie-usage',
   },
 ];
 

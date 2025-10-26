@@ -134,6 +134,7 @@ export function NewsletterForm({ recaptchaSiteKey }: NewsletterFormProps) {
         method="POST"
         onSubmit={handleSubmit}
         className={styles.formContainer}
+        suppressHydrationWarning
       >
         <div className={styles.formGroup}>
           <input

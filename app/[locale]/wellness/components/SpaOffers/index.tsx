@@ -13,7 +13,7 @@ interface SpaOffersProps {
 }
 
 const FESTIVE_BLISS_IMAGE =
-  'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/684/ad1/4a1/684ad14a12a82453936698.webp';
+  'https://seminyak.hotelindigo.com/cms/storage/app/uploads/public/68d/bca/31a/68dbca31aea19047160489.webp';
 
 export function SpaOffers({ locale }: SpaOffersProps) {
   const offers: SpaOffer[] = [

@@ -3,6 +3,8 @@
 import { ReactNode } from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation } from 'swiper/modules';
+import { useFancybox } from '@/app/hooks/useFancybox';
+import { Icon } from '@/app/components/Icon';
 import styles from './ImageAndContent.module.css';
 
 import 'swiper/css';
@@ -31,7 +33,7 @@ export interface ImageAndContentProps {
   /** Image position - left or right side of content */
   imagePosition?: 'left' | 'right';
   /** Rounded corner variant */
-  roundedCorner: 'top-right' | 'bottom-left';
+  roundedCorner: 'top-right' | 'bottom-left' | 'top-left';
   /** Image width for optimization (optional) */
   imageWidth?: number;
   /** Image height for optimization (optional) */
@@ -71,12 +73,25 @@ export function ImageAndContent({
   imageSources,
   galleryTitle,
 }: ImageAndContentProps) {
+  const fancyboxRef = useFancybox({
+    Carousel: {
+      infinite: true,
+    },
+  });
+
   const containerClass = `${styles.imageAndContent} ${styles[`imageAndContent--image${imagePosition === 'left' ? 'Left' : 'Right'}`]} flex lg:grid grid-cols-2 items-center h-full`;
-  const imageWrapperClass = `${styles.imageAndContent__imageWrapper} ${styles[`imageAndContent__imageWrapper--rounded${roundedCorner === 'top-right' ? 'TopRight' : 'BottomLeft'}`]} `;
+
+  const getRoundedCornerClass = () => {
+    if (roundedCorner === 'top-right') return 'TopRight';
+    if (roundedCorner === 'top-left') return 'TopLeft';
+    return 'BottomLeft';
+  };
+
+  const imageWrapperClass = `${styles.imageAndContent__imageWrapper} ${styles[`imageAndContent__imageWrapper--rounded${getRoundedCornerClass()}`]} `;
   const isSingleImage = images.length === 1;
 
   return (
-    <div className={containerClass}>
+    <div className={containerClass} ref={fancyboxRef}>
       {/* Image Section */}
       <div className={imageWrapperClass}>
         {isSingleImage ? (
@@ -124,7 +139,9 @@ export function ImageAndContent({
           >
             {images.map((image, index) => (
               <SwiperSlide key={`${image.src}-${index}`}>
-                <div className={styles.imageAndContent__slideImageContainer}>
+                <div
+                  className={`${styles.imageAndContent__slideImageContainer} md:h-full lg:h-[unset] md:aspect-[unset] lg:aspect-16/10`}
+                >
                   <img
                     src={image.src}
                     alt={image.alt}
@@ -139,48 +156,25 @@ export function ImageAndContent({
                     href={image.src}
                     aria-label="View fullscreen"
                   >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="30"
-                      height="30"
-                      viewBox="0 0 256 256"
-                    >
-                      <path d="M212,48V96a4,4,0,0,1-8,0V57.66l-57.17,57.17a4,4,0,0,1-5.66-5.66L198.34,52H160a4,4,0,0,1,0-8h48A4,4,0,0,1,212,48ZM109.17,141.17,52,198.34V160a4,4,0,0,0-8,0v48a4,4,0,0,0,4,4H96a4,4,0,0,0,0-8H57.66l57.17-57.17a4,4,0,0,0-5.66-5.66Z" />
-                    </svg>
+                    <Icon name="expand" size="lg" color="white" aria-label="Expand" />
                   </a>
                 </div>
               </SwiperSlide>
             ))}
 
             <button className={styles.imageAndContent__carouselNext} aria-label="Next slide">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="100%"
-                height="100%"
-                fill="none"
-                viewBox="0 0 256 256"
-              >
-                <path d="M180.24,132.24l-80,80a6,6,0,0,1-8.48-8.48L167.51,128,91.76,52.24a6,6,0,0,1,8.48-8.48l80,80A6,6,0,0,1,180.24,132.24Z" />
-              </svg>
+              <Icon name="arrow-right-bold" aria-label="Next" />
             </button>
 
             <button className={styles.imageAndContent__carouselPrev} aria-label="Previous slide">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="100%"
-                height="100%"
-                fill="none"
-                viewBox="0 0 256 256"
-              >
-                <path d="M164.24,203.76a6,6,0,1,1-8.48,8.48l-80-80a6,6,0,0,1,0-8.48l80-80a6,6,0,0,1,8.48,8.48L88.49,128Z" />
-              </svg>
+              <Icon name="arrow-left-bold" aria-label="Previous" />
             </button>
           </Swiper>
         )}
       </div>
 
       {/* Content Section */}
-      <div className={`${styles.imageAndContent__contentWrapper} font-light sm:px-[50px] mt-5 sm:mt-0`}>
+      <div className={`${styles.imageAndContent__contentWrapper} font-light mt-5 sm:mt-0`}>
         {children}
       </div>
     </div>
