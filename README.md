@@ -2,6 +2,8 @@
 
 This is a Next.js project for Hotel Indigo.
 
+See Additiona Question's answer [here](https://github.com/kennigandira/hotel-indigo/blob/main/QUESTIONS.md)
+
 ## Getting Started
 
 First, install the dependencies:
